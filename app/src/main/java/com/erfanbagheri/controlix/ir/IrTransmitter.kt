@@ -102,12 +102,18 @@ class IrTransmitter(context: Context) {
  * Flipper raw quirks: drops a leading silence gap (> 100 ms, which is how
  * Flipper recordings mark "time since last event") and pads an odd pattern
  * to on/off pairs. Null when the result cannot be transmitted at all.
+ *
+ * Padding is 1 µs, never 0: ConsumerIrManager rejects any non-positive
+ * duration ("Non-positive IR slice"). Older database rows were padded with
+ * 0 by the converter, so zeros are repaired while normalizing as well.
  */
-private fun normalizeButtonPattern(raw: IntArray): IntArray? {
-    var p = raw
+internal fun normalizeButtonPattern(raw: IntArray): IntArray? {
+    var p = raw.clone()
     if (p.size > 2 && p[0] > 100_000) p = p.copyOfRange(1, p.size)
-    if (p.size % 2 == 1) p = p + intArrayOf(0)
-    return if (p.size < 4) null else p
+    if (p.size % 2 == 1) p = p + intArrayOf(1)
+    if (p.size < 4) return null
+    for (i in p.indices) if (p[i] <= 0) p[i] = 1
+    return p
 }
 
 /** One transmission attempt: carrier frequency + on/off pattern in microseconds. */
