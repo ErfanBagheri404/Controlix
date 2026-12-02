@@ -102,6 +102,33 @@ class IrTransmitter(context: Context) {
 /** Microsecond ceiling for a single IR slice; ConsumerIrManager rejects longer ones. */
 private const val MAX_SLICE_US = 2_000_000
 
+/** Microsecond ceiling for one transmit() call: ConsumerIrService sums the pattern. */
+internal const val MAX_XMIT_US = 2_000_000
+
+/**
+ * Splits a pattern into back-to-back transmissions. ConsumerIrService rejects
+ * any transmit() whose durations sum above 2 s ("IR pulse duration too long"),
+ * so long captures — AC remotes, projector frames — go out as chunks instead
+ * of failing. Each chunk is a contiguous slice of the original pattern, so
+ * timing is preserved; only the HAL call boundary is new.
+ */
+internal fun splitForTransmit(pattern: IntArray, maxUs: Int = MAX_XMIT_US): List<IntArray> {
+    if (pattern.sumOf { it.toLong() } <= maxUs) return listOf(pattern)
+    val chunks = ArrayList<IntArray>(2)
+    var start = 0
+    var sum = 0L
+    for (i in pattern.indices) {
+        if (sum + pattern[i] > maxUs && i > start) {
+            chunks += pattern.copyOfRange(start, i)
+            start = i
+            sum = 0
+        }
+        sum += pattern[i]
+    }
+    if (start < pattern.size) chunks += pattern.copyOfRange(start, pattern.size)
+    return chunks
+}
+
 /**
  * Flipper raw quirks: drops a leading silence gap (> 100 ms, which is how
  * Flipper recordings mark "time since last event") and pads an odd pattern
@@ -110,8 +137,8 @@ private const val MAX_SLICE_US = 2_000_000
  * Padding is 1 µs, never 0: ConsumerIrManager rejects any non-positive
  * duration ("Non-positive IR slice"). Older database rows were padded with
  * 0 by the converter, so zeros are repaired while normalizing as well.
- * Slices longer than [MAX_SLICE_US] are capped: the framework rejects
- * those with "IR pulse duration too long".
+ * Slices longer than [MAX_SLICE_US] are capped; totals above 2 s are split
+ * by [splitForTransmit] rather than rejected.
  */
 internal fun normalizeButtonPattern(raw: IntArray): IntArray? {
     var p = raw.clone()
@@ -132,7 +159,7 @@ internal class ConsumerIrSink(private val manager: ConsumerIrManager?) : IrSink 
         val m = manager ?: return SendResult.NoHardware
         if (!m.hasIrEmitter()) return SendResult.NoHardware
         return try {
-            m.transmit(carrierHz, pattern)
+            for (chunk in splitForTransmit(pattern)) m.transmit(carrierHz, chunk)
             SendResult.Sent
         } catch (e: Exception) {
             SendResult.Failed(e.message ?: e.javaClass.simpleName)

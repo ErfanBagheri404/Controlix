@@ -46,9 +46,10 @@ object SendLog {
      * Append; evicts oldest-first at the cap. Newest last.
      *
      * Re-fire goes through [normalizeButtonPattern], which rejects the same
-     * invalid durations ConsumerIrManager does ("Non-positive IR slice",
-     * "IR pulse duration too long"). Repair on the way in so every stored
-     * entry replays — and the same repair runs for the bundled database.
+     * invalid durations ConsumerIrManager does ("Non-positive IR slice").
+     * Repair on the way in so every stored entry replays — and the same
+     * repair runs for the bundled database. Long totals are not a problem:
+     * transmission splits them into back-to-back chunks.
      */
     fun append(list: List<SentEntry>, entry: SentEntry): List<SentEntry> {
         val pattern = normalizeButtonPattern(entry.pattern)

@@ -176,7 +176,8 @@ def encode_raw(frequency, data_str):
     if len(vals) % 2 == 1:
         vals.append(1)
     # Same ceiling the app applies before transmitting: ConsumerIrManager
-    # rejects any slice over 2 s ("IR pulse duration too long").
+    # rejects any single slice over 2 s. Longer whole-pattern totals are fine —
+    # the app splits those across several transmit() calls.
     vals = [max(1, min(v, 2_000_000)) for v in vals]
     return struct.pack(f'<{len(vals)}i', *vals)
 
