@@ -465,6 +465,13 @@ object IrFileImporter {
                 IrImportIssue(IrImportReason.INVALID_VALUE, name, "raw signal must alternate mark/space")
             )
         }
+        if (values.any { it == null || it <= 0 || it > MAX_DURATION_US }) {
+            // ConsumerIrManager rejects non-positive durations outright, and
+            // the framework caps a slice at 2 000 000 µs.
+            return EntryResult.Fail(
+                IrImportIssue(IrImportReason.INVALID_VALUE, name, "raw duration out of range")
+            )
+        }
         if (frequency !in 10000..100000) {
             return EntryResult.Fail(
                 IrImportIssue(IrImportReason.INVALID_VALUE, name, "carrier $frequency Hz out of range")
@@ -472,6 +479,9 @@ object IrFileImporter {
         }
         return EntryResult.Ok(Button(name, frequency, IntArray(values.size) { values[it]!! }, null))
     }
+
+    /** Longest slice ConsumerIrManager.transmit accepts, in microseconds. */
+    private const val MAX_DURATION_US = 2_000_000
 
     private fun intField(map: Map<String, String>, key: String, entry: String): Int? =
         map[key]?.trim()?.removeSuffix("Hz")?.removeSuffix("hz")?.toIntOrNull()

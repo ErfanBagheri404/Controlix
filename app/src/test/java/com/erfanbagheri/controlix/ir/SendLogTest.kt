@@ -102,6 +102,22 @@ class SendLogTest {
     }
 
     @Test
+    fun `append repairs durations ConsumerIrManager would reject`() {
+        val zeroed = entry(name = "Zero").copy(pattern = intArrayOf(0, 0, 0, 0))
+        val repaired = SendLog.append(emptyList(), zeroed)
+        assertEquals(intArrayOf(1, 1, 1, 1).toList(), repaired.first().pattern.toList())
+
+        val tooLong = entry(name = "Long").copy(pattern = intArrayOf(9000, 2_500_000, 500, 500))
+        val capped = SendLog.append(emptyList(), tooLong)
+        assertEquals(2_000_000, capped.first().pattern[1])
+
+        val unsalvageable = entry(name = "Empty").copy(pattern = intArrayOf(0, 0))
+        val rejected = SendLog.append(emptyList(), unsalvageable)
+        assertEquals("pattern not transmittable", rejected.first().failed)
+        assertEquals(2, rejected.first().pattern.size)
+    }
+
+    @Test
     fun `day grouping is stable and newest day first`() {
         val list = listOf(
             entry(name = "A", day = "2026-09-26T09:00:00Z"),

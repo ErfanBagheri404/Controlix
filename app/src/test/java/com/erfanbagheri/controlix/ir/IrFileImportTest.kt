@@ -140,6 +140,17 @@ class IrFileImportTest {
     }
 
     @Test
+    fun `rejects zero raw duration`() {
+        // ConsumerIrManager rejects non-positive durations, so a 0 must
+        // never reach the database.
+        val text = "name: Broken\ntype: raw\nfreq: 38000\nraw: 9000 4500 560 0"
+        val result = IrFileImporter.parse(text, IrFileFormat.FLIPPER_IR)
+        val issue = (result as IrImportResult.Failure).issue
+        assertEquals(IrImportReason.INVALID_VALUE, issue.reason)
+        assertEquals("Broken", issue.entry)
+    }
+
+    @Test
     fun `rejects odd length raw pattern`() {
         val text = "name: Broken\ntype: raw\nfreq: 38000\nraw: 9000 4500 560"
         val result = IrFileImporter.parse(text, IrFileFormat.FLIPPER_IR)

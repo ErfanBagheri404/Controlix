@@ -172,8 +172,13 @@ def encode_raw(frequency, data_str):
     if len(vals) > 2 and vals[0] > 100_000:
         vals = vals[1:]
     # ConsumerIrManager needs an even number of on/off entries; pad if odd.
+    # Pad with 1 µs, never 0: the framework rejects non-positive durations.
     if len(vals) % 2 == 1:
-        vals.append(0)
+        vals.append(1)
+    # Same ceiling the app applies before transmitting: ConsumerIrManager
+    # rejects any single slice over 2 s. Longer whole-pattern totals are fine —
+    # the app splits those across several transmit() calls.
+    vals = [max(1, min(v, 2_000_000)) for v in vals]
     return struct.pack(f'<{len(vals)}i', *vals)
 
 

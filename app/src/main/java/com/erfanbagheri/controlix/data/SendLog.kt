@@ -1,5 +1,6 @@
 package com.erfanbagheri.controlix.data
 
+import com.erfanbagheri.controlix.ir.normalizeButtonPattern
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
@@ -41,9 +42,20 @@ data class SendDay(val date: LocalDate, val entries: List<SentEntry>)
 object SendLog {
     const val MAX = 100
 
-    /** Append; evicts oldest-first at the cap. Newest last. */
-    fun append(list: List<SentEntry>, entry: SentEntry): List<SentEntry> =
-        (list + entry).takeLast(MAX)
+    /**
+     * Append; evicts oldest-first at the cap. Newest last.
+     *
+     * Re-fire goes through [normalizeButtonPattern], which rejects the same
+     * invalid durations ConsumerIrManager does ("Non-positive IR slice").
+     * Repair on the way in so every stored entry replays — and the same
+     * repair runs for the bundled database. Long totals are not a problem:
+     * transmission splits them into back-to-back chunks.
+     */
+    fun append(list: List<SentEntry>, entry: SentEntry): List<SentEntry> {
+        val pattern = normalizeButtonPattern(entry.pattern)
+            ?: return (list + entry.copy(failed = entry.failed ?: "pattern not transmittable")).takeLast(MAX)
+        return (list + entry.copy(pattern = pattern)).takeLast(MAX)
+    }
 
     /** A send that never reached the driver: no carrier, no pattern, just why. */
     fun nothingSent(remoteName: String, buttonName: String, reason: String, epochMs: Long) =
