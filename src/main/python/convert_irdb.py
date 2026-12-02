@@ -175,6 +175,9 @@ def encode_raw(frequency, data_str):
     # Pad with 1 µs, never 0: the framework rejects non-positive durations.
     if len(vals) % 2 == 1:
         vals.append(1)
+    # Same ceiling the app applies before transmitting: ConsumerIrManager
+    # rejects any slice over 2 s ("IR pulse duration too long").
+    vals = [max(1, min(v, 2_000_000)) for v in vals]
     return struct.pack(f'<{len(vals)}i', *vals)
 
 

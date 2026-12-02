@@ -29,6 +29,13 @@ class FlipperRawNormalizeTest {
     }
 
     @Test
+    fun `slices longer than two seconds are capped`() {
+        // Not at index 0: a huge leading value is a silence gap, dropped whole.
+        val out = normalizeButtonPattern(intArrayOf(9000, 2_500_000, 500, 500))!!
+        assertArrayEquals(intArrayOf(9000, 2_000_000, 500, 500), out)
+    }
+
+    @Test
     fun `leaves a valid pattern untouched and does not mutate input`() {
         val raw = intArrayOf(9000, 4500, 560, 560)
         val out = normalizeButtonPattern(raw)!!

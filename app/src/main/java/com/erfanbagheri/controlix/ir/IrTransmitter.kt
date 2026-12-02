@@ -70,10 +70,11 @@ class IrTransmitter(context: Context) {
         return transmitResult(carrierHz, p)
     }
 
-    /** Transmits a Pronto Hex code once. */
+    /** Transmits a Pronto Hex code once, after the same safety normalization as database buttons. */
     fun transmitPronto(hex: String): Boolean {
         val parsed = ProntoParser.parse(hex) ?: return false
-        return transmit(parsed.carrierHz, parsed.oncePattern)
+        val p = normalizeButtonPattern(parsed.oncePattern) ?: return false
+        return transmitResult(parsed.carrierHz, p) is SendResult.Sent
     }
 
     /**
@@ -98,6 +99,9 @@ class IrTransmitter(context: Context) {
     }
 }
 
+/** Microsecond ceiling for a single IR slice; ConsumerIrManager rejects longer ones. */
+private const val MAX_SLICE_US = 2_000_000
+
 /**
  * Flipper raw quirks: drops a leading silence gap (> 100 ms, which is how
  * Flipper recordings mark "time since last event") and pads an odd pattern
@@ -106,13 +110,15 @@ class IrTransmitter(context: Context) {
  * Padding is 1 µs, never 0: ConsumerIrManager rejects any non-positive
  * duration ("Non-positive IR slice"). Older database rows were padded with
  * 0 by the converter, so zeros are repaired while normalizing as well.
+ * Slices longer than [MAX_SLICE_US] are capped: the framework rejects
+ * those with "IR pulse duration too long".
  */
 internal fun normalizeButtonPattern(raw: IntArray): IntArray? {
     var p = raw.clone()
     if (p.size > 2 && p[0] > 100_000) p = p.copyOfRange(1, p.size)
     if (p.size % 2 == 1) p = p + intArrayOf(1)
     if (p.size < 4) return null
-    for (i in p.indices) if (p[i] <= 0) p[i] = 1
+    for (i in p.indices) p[i] = if (p[i] <= 0) 1 else minOf(p[i], MAX_SLICE_US)
     return p
 }
 
