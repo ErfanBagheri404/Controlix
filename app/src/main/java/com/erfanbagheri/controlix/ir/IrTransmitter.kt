@@ -109,21 +109,49 @@ internal const val MAX_XMIT_US = 2_000_000
  * Splits a pattern into back-to-back transmissions. ConsumerIrService rejects
  * any transmit() whose durations sum above 2 s ("IR pulse duration too long"),
  * so long captures — AC remotes, projector frames — go out as chunks instead
- * of failing. Each chunk is a contiguous slice of the original pattern, so
- * timing is preserved; only the HAL call boundary is new.
+ * of failing.
+ *
+ * Chunks are cut at mark boundaries only (even indices): the HAL contract says
+ * every pattern starts with a carrier-on period, so a chunk beginning with a
+ * stored space would turn that gap into a mark. Each chunk therefore starts
+ * with a mark and keeps the original on/off phase. The only distortion is the
+ * short gap between two HAL calls, which cannot be expressed in the API.
+ *
+ * A single on/off pair larger than the cap is trimmed (space first, then mark)
+ * so it still fits: such durations only come from corrupt captures, and the
+ * alternative is a rejected transmission.
  */
 internal fun splitForTransmit(pattern: IntArray, maxUs: Int = MAX_XMIT_US): List<IntArray> {
     if (pattern.sumOf { it.toLong() } <= maxUs) return listOf(pattern)
     val chunks = ArrayList<IntArray>(2)
     var start = 0
     var sum = 0L
-    for (i in pattern.indices) {
-        if (sum + pattern[i] > maxUs && i > start) {
+    var i = 0
+    while (i < pattern.size) {
+        val mark = pattern[i]
+        val space = if (i + 1 < pattern.size) pattern[i + 1] else 0
+        var pair = mark.toLong() + space
+        var trimmedMark = mark
+        var trimmedSpace = space
+        if (pair > maxUs) {
+            trimmedMark = minOf(mark, maxUs - 1)
+            trimmedSpace = maxUs - trimmedMark
+            pair = maxUs.toLong()
+        }
+        if (sum + pair > maxUs && i > start) {
             chunks += pattern.copyOfRange(start, i)
             start = i
             sum = 0
         }
-        sum += pattern[i]
+        if (trimmedMark != mark || trimmedSpace != space) {
+            chunks += pattern.copyOfRange(start, i) + intArrayOf(trimmedMark, trimmedSpace)
+            start = i + 2
+            sum = 0
+            i += 2
+            continue
+        }
+        sum += pair
+        i += 2
     }
     if (start < pattern.size) chunks += pattern.copyOfRange(start, pattern.size)
     return chunks

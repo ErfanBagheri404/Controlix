@@ -43,18 +43,29 @@ class TransmitChunkTest {
     }
 
     @Test
-    fun `single slice at the limit gets its own chunk`() {
-        val chunks = splitForTransmit(intArrayOf(2_000_000, 1))
+    fun `chunks start with a mark so on-off phase is preserved`() {
+        // CodeRabbit case: cutting after a space would turn that gap into a mark.
+        val p = intArrayOf(9000, 1_000_000, 560, 1_000_000)
+        val chunks = splitForTransmit(p)
         assertEquals(2, chunks.size)
-        assertArrayEquals(intArrayOf(2_000_000), chunks[0])
-        assertArrayEquals(intArrayOf(1), chunks[1])
+        assertArrayEquals(intArrayOf(9000, 1_000_000), chunks[0])
+        assertArrayEquals(intArrayOf(560, 1_000_000), chunks[1])
+        assertTrue(chunks.all { chunk -> chunk.sumOf { it.toLong() } <= MAX_XMIT_US })
     }
 
     @Test
-    fun `odd pattern splits without dropping its trailing slice`() {
-        val chunks = splitForTransmit(intArrayOf(1_500_000, 600_000, 100))
+    fun `oversized pair is trimmed to fit instead of rejected`() {
+        val chunks = splitForTransmit(intArrayOf(2_000_000, 1))
+        assertEquals(1, chunks.size)
+        assertEquals(2, chunks[0].size)
+        assertTrue(chunks[0].sumOf { it.toLong() } <= MAX_XMIT_US)
+    }
+
+    @Test
+    fun `pair that fills the cap starts a new chunk`() {
+        val chunks = splitForTransmit(intArrayOf(1_500_000, 500_000, 100, 1))
         assertEquals(2, chunks.size)
-        assertArrayEquals(intArrayOf(1_500_000), chunks[0])
-        assertArrayEquals(intArrayOf(600_000, 100), chunks[1])
+        assertArrayEquals(intArrayOf(1_500_000, 500_000), chunks[0])
+        assertArrayEquals(intArrayOf(100, 1), chunks[1])
     }
 }
