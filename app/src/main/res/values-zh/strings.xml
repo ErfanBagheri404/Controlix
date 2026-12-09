@@ -278,7 +278,7 @@
     <string name="widget_macro_title">宏小组件</string>
     <string name="widget_macro_pick">选择此小组件运行的宏。一个小组件对应一个宏；如需其他宏，请再添加小组件。</string>
     <string name="widget_macro_none">还没有宏——请先在 Controlix 中创建一个。</string>
-    <string name="widget_macro_steps">%1$d 步%2$s</string>
+    <string name="widget_macro_steps">步数：%1$d</string>
 
     <!-- Borrowed code -->
     <string name="borrowed_title">借用的代码</string>

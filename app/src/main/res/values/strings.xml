@@ -278,7 +278,7 @@
     <string name="widget_macro_title">Widget macro</string>
     <string name="widget_macro_pick">Pick the macro this widget runs. One widget, one macro; add another widget for another macro.</string>
     <string name="widget_macro_none">No macros yet — create one in Controlix first.</string>
-    <string name="widget_macro_steps">%1$d step%2$s</string>
+    <string name="widget_macro_steps">Steps: %1$d</string>
 
     <!-- Borrowed code -->
     <string name="borrowed_title">Borrowed code</string>

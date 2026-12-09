@@ -278,7 +278,7 @@
     <string name="widget_macro_title">ماکروی ویجت</string>
     <string name="widget_macro_pick">ماکرویی را که این ویجت اجرا می‌کند انتخاب کنید. هر ویجت، یک ماکرو؛ برای ماکروی دیگر، ویجت دیگری اضافه کنید.</string>
     <string name="widget_macro_none">هنوز ماکرویی نیست — اول در Controlix یکی بسازید.</string>
-    <string name="widget_macro_steps">%1$d گام</string>
+    <string name="widget_macro_steps">تعداد گام: %1$d</string>
 
     <!-- Borrowed code -->
     <string name="borrowed_title">کد قرض‌گرفته</string>

@@ -110,7 +110,7 @@ private fun WidgetMacroConfigureScreen(
                         Column(Modifier.weight(1f)) {
                             Text(macro.displayName(tr(R.string.macros_default_name, macro.steps.size)), style = MaterialTheme.typography.titleMedium)
                             Text(
-                                tr(R.string.widget_macro_steps, macro.steps.size, if (macro.steps.size == 1) "" else "s"),
+                                tr(R.string.widget_macro_steps, macro.steps.size),
                                 style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
