@@ -549,6 +549,7 @@
     <string name="menu_language">به زبان</string>
     <string name="lang_english">English</string>
     <string name="lang_farsi">فارسی</string>
+    <string name="lang_chinese">中文</string>
     <string name="dbh_unusable_row">این الگو قابل گسترش نیست</string>
     <string name="backup_ctx_object">%1$s باید یک شیء باشد</string>
     <string name="backup_ctx_array">%1$s باید یک آرایه باشد</string>

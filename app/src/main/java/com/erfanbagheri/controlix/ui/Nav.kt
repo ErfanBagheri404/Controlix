@@ -75,6 +75,8 @@ import kotlinx.coroutines.withContext
 import java.time.LocalDate
 import com.erfanbagheri.controlix.tr
 import com.erfanbagheri.controlix.isFa
+import com.erfanbagheri.controlix.language
+import com.erfanbagheri.controlix.locale
 import com.erfanbagheri.controlix.setLanguage
 import com.erfanbagheri.controlix.R
 import com.erfanbagheri.controlix.data.Copy
@@ -844,7 +846,14 @@ private fun LanguageRow() {
     val ctx = LocalContext.current
     Row(
         Modifier.fillMaxWidth().pressable {
-            setLanguage(if (isFa()) "en" else "fa")
+            val current = language().ifEmpty { locale().language }
+            setLanguage(
+                when (current) {
+                    "en" -> "fa"
+                    "fa" -> "zh"
+                    else -> "en"
+                }
+            )
             (ctx as? Activity)?.recreate()
         }.padding(vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -856,7 +865,11 @@ private fun LanguageRow() {
             modifier = Modifier.weight(1f),
         )
         Text(
-            if (isFa()) tr(R.string.lang_farsi) else tr(R.string.lang_english),
+            when (language().ifEmpty { locale().language }) {
+                "fa" -> tr(R.string.lang_farsi)
+                "zh" -> tr(R.string.lang_chinese)
+                else -> tr(R.string.lang_english)
+            },
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

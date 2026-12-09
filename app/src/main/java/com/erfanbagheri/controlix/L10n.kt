@@ -19,7 +19,7 @@ import java.util.Locale
 private const val LANG_PREFS = "controlix_lang"
 private const val LANG_KEY = "lang"
 
-/** "" = follow the system/per-app locale; "en"/"fa" = in-app override. */
+/** "" = follow the system/per-app locale; "en"/"fa"/"zh" = in-app override. */
 private var forcedLang: String = ""
 
 private var rawContext: Context? = null
@@ -80,7 +80,7 @@ fun l10nInit(context: Context) {
 }
 
 /**
- * Picks the in-app language: "" follows the system, "en"/"fa" override it.
+ * Picks the in-app language: "" follows the system, "en"/"fa"/"zh" override it.
  * Callers recreate the activity so composition (and RTL) re-derives.
  */
 fun setLanguage(lang: String) {
@@ -92,7 +92,7 @@ fun setLanguage(lang: String) {
     appContext = wrapLocale(raw, lang)
 }
 
-/** The current in-app language choice: "", "en" or "fa". */
+/** The current in-app language choice: "", "en", "fa" or "zh". */
 fun language(): String = forcedLang
 
 /** Resolves a string resource under the current locale. Format args supported. */
