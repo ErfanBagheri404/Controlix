@@ -844,9 +844,12 @@ private fun DrawerRow(icon: ActionIcon, label: String, onClick: () -> Unit) {
 @Composable
 private fun LanguageRow() {
     val ctx = LocalContext.current
+    // Unsupported system locales display English, so treat them as English
+    // before cycling — otherwise the first tap writes "en" and nothing changes.
+    val current = language().ifEmpty { locale().language }
+        .takeIf { it == "en" || it == "fa" || it == "zh" } ?: "en"
     Row(
         Modifier.fillMaxWidth().pressable {
-            val current = language().ifEmpty { locale().language }
             setLanguage(
                 when (current) {
                     "en" -> "fa"
@@ -865,7 +868,7 @@ private fun LanguageRow() {
             modifier = Modifier.weight(1f),
         )
         Text(
-            when (language().ifEmpty { locale().language }) {
+            when (current) {
                 "fa" -> tr(R.string.lang_farsi)
                 "zh" -> tr(R.string.lang_chinese)
                 else -> tr(R.string.lang_english)
