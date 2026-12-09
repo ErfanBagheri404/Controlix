@@ -19,8 +19,11 @@ import java.util.Locale
 private const val LANG_PREFS = "controlix_lang"
 private const val LANG_KEY = "lang"
 
-/** "" = follow the system/per-app locale; "en"/"fa"/"zh" = in-app override. */
+/** "" = follow the system/per-app locale; "en"/"fa"/"zh-Hans" = in-app override. */
 private var forcedLang: String = ""
+
+/** "zh" predates script-qualified resources; resolve it to Simplified Chinese. */
+private fun canonicalLang(lang: String): String = if (lang == "zh") "zh-Hans" else lang
 
 private var rawContext: Context? = null
 private var appContext: Context? = null
@@ -32,7 +35,9 @@ private var appContext: Context? = null
  * with no extra dependency.
  */
 fun l10nApply(base: Context): Context {
-    val lang = base.getSharedPreferences(LANG_PREFS, Context.MODE_PRIVATE).getString(LANG_KEY, "").orEmpty()
+    val lang = canonicalLang(
+        base.getSharedPreferences(LANG_PREFS, Context.MODE_PRIVATE).getString(LANG_KEY, "").orEmpty()
+    )
     forcedLang = lang
     // Rebuild the tr() context from scratch. The system per-app language switch
     // (localeConfig) never calls setLanguage, so this is the only place that can
@@ -54,7 +59,7 @@ fun l10nApply(base: Context): Context {
  */
 private fun trContext(base: Context, lang: String): Context {
     val app = base.applicationContext ?: base
-    val locales = if (lang.isNotEmpty()) android.os.LocaleList(Locale(lang))
+    val locales = if (lang.isNotEmpty()) android.os.LocaleList(Locale.forLanguageTag(lang))
                   else base.resources.configuration.locales
     val first = locales.get(0) ?: Locale.getDefault()
     val conf = Configuration(app.resources.configuration)
@@ -65,7 +70,7 @@ private fun trContext(base: Context, lang: String): Context {
 
 private fun wrapLocale(base: Context, lang: String): Context {
     if (lang.isEmpty()) return base
-    val locale = Locale(lang)
+    val locale = Locale.forLanguageTag(lang)
     val conf = Configuration(base.resources.configuration)
     conf.setLocales(android.os.LocaleList(locale))
     conf.setLayoutDirection(locale)
@@ -75,24 +80,27 @@ private fun wrapLocale(base: Context, lang: String): Context {
 fun l10nInit(context: Context) {
     val raw = context.applicationContext
     rawContext = raw
-    forcedLang = raw.getSharedPreferences(LANG_PREFS, Context.MODE_PRIVATE).getString(LANG_KEY, "").orEmpty()
+    forcedLang = canonicalLang(
+        raw.getSharedPreferences(LANG_PREFS, Context.MODE_PRIVATE).getString(LANG_KEY, "").orEmpty()
+    )
     appContext = wrapLocale(raw, forcedLang)
 }
 
 /**
- * Picks the in-app language: "" follows the system, "en"/"fa"/"zh" override it.
+ * Picks the in-app language: "" follows the system, "en"/"fa"/"zh-Hans" override it.
  * Callers recreate the activity so composition (and RTL) re-derives.
  */
 fun setLanguage(lang: String) {
     val raw = rawContext ?: return
+    val tag = canonicalLang(lang)
     // commit(): recreate() below re-reads this pref synchronously —
     // apply() races and the old locale wins until a cold restart.
-    raw.getSharedPreferences(LANG_PREFS, Context.MODE_PRIVATE).edit().putString(LANG_KEY, lang).commit()
-    forcedLang = lang
-    appContext = wrapLocale(raw, lang)
+    raw.getSharedPreferences(LANG_PREFS, Context.MODE_PRIVATE).edit().putString(LANG_KEY, tag).commit()
+    forcedLang = tag
+    appContext = wrapLocale(raw, tag)
 }
 
-/** The current in-app language choice: "", "en", "fa" or "zh". */
+/** The current in-app language choice: "", "en", "fa" or "zh-Hans". */
 fun language(): String = forcedLang
 
 /** Resolves a string resource under the current locale. Format args supported. */
@@ -104,7 +112,7 @@ fun tr(id: Int, vararg args: Any?): String {
 
 /** The effective locale — for formatters (dates) that follow it. */
 fun locale(): Locale =
-    if (forcedLang.isNotEmpty()) Locale(forcedLang)
+    if (forcedLang.isNotEmpty()) Locale.forLanguageTag(forcedLang)
     else appContext?.resources?.configuration?.locales?.get(0) ?: Locale.getDefault()
 
 /** True when the effective app locale is Persian — drives Yekan Bakh typography. */

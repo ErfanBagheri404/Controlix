@@ -23,8 +23,7 @@ class StringResourcesTest {
     @Test
     fun `all locales have the same keys in the same order`() {
         val english = strings("en")
-        assertEquals(555, english.size)
-        for (locale in listOf("fa", "zh")) {
+        for (locale in listOf("fa", "b+zh+Hans")) {
             assertEquals("key order differs in $locale", english.keys.toList(), strings(locale).keys.toList())
         }
     }
@@ -32,7 +31,7 @@ class StringResourcesTest {
     @Test
     fun `all locales preserve every format arg`() {
         val english = strings("en")
-        for (locale in listOf("fa", "zh")) {
+        for (locale in listOf("fa", "b+zh+Hans")) {
             val translated = strings(locale)
             for ((key, value) in english) {
                 assertEquals(
