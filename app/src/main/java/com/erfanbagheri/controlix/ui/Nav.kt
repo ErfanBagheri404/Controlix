@@ -75,6 +75,8 @@ import kotlinx.coroutines.withContext
 import java.time.LocalDate
 import com.erfanbagheri.controlix.tr
 import com.erfanbagheri.controlix.isFa
+import com.erfanbagheri.controlix.language
+import com.erfanbagheri.controlix.locale
 import com.erfanbagheri.controlix.setLanguage
 import com.erfanbagheri.controlix.R
 import com.erfanbagheri.controlix.data.Copy
@@ -838,13 +840,25 @@ private fun DrawerRow(icon: ActionIcon, label: String, onClick: () -> Unit) {
     }
 }
 
-/** In-app language: cycles English ↔ فارسی, recreates the activity so RTL/type re-derive. */
+/**
+ * In-app language: cycles English → Farsi → Simplified Chinese → English,
+ * recreating the activity so RTL/type re-derive.
+ */
 @Composable
 private fun LanguageRow() {
     val ctx = LocalContext.current
+    val current = effectiveLanguage()
     Row(
         Modifier.fillMaxWidth().pressable {
-            setLanguage(if (isFa()) "en" else "fa")
+            // Re-read per tap: a second tap before recreate() must advance
+            // from the language the first tap just wrote, not this composition.
+            setLanguage(
+                when (effectiveLanguage()) {
+                    "en" -> "fa"
+                    "fa" -> "zh-Hans"
+                    else -> "en"
+                }
+            )
             (ctx as? Activity)?.recreate()
         }.padding(vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -856,12 +870,33 @@ private fun LanguageRow() {
             modifier = Modifier.weight(1f),
         )
         Text(
-            if (isFa()) tr(R.string.lang_farsi) else tr(R.string.lang_english),
+            when (current) {
+                "fa" -> tr(R.string.lang_farsi)
+                "zh-Hans" -> tr(R.string.lang_chinese)
+                else -> tr(R.string.lang_english)
+            },
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.width(10.dp))
         ActionIconView(ActionIcon.ChevRight, 16.dp, MaterialTheme.colorScheme.onSurfaceVariant, autoMirror = true)
+    }
+}
+
+/**
+ * The language the picker is showing: the in-app override, else the supported
+ * system language. Unsupported locales (including Traditional Chinese, which
+ * has no resources) display English.
+ */
+private fun effectiveLanguage(): String {
+    val forced = language()
+    if (forced.isNotEmpty()) return forced
+    val loc = locale()
+    return when {
+        loc.language == "fa" -> "fa"
+        loc.language == "zh" && loc.script != "Hant" &&
+            loc.country != "TW" && loc.country != "HK" && loc.country != "MO" -> "zh-Hans"
+        else -> "en"
     }
 }
 

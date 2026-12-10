@@ -29,7 +29,6 @@ import com.erfanbagheri.controlix.locale
 import com.erfanbagheri.controlix.R
 import com.erfanbagheri.controlix.data.Copy
 
-private val DAY = DateTimeFormatter.ofPattern("EEE d MMM").withLocale(locale())
 private val TIME = DateTimeFormatter.ofPattern("HH:mm")
 
 /**
@@ -86,10 +85,11 @@ fun RecentSendsScreen(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         } else {
+            val dayFormat = DateTimeFormatter.ofPattern("EEE d MMM").withLocale(locale())
             LazyColumn(Modifier.weight(1f)) {
                 days.forEach { day ->
                     item(key = "d:${day.date}") {
-                        SectionHead(day.date.format(DAY))
+                        SectionHead(day.date.format(dayFormat))
                     }
                     items(day.entries, key = { "${day.date}:${it.epochMs}:${it.buttonName}" }) { e ->
                         SendRow(e, if (e.pattern.isEmpty()) null else ::refire)

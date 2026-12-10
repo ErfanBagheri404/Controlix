@@ -278,7 +278,7 @@
     <string name="widget_macro_title">Widget macro</string>
     <string name="widget_macro_pick">Pick the macro this widget runs. One widget, one macro; add another widget for another macro.</string>
     <string name="widget_macro_none">No macros yet — create one in Controlix first.</string>
-    <string name="widget_macro_steps">%1$d step%2$s</string>
+    <string name="widget_macro_steps">Steps: %1$d</string>
 
     <!-- Borrowed code -->
     <string name="borrowed_title">Borrowed code</string>
@@ -548,7 +548,8 @@
     <string name="share_scan_desc">Scan with another Controlix app to import this remote.</string>
     <string name="menu_language">Language</string>
     <string name="lang_english">English</string>
-    <string name="lang_farsi">Farsi</string>
+    <string name="lang_farsi">فارسی</string>
+    <string name="lang_chinese">中文</string>
     <string name="dbh_unusable_row">cannot expand this pattern</string>
     <string name="backup_ctx_object">%1$s must be an object</string>
     <string name="backup_ctx_array">%1$s must be an array</string>
