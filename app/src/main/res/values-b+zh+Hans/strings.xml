@@ -547,7 +547,9 @@
     <string name="share_qr_desc_full">此代码包含全部 %1$d 个按键，任何 Controlix 手机均可导入。</string>
     <string name="share_scan_desc">使用另一台 Controlix 应用扫描以导入此遥控器。</string>
     <string name="menu_language">语言</string>
-    <string name="lang_english">英语</string>
+    <string name="language_system">系统默认</string>
+    <string name="language_search">搜索语言</string>
+    <string name="lang_english">English</string>
     <string name="lang_farsi">فارسی</string>
     <string name="lang_chinese">中文</string>
     <string name="dbh_unusable_row">无法展开此波形</string>

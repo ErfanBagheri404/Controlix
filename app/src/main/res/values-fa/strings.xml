@@ -546,7 +546,9 @@
     <string name="ac_mode_fan_only">فقط فن</string>
     <string name="share_qr_desc_full">این کد همه ی %1$d کلید را دارد، بنابراین هر گوشی‌ی کنترلیکس می‌تواند آن را وارد کند.</string>
     <string name="share_scan_desc">برای وارد کردن این ریموت، با یک برنامهٔ دیگر کنترلیکس اسکن کنید.</string>
-    <string name="menu_language">به زبان</string>
+    <string name="menu_language">زبان</string>
+    <string name="language_system">پیش‌فرض سیستم</string>
+    <string name="language_search">جستجوی زبان‌ها</string>
     <string name="lang_english">English</string>
     <string name="lang_farsi">فارسی</string>
     <string name="lang_chinese">中文</string>

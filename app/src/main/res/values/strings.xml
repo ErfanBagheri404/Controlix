@@ -547,6 +547,8 @@
     <string name="share_qr_desc_full">This code carries all %1$d buttons, so any Controlix phone can import it.</string>
     <string name="share_scan_desc">Scan with another Controlix app to import this remote.</string>
     <string name="menu_language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_search">Search languages</string>
     <string name="lang_english">English</string>
     <string name="lang_farsi">فارسی</string>
     <string name="lang_chinese">中文</string>
