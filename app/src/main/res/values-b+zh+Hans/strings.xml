@@ -76,7 +76,7 @@
     <string name="backup_import">导入</string>
     <string name="backup_replace_confirm">替换为 %1$d 个设备、%2$d 个宏？</string>
     <string name="backup_lost_one">丢失了 %1$s——是否导入其余内容？</string>
-    <string name="backup_lost_many">丢失了 %1$d 个存储项（%2$s）——是否导入其余内容？</string>
+    <string name="backup_lost_many">丢失了 %1$d 个备份（%2$s）——是否导入其余内容？</string>
     <string name="backup_restored">备份已恢复</string>
     <string name="backup_restored_partial">已恢复，但无法读取：%1$s</string>
     <string name="backup_not_valid">不是有效的备份文件</string>
@@ -247,7 +247,7 @@
     <string name="analyzer_pick_button">选择一个按键以查看其脉冲时序、载波和协议。</string>
     <string name="analyzer_no_timing">此按键没有时序数据。</string>
     <string name="analyzer_summary">%1$s · %2$s · %3$d 个标记</string>
-    <string name="analyzer_mark_range">"标记 %1$d–%2$d 微秒 · "</string>
+    <string name="analyzer_mark_range">&quot;标记 %1$d–%2$d 微秒 · &quot;</string>
 
     <!-- Tile target -->
     <string name="tile_title">快捷设置磁贴目标</string>
@@ -547,7 +547,9 @@
     <string name="share_qr_desc_full">此代码包含全部 %1$d 个按键，任何 Controlix 手机均可导入。</string>
     <string name="share_scan_desc">使用另一台 Controlix 应用扫描以导入此遥控器。</string>
     <string name="menu_language">语言</string>
-    <string name="lang_english">英语</string>
+    <string name="language_system">系统默认</string>
+    <string name="language_search">搜索语言</string>
+    <string name="lang_english">English</string>
     <string name="lang_farsi">فارسی</string>
     <string name="lang_chinese">中文</string>
     <string name="dbh_unusable_row">无法展开此波形</string>

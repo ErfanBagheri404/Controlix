@@ -19,7 +19,7 @@ import java.util.Locale
 private const val LANG_PREFS = "controlix_lang"
 private const val LANG_KEY = "lang"
 
-/** "" = follow the system/per-app locale; "en"/"fa"/"zh-Hans" = in-app override. */
+/** "" = follow the system/per-app locale; any bundled BCP-47 tag = in-app override. */
 private var forcedLang: String = ""
 
 /** "zh" predates script-qualified resources; resolve it to Simplified Chinese. */
@@ -87,7 +87,7 @@ fun l10nInit(context: Context) {
 }
 
 /**
- * Picks the in-app language: "" follows the system, "en"/"fa"/"zh-Hans" override it.
+ * Picks the in-app language: "" follows the system, any bundled tag overrides it.
  * Callers recreate the activity so composition (and RTL) re-derives.
  */
 fun setLanguage(lang: String) {

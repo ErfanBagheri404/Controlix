@@ -74,7 +74,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.time.LocalDate
 import com.erfanbagheri.controlix.tr
-import com.erfanbagheri.controlix.isFa
 import com.erfanbagheri.controlix.language
 import com.erfanbagheri.controlix.locale
 import com.erfanbagheri.controlix.setLanguage
@@ -141,6 +140,7 @@ fun ControlixNav(ir: IrTransmitter, repo: IrCodeRepository?, coldStart: Boolean 
         )
     }
     val drawerState = rememberDrawerState(DrawerValue.Closed)
+    var languagePicker by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     val view = LocalView.current
     val toast = rememberToastState()
@@ -312,6 +312,7 @@ fun ControlixNav(ir: IrTransmitter, repo: IrCodeRepository?, coldStart: Boolean 
                     },
                     onRecentSends = { scope.launch { drawerState.close() }; route = Route.RecentSends },
                     onTileTarget = { scope.launch { drawerState.close() }; route = Route.TileTarget },
+                    onLanguage = { scope.launch { drawerState.close() }; languagePicker = true },
                 )
             },
         ) {
@@ -585,6 +586,18 @@ fun ControlixNav(ir: IrTransmitter, repo: IrCodeRepository?, coldStart: Boolean 
                 },
             )
         }
+        if (languagePicker) {
+            LanguageDialog(
+                current = language(),
+                onPick = { tag ->
+                    // Persist + recreate so RTL, type and every tr() derive again.
+                    setLanguage(tag)
+                    languagePicker = false
+                    (context as? Activity)?.recreate()
+                },
+                onDismiss = { languagePicker = false },
+            )
+        }
     }
 }
 
@@ -626,6 +639,7 @@ private fun MenuDrawer(
     updateStateLabel: String?,
     onRecentSends: () -> Unit,
     onTileTarget: () -> Unit,
+    onLanguage: () -> Unit,
 ) {
     ModalDrawerSheet(
         drawerContainerColor = MaterialTheme.colorScheme.background,
@@ -677,7 +691,7 @@ private fun MenuDrawer(
             SectionHead(tr(R.string.menu_appearance))
             DrawerToggle(tr(R.string.menu_dark_mode), ThemeState.isDark, ThemeState::toggleDark)
             DrawerToggle(tr(R.string.menu_animations), Feedback.animationsOn, Feedback::setAnimations)
-            LanguageRow()
+            LanguageRow(onLanguage)
 
             Spacer(Modifier.height(32.dp))
             SectionHead(tr(R.string.menu_settings))
@@ -841,26 +855,14 @@ private fun DrawerRow(icon: ActionIcon, label: String, onClick: () -> Unit) {
 }
 
 /**
- * In-app language: cycles English → Farsi → Simplified Chinese → English,
- * recreating the activity so RTL/type re-derive.
+ * In-app language row: opens the full picker. The label is the native name of
+ * whatever the app is currently resolving (override or system).
  */
 @Composable
-private fun LanguageRow() {
-    val ctx = LocalContext.current
+private fun LanguageRow(onClick: () -> Unit) {
     val current = effectiveLanguage()
     Row(
-        Modifier.fillMaxWidth().pressable {
-            // Re-read per tap: a second tap before recreate() must advance
-            // from the language the first tap just wrote, not this composition.
-            setLanguage(
-                when (effectiveLanguage()) {
-                    "en" -> "fa"
-                    "fa" -> "zh-Hans"
-                    else -> "en"
-                }
-            )
-            (ctx as? Activity)?.recreate()
-        }.padding(vertical = 14.dp),
+        Modifier.fillMaxWidth().pressable(onClick).padding(vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
@@ -870,11 +872,7 @@ private fun LanguageRow() {
             modifier = Modifier.weight(1f),
         )
         Text(
-            when (current) {
-                "fa" -> tr(R.string.lang_farsi)
-                "zh-Hans" -> tr(R.string.lang_chinese)
-                else -> tr(R.string.lang_english)
-            },
+            appLanguages.firstOrNull { it.tag == current }?.label ?: current,
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
@@ -884,20 +882,12 @@ private fun LanguageRow() {
 }
 
 /**
- * The language the picker is showing: the in-app override, else the supported
- * system language. Unsupported locales (including Traditional Chinese, which
- * has no resources) display English.
+ * The language the app is showing: the in-app override, else the closest
+ * bundled match for the system locale.
  */
 private fun effectiveLanguage(): String {
     val forced = language()
-    if (forced.isNotEmpty()) return forced
-    val loc = locale()
-    return when {
-        loc.language == "fa" -> "fa"
-        loc.language == "zh" && loc.script != "Hant" &&
-            loc.country != "TW" && loc.country != "HK" && loc.country != "MO" -> "zh-Hans"
-        else -> "en"
-    }
+    return if (forced.isNotEmpty()) forced else systemLanguage(locale())
 }
 
 @Composable
