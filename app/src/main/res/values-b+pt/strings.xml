@@ -17,7 +17,7 @@
   <string name="home_remote_removed">%1$s removido</string>
   <string name="home_delete">Excluir</string>
   <string name="home_undo">Desfazer</string>
-  <string name="menu">Cardápio</string>
+  <string name="menu">Menu</string>
   <string name="menu_air_conditioning">Ar condicionado</string>
   <string name="menu_tools">Ferramentas</string>
   <string name="menu_build_remote">Construir remotamente</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">Importar</string>
   <string name="backup_replace_confirm">Substituir por %1$d dispositivos, %2$d macros?</string>
   <string name="backup_lost_one">Perdeu %1$s — importar o resto?</string>
-  <string name="backup_lost_many">%1$d lojas perdidas (%2$s) — importar o restante?</string>
+  <string name="backup_lost_many">%1$d backups perdidos (%2$s) — importar o restante?</string>
   <string name="backup_restored">Backup restaurado</string>
   <string name="backup_restored_partial">Restaurado, mas não foi possível ler: %1$s</string>
   <string name="backup_not_valid">Não é um arquivo de backup válido</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Sequências que abrangem seus dispositivos. Um toque percorre toda a cadeia.</string>
   <string name="macros_add_device_first">Adicione um dispositivo primeiro – botões de reprodução de macros de seus controles remotos.</string>
   <string name="macros_sending">Enviando…</string>
-  <string name="macros_run">Corre</string>
+  <string name="macros_run">Executar</string>
   <string name="macros_tick_buttons">Marque os botões em ordem. Cada etapa mantém o dispositivo de onde veio.</string>
   <string name="macros_cancel">Cancelar</string>
   <string name="missing_title">Faltando um código?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">marcar</string>
   <string name="analyzer_space">espaço</string>
-  <string name="analyzer_us">%1$d nós</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Escolha um botão para ver seus tempos de pulso, operadora e protocolo.</string>
   <string name="analyzer_no_timing">Este botão não possui dados de tempo.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d notas</string>
-  <string name="analyzer_mark_range">&quot;marque %1$d–%2$d nós · &quot;</string>
+  <string name="analyzer_mark_range">&quot;marca %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Alvo do bloco</string>
   <string name="tile_pick_key">%1$s · escolha uma chave</string>
   <string name="tile_no_keys">Este controle remoto não resolve nenhuma chave, portanto não pode ser fixado.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Este controle remoto não possui tecla liga / desliga. Ele carrega: %1$s</string>
   <string name="ac_no_key_off">Este controle remoto não possui tecla de desligamento. Ele carrega: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Legal</string>
+  <string name="ac_mode_cool">Resfriamento</string>
   <string name="ac_mode_heat">Calor</string>
   <string name="ac_mode_dry">Seco</string>
   <string name="ac_mode_fan">Ventilador</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">A portadora deve ser %1$d-%2$d Hz (típico: 38.000).</string>
   <string name="contrib_pattern_count">O padrão precisa de uma contagem par de pelo menos %1$d durações (pares de marca/espaço, separados por espaço ou vírgula).</string>
   <string name="contrib_pattern_numeric">O padrão deve conter apenas números — &quot;%1$s&quot; não é uma duração.</string>
-  <string name="contrib_pattern_range">As durações devem ser positivas e no máximo %1$d nós.</string>
+  <string name="contrib_pattern_range">As durações devem ser positivas e no máximo %1$d µs.</string>
   <string name="dbh_remotes_note">cada linha remota no banco de dados empacotado</string>
   <string name="dbh_buttons_note">códigos que podem ser transmitidos</string>
   <string name="dbh_empty_note">enviado sem nenhum botão – pesquisável, mas incapaz de transmitir</string>
@@ -450,7 +450,7 @@
   <string name="up">Acima</string>
   <string name="down">Para baixo</string>
   <string name="left">Esquerda</string>
-  <string name="right">Certo</string>
+  <string name="right">Direita</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Abra Controlix para configurar</string>
   <string name="field_brand">Marca</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Coletores de pó</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Leitores de DVD</string>
-  <string name="cat_fans">Fãs</string>
+  <string name="cat_fans">Ventiladores</string>
   <string name="cat_fireplaces">Lareiras</string>
   <string name="cat_handicap_ceiling_lifts">Elevadores de teto para deficientes físicos</string>
   <string name="cat_head_units">Unidades principais</string>

@@ -66,7 +66,7 @@
   <string name="backup_import">가져오기</string>
   <string name="backup_replace_confirm">%1$d개의 장치, %2$d개의 매크로로 교체하시겠습니까?</string>
   <string name="backup_lost_one">%1$s 분실 — 나머지를 가져오시겠습니까?</string>
-  <string name="backup_lost_many">%1$d개의 매장(%2$s)이 손실되었습니다. 나머지를 가져오시겠습니까?</string>
+  <string name="backup_lost_many">%1$d개의 백업(%2$s)이 손실되었습니다. 나머지를 가져오시겠습니까?</string>
   <string name="backup_restored">백업이 복원되었습니다.</string>
   <string name="backup_restored_partial">복원되었으나 읽을 수 없음: %1$s</string>
   <string name="backup_not_valid">유효한 백업 파일이 아닙니다.</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">확인 실패 - GitHub에 도달할 수 없습니다.</string>
   <string name="update_modal_title">업데이트 가능</string>
   <string name="update_modal_body">%1$s 버전이 나왔습니다. 현재 %2$s에 있습니다.</string>
-  <string name="update_open_github">GitHub에 개장</string>
+  <string name="update_open_github">GitHub에서 열기</string>
   <string name="update_not_now">지금은 아님</string>
   <string name="dbhealth_title">데이터베이스 상태</string>
   <string name="dbhealth_intro">번들 코드 데이터베이스에 대한 읽기 전용 감사입니다. 아래의 모든 행은 있는 그대로 보고되며 삭제되거나 숨겨지는 것은 없습니다.</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">마크</string>
   <string name="analyzer_space">공간</string>
-  <string name="analyzer_us">우리 %1$d명</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">펄스 타이밍, 캐리어 및 프로토콜을 보려면 버튼을 선택하십시오.</string>
   <string name="analyzer_no_timing">이 버튼에는 타이밍 데이터가 없습니다.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d 마크</string>
-  <string name="analyzer_mark_range">&quot;%1$d–%2$d 우리를 표시 · &quot;</string>
+  <string name="analyzer_mark_range">&quot;%1$d–%2$d µs 표시 · &quot;</string>
   <string name="tile_title">타일 대상</string>
   <string name="tile_pick_key">%1$s · 키 선택</string>
   <string name="tile_no_keys">이 리모컨은 키를 확인하지 않으므로 고정할 수 없습니다.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">이 리모컨에는 전원 켜기 키가 없습니다. 다음을 포함합니다: %1$s</string>
   <string name="ac_no_key_off">이 리모컨에는 전원 끄기 키가 없습니다. 다음을 포함합니다: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">멋지다</string>
+  <string name="ac_mode_cool">냉방</string>
   <string name="ac_mode_heat">열</string>
   <string name="ac_mode_dry">건조</string>
   <string name="ac_mode_fan">팬</string>
@@ -328,7 +328,7 @@
   <string name="home_share_desc">QR 코드 표시</string>
   <string name="macros_new">새 매크로</string>
   <string name="macros_save">저장</string>
-  <string name="macros_save_count">저장(%1$d)</string>
+  <string name="macros_save_count">저장 (%1$d)</string>
   <string name="macros_default_name">매크로 %1$d단계</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
   <string name="macros_more_steps">%1$s → +%2$d</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">반송파는 %1$d-%2$dHz(일반: 38000)여야 합니다.</string>
   <string name="contrib_pattern_count">패턴에는 최소 %1$d 기간(표시/공백 쌍, 공백 또는 쉼표로 구분)의 짝수가 필요합니다.</string>
   <string name="contrib_pattern_numeric">패턴은 숫자로만 구성되어야 합니다. &quot;%1$s&quot;는 기간이 아닙니다.</string>
-  <string name="contrib_pattern_range">기간은 양수여야 하며 최대 %1$d초여야 합니다.</string>
+  <string name="contrib_pattern_range">기간은 양수여야 하며 최대 %1$dµs여야 합니다.</string>
   <string name="dbh_remotes_note">번들 DB의 모든 원격 행</string>
   <string name="dbh_buttons_note">전송할 수 있는 코드</string>
   <string name="dbh_empty_note">버튼이 전혀 없는 상태로 배송됨 - 검색은 가능하지만 전송할 수 없음</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">집진기</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD 플레이어</string>
-  <string name="cat_fans">팬</string>
+  <string name="cat_fans">선풍기</string>
   <string name="cat_fireplaces">벽난로</string>
   <string name="cat_handicap_ceiling_lifts">장애인 천장 리프트</string>
   <string name="cat_head_units">헤드 유닛</string>

@@ -33,7 +33,7 @@
   <string name="menu_automation">स्वचालन</string>
   <string name="menu_allow_external_broadcasts">बाहरी प्रसारण की अनुमति दें</string>
   <string name="menu_set_broadcast_token">प्रसारण टोकन सेट करें (अनुशंसित)</string>
-  <string name="menu_token_warning">कोई टोकन नहीं: इस फ़ोन पर कोई भी ऐप कोड सक्रिय कर सकता है। एक को सेट करने से यह क्लिपबोर्ड पर कॉपी हो जाता है - प्रत्येक कार्य में --es टोकन &lt;मान&gt; जोड़ें।</string>
+  <string name="menu_token_warning">कोई टोकन नहीं: इस फ़ोन पर कोई भी ऐप कोड सक्रिय कर सकता है। एक को सेट करने से यह क्लिपबोर्ड पर कॉपी हो जाता है - प्रत्येक कार्य में --es token &lt;value&gt; जोड़ें।</string>
   <string name="menu_rotate_token">टोकन घुमाएँ (नए मान की प्रतिलिपि बनाएँ)</string>
   <string name="menu_token_command">टोकन: %1$s\n --es रिमोट_नाम &quot;TV&quot; --es बटन पावर --es टोकन %2$s</string>
   <string name="menu_transmitter">ट्रांसमीटर</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">आयात करें</string>
   <string name="backup_replace_confirm">%1$d डिवाइस, %2$d मैक्रोज़ से बदलें?</string>
   <string name="backup_lost_one">%1$s खो गया — शेष आयात करें?</string>
-  <string name="backup_lost_many">%1$d स्टोर खो गए (%2$s) — शेष आयात करें?</string>
+  <string name="backup_lost_many">%1$d बैकअप खो गए (%2$s) — शेष आयात करें?</string>
   <string name="backup_restored">बैकअप पुनर्स्थापित किया गया</string>
   <string name="backup_restored_partial">पुनर्स्थापित किया गया, लेकिन पढ़ा नहीं जा सका: %1$s</string>
   <string name="backup_not_valid">वैध बैकअप फ़ाइल नहीं है</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">अनुक्रम जो आपके डिवाइस तक फैले हुए हैं। एक नल पूरी शृंखला चलाता है।</string>
   <string name="macros_add_device_first">पहले एक डिवाइस जोड़ें - अपने रिमोट से मैक्रोज़ रीप्ले बटन।</string>
   <string name="macros_sending">भेजा जा रहा है...</string>
-  <string name="macros_run">भागो</string>
+  <string name="macros_run">चलाएँ</string>
   <string name="macros_tick_buttons">बटनों को क्रम से टिक करें. प्रत्येक चरण उस डिवाइस को रखता है जिससे वह आया है।</string>
   <string name="macros_cancel">रद्द करें</string>
   <string name="missing_title">कोई कोड गुम है?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">निशान</string>
   <string name="analyzer_space">अंतरिक्ष</string>
-  <string name="analyzer_us">%1$d हमें</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">इसकी पल्स टाइमिंग, कैरियर और प्रोटोकॉल देखने के लिए एक बटन चुनें।</string>
   <string name="analyzer_no_timing">इस बटन में कोई समय संबंधी डेटा नहीं है.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d अंक</string>
-  <string name="analyzer_mark_range">&quot;हमें %1$d–%2$d चिह्नित करें · &quot;</string>
+  <string name="analyzer_mark_range">&quot;%1$d–%2$d µs चिह्न · &quot;</string>
   <string name="tile_title">टाइल लक्ष्य</string>
   <string name="tile_pick_key">%1$s · एक कुंजी चुनें</string>
   <string name="tile_no_keys">यह रिमोट किसी भी कुंजी का समाधान नहीं करता है, इसलिए इसे पिन नहीं किया जा सकता है।</string>
@@ -247,7 +247,7 @@
   <string name="ac_power">शक्ति</string>
   <string name="ac_fan">पंखा</string>
   <string name="ac_swing">झूला</string>
-  <string name="ac_on">पर</string>
+  <string name="ac_on">चालू</string>
   <string name="ac_off">बंद</string>
   <string name="ac_temp">%1$d°C</string>
   <string name="ac_no_usable">इस रिमोट के डेटाबेस में कोई उपयोग योग्य AC कोड नहीं है।</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">इस रिमोट में कोई पावर-ऑन कुंजी नहीं है। इसमें: %1$s शामिल है</string>
   <string name="ac_no_key_off">इस रिमोट में कोई पावर-ऑफ कुंजी नहीं है। इसमें: %1$s शामिल है</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">मस्त</string>
+  <string name="ac_mode_cool">कूलिंग</string>
   <string name="ac_mode_heat">गरमी</string>
   <string name="ac_mode_dry">सूखा</string>
   <string name="ac_mode_fan">पंखा</string>
@@ -450,7 +450,7 @@
   <string name="up">ऊपर</string>
   <string name="down">नीचे</string>
   <string name="left">वाम</string>
-  <string name="right">ठीक है</string>
+  <string name="right">दायाँ</string>
   <string name="ok">ठीक है</string>
   <string name="widget_open_setup">सेट अप करने के लिए Controlix खोलें</string>
   <string name="field_brand">ब्रांड</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">धूल संग्राहक</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">डीवीडी प्लेयर</string>
-  <string name="cat_fans">प्रशंसक</string>
+  <string name="cat_fans">पंखे</string>
   <string name="cat_fireplaces">चिमनियाँ</string>
   <string name="cat_handicap_ceiling_lifts">विकलांग छत लिफ्टें</string>
   <string name="cat_head_units">प्रमुख इकाइयाँ</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">चित्र फ़्रेम</string>
   <string name="cat_projectors">प्रोजेक्टर</string>
   <string name="cat_soundbars">साउंडबार</string>
-  <string name="cat_speakers">वक्ता</string>
+  <string name="cat_speakers">स्पीकर</string>
   <string name="cat_streaming_devices">स्ट्रीमिंग डिवाइस</string>
   <string name="cat_touchscreen_displays">टचस्क्रीन डिस्प्ले</string>
   <string name="cat_toys">खिलौने</string>

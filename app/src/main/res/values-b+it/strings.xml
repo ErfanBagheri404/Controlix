@@ -66,7 +66,7 @@
   <string name="backup_import">Importa</string>
   <string name="backup_replace_confirm">Sostituire con %1$d dispositivi, %2$d macro?</string>
   <string name="backup_lost_one">%1$s persi: importare il resto?</string>
-  <string name="backup_lost_many">%1$d negozi persi (%2$s): importare il resto?</string>
+  <string name="backup_lost_many">%1$d backup persi (%2$s): importare il resto?</string>
   <string name="backup_restored">Backup ripristinato</string>
   <string name="backup_restored_partial">Ripristinato, ma impossibile leggere: %1$s</string>
   <string name="backup_not_valid">Non è un file di backup valido</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Controllo fallito: impossibile raggiungere GitHub</string>
   <string name="update_modal_title">Aggiornamento disponibile</string>
   <string name="update_modal_body">La versione %1$s è disponibile. Sei su %2$s.</string>
-  <string name="update_open_github">Aperto il GitHub</string>
+  <string name="update_open_github">Apri su GitHub</string>
   <string name="update_not_now">Non ora</string>
   <string name="dbhealth_title">Integrità del database</string>
   <string name="dbhealth_intro">Controllo di sola lettura del database del codice in bundle. Ogni riga seguente viene segnalata così com\'è: nulla viene eliminato o nascosto.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Sequenze che abbracciano i tuoi dispositivi. Un tocco fa funzionare l\'intera catena.</string>
   <string name="macros_add_device_first">Aggiungi prima un dispositivo: le macro riproducono i pulsanti dai tuoi telecomandi.</string>
   <string name="macros_sending">Invio…</string>
-  <string name="macros_run">Corri</string>
+  <string name="macros_run">Esegui</string>
   <string name="macros_tick_buttons">Spuntare i pulsanti in ordine. Ogni passaggio mantiene il dispositivo da cui proviene.</string>
   <string name="macros_cancel">Annulla</string>
   <string name="missing_title">Manca un codice?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">segnare</string>
   <string name="analyzer_space">spazio</string>
-  <string name="analyzer_us">%1$d noi</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Scegli un pulsante per visualizzarne i tempi degli impulsi, la portante e il protocollo.</string>
   <string name="analyzer_no_timing">Questo pulsante non ha dati di temporizzazione.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d punti</string>
-  <string name="analyzer_mark_range">&quot;segna %1$d–%2$d noi · &quot;</string>
+  <string name="analyzer_mark_range">&quot;segna %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Obiettivo della tessera</string>
   <string name="tile_pick_key">%1$s · scegli una chiave</string>
   <string name="tile_no_keys">Questo telecomando non risolve alcun tasto, quindi non può essere bloccato.</string>
@@ -247,7 +247,7 @@
   <string name="ac_power">Potenza</string>
   <string name="ac_fan">Ventilatore</string>
   <string name="ac_swing">Altalena</string>
-  <string name="ac_on">Su</string>
+  <string name="ac_on">Acceso</string>
   <string name="ac_off">Spento</string>
   <string name="ac_temp">%1$d°C</string>
   <string name="ac_no_usable">Questo telecomando non ha codici AC utilizzabili nel database.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Questo telecomando non ha una chiave di accensione. Trasporta: %1$s</string>
   <string name="ac_no_key_off">Questo telecomando non ha un tasto di spegnimento. Trasporta: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Fantastico</string>
+  <string name="ac_mode_cool">Raffreddamento</string>
   <string name="ac_mode_heat">Calore</string>
   <string name="ac_mode_dry">Asciutto</string>
   <string name="ac_mode_fan">Ventilatore</string>
@@ -328,7 +328,7 @@
   <string name="home_share_desc">mostra il codice QR</string>
   <string name="macros_new">Nuova macro</string>
   <string name="macros_save">Salva</string>
-  <string name="macros_save_count">Risparmia (%1$d)</string>
+  <string name="macros_save_count">Salva (%1$d)</string>
   <string name="macros_default_name">Macro %1$d passaggi</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
   <string name="macros_more_steps">%1$s → +%2$d</string>
@@ -450,7 +450,7 @@
   <string name="up">Su</string>
   <string name="down">Giù</string>
   <string name="left">A sinistra</string>
-  <string name="right">Giusto</string>
+  <string name="right">Destra</string>
   <string name="ok">Va bene</string>
   <string name="widget_open_setup">Apri Controlix per configurare</string>
   <string name="field_brand">Marchio</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Collettori di polveri</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Lettori DVD</string>
-  <string name="cat_fans">Tifosi</string>
+  <string name="cat_fans">Ventilatori</string>
   <string name="cat_fireplaces">Caminetti</string>
   <string name="cat_handicap_ceiling_lifts">Ascensori a soffitto per disabili</string>
   <string name="cat_head_units">Unità di testa</string>

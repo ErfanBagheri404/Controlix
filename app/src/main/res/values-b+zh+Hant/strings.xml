@@ -66,7 +66,7 @@
   <string name="backup_import">進口</string>
   <string name="backup_replace_confirm">替換為 %1$d 個裝置、%2$d 個巨集？</string>
   <string name="backup_lost_one">遺失 %1$s — 匯入其餘部分？</string>
-  <string name="backup_lost_many">遺失 %1$d 商店 (%2$s) — 導入其餘的嗎？</string>
+  <string name="backup_lost_many">遺失 %1$d 份備份 (%2$s) — 要匯入其餘的嗎？</string>
   <string name="backup_restored">備份已恢復</string>
   <string name="backup_restored_partial">已恢復，但無法讀取：%1$s</string>
   <string name="backup_not_valid">不是有效的備份文件</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">檢查失敗 - 無法到達 GitHub</string>
   <string name="update_modal_title">可用更新</string>
   <string name="update_modal_body">版本 %1$s 已發布。您在 %2$s。</string>
-  <string name="update_open_github">營業時間GitHub</string>
+  <string name="update_open_github">在 GitHub 開啟</string>
   <string name="update_not_now">現在不行</string>
   <string name="dbhealth_title">資料庫健康狀況</string>
   <string name="dbhealth_intro">捆綁代碼資料庫的唯讀審核。下面的每一行均按原樣報告 - 沒有任何內容被刪除或隱藏。</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">標記</string>
   <string name="analyzer_space">空間</string>
-  <string name="analyzer_us">%1$d 我們</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">選擇一個按鈕即可查看其脈衝時序、載波和協定。</string>
   <string name="analyzer_no_timing">該按鈕沒有計時資料。</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d 分</string>
-  <string name="analyzer_mark_range">“標記 %1$d–%2$d 我們·”</string>
+  <string name="analyzer_mark_range">&quot;標記 %1$d–%2$d 微秒 · &quot;</string>
   <string name="tile_title">平鋪目標</string>
   <string name="tile_pick_key">%1$s · 選擇一把鑰匙</string>
   <string name="tile_no_keys">此遙控器無法解析任何按鍵，因此無法固定。</string>
@@ -299,11 +299,11 @@
   <string name="ac_no_key_on">此遙控器沒有開機鍵。它攜帶：%1$s</string>
   <string name="ac_no_key_off">此遙控器沒有關機鍵。它攜帶：%1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">酷</string>
+  <string name="ac_mode_cool">製冷</string>
   <string name="ac_mode_heat">熱</string>
   <string name="ac_mode_dry">乾燥</string>
   <string name="ac_mode_fan">風扇</string>
-  <string name="ac_mode_auto">汽車</string>
+  <string name="ac_mode_auto">自動</string>
   <string name="builder_source_custom">客製化</string>
   <string name="builder_search_hint">鍵入以搜尋資料庫。</string>
   <string name="builder_no_match">沒有遙控器匹配。</string>
@@ -328,7 +328,7 @@
   <string name="home_share_desc">顯示QR代碼</string>
   <string name="macros_new">新宏</string>
   <string name="macros_save">儲存</string>
-  <string name="macros_save_count">節省 (%1$d)</string>
+  <string name="macros_save_count">儲存 (%1$d)</string>
   <string name="macros_default_name">宏%1$d步</string>
   <string name="macros_step_line">%1$d。 %2$s %3$s</string>
   <string name="macros_more_steps">%1$s → +%2$d</string>
@@ -356,7 +356,7 @@
   <string name="tools_fire_burst">火災測試爆破</string>
   <string name="tools_burst_sent">爆發了。看到閃爍了嗎？</string>
   <string name="tools_no_ir_device">該設備上沒有 IR 發射器</string>
-  <string name="ritual_action_power">壓力機功率</string>
+  <string name="ritual_action_power">按下電源鍵</string>
   <string name="ritual_action_vol_up">按音量調高</string>
   <string name="ritual_action_vol_down">按音量調低</string>
   <string name="ritual_action_mute">按靜音</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">載波必須為 %1$d-%2$d Hz（典型值：38000）。</string>
   <string name="contrib_pattern_count">模式需要至少 %1$d 持續時間的偶數計數（標記/空格對，空格或逗號分隔）。</string>
   <string name="contrib_pattern_numeric">模式只能是數字——“%1$s”不是持續時間。</string>
-  <string name="contrib_pattern_range">持續時間必須為正數且最多 %1$d 我們。</string>
+  <string name="contrib_pattern_range">持續時間必須為正數且最多 %1$d 微秒。</string>
   <string name="dbh_remotes_note">捆綁資料庫中的每個遠端行</string>
   <string name="dbh_buttons_note">可傳輸的程式碼</string>
   <string name="dbh_empty_note">根本沒有任何按鈕——可搜尋但無法傳輸</string>
@@ -518,7 +518,7 @@
   <string name="cat_cable_boxes">電纜盒</string>
   <string name="cat_cameras">相機</string>
   <string name="cat_car_multimedia">汽車多媒體</string>
-  <string name="cat_cctv">中央電視台</string>
+  <string name="cat_cctv">閉路電視</string>
   <string name="cat_cd_players">CD播放器</string>
   <string name="cat_clocks">鐘錶</string>
   <string name="cat_computers">電腦</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">除塵器</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD播放機</string>
-  <string name="cat_fans">粉絲</string>
+  <string name="cat_fans">風扇</string>
   <string name="cat_fireplaces">壁爐</string>
   <string name="cat_handicap_ceiling_lifts">殘障者天花升降機</string>
   <string name="cat_head_units">主機</string>

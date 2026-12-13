@@ -66,7 +66,7 @@
   <string name="backup_import">ייבוא</string>
   <string name="backup_replace_confirm">להחליף ב-%1$d מכשירים, %2$d פקודות מאקרו?</string>
   <string name="backup_lost_one">איבדת %1$s - לייבא את השאר?</string>
-  <string name="backup_lost_many">איבדת %1$d חנויות (%2$s) - לייבא את השאר?</string>
+  <string name="backup_lost_many">איבדת %1$d גיבויים (%2$s) - לייבא את השאר?</string>
   <string name="backup_restored">הגיבוי שוחזר</string>
   <string name="backup_restored_partial">שוחזר, אבל לא יכול היה לקרוא: %1$s</string>
   <string name="backup_not_valid">לא קובץ גיבוי חוקי</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">רצפים המשתרעים על המכשירים שלך. ברז אחד מפעיל את כל השרשרת.</string>
   <string name="macros_add_device_first">הוסף מכשיר קודם - פקודות מאקרו הפעלה חוזרות של לחצני השלטים שלך.</string>
   <string name="macros_sending">שולח...</string>
-  <string name="macros_run">רוץ</string>
+  <string name="macros_run">הפעל</string>
   <string name="macros_tick_buttons">סמן כפתורים לפי הסדר. כל שלב שומר על המכשיר ממנו הוא הגיע.</string>
   <string name="macros_cancel">בטל</string>
   <string name="missing_title">חסר לך קוד?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">לסמן</string>
   <string name="analyzer_space">שטח</string>
-  <string name="analyzer_us">%1$d אותנו</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">בחר כפתור כדי לראות את תזמוני הדופק, הספק והפרוטוקול שלו.</string>
   <string name="analyzer_no_timing">לחצן זה אין נתוני תזמון.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d סימנים</string>
-  <string name="analyzer_mark_range">&quot;סמן %1$d–%2$d אותנו · &quot;</string>
+  <string name="analyzer_mark_range">&quot;סימון %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">מטרת אריח</string>
   <string name="tile_pick_key">%1$s · בחר מפתח</string>
   <string name="tile_no_keys">השלט הזה לא פותר מפתחות, כך שלא ניתן להצמיד אותו.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">לשלט הזה אין מפתח הפעלה. הוא נושא: %1$s</string>
   <string name="ac_no_key_off">שלט זה אין מפתח כיבוי. הוא נושא: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">מגניב</string>
+  <string name="ac_mode_cool">קירור</string>
   <string name="ac_mode_heat">חום</string>
   <string name="ac_mode_dry">יבש</string>
   <string name="ac_mode_fan">מאוורר</string>
@@ -450,7 +450,7 @@
   <string name="up">למעלה</string>
   <string name="down">למטה</string>
   <string name="left">שמאל</string>
-  <string name="right">נכון</string>
+  <string name="right">ימין</string>
   <string name="ok">בסדר</string>
   <string name="widget_open_setup">פתח את Controlix כדי להגדיר</string>
   <string name="field_brand">מותג</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">קולטי אבק</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">נגני DVD</string>
-  <string name="cat_fans">מעריצים</string>
+  <string name="cat_fans">מאווררים</string>
   <string name="cat_fireplaces">קמינים</string>
   <string name="cat_handicap_ceiling_lifts">מעליות תקרת נכים</string>
   <string name="cat_head_units">יחידות ראש</string>

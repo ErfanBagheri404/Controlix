@@ -66,7 +66,7 @@
   <string name="backup_import">Tuo</string>
   <string name="backup_replace_confirm">Korvataanko %1$d laitteella, %2$d makrolla?</string>
   <string name="backup_lost_one">Kadonnut %1$s – tuodaanko loput?</string>
-  <string name="backup_lost_many">Kadonnut %1$d kauppaa (%2$s) – tuodaanko loput?</string>
+  <string name="backup_lost_many">Kadonnut %1$d varmuuskopiota (%2$s) – tuodaanko loput?</string>
   <string name="backup_restored">Varmuuskopio palautettu</string>
   <string name="backup_restored_partial">Palautettu, mutta ei voitu lukea: %1$s</string>
   <string name="backup_not_valid">Ei kelvollinen varmuuskopiotiedosto</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Sekvenssejä, jotka kattavat laitteesi. Yksi napautus ajaa koko ketjun.</string>
   <string name="macros_add_device_first">Lisää ensin laite – makrojen toistopainikkeet kaukosäätimestäsi.</string>
   <string name="macros_sending">Lähetetään…</string>
-  <string name="macros_run">Juokse</string>
+  <string name="macros_run">Suorita</string>
   <string name="macros_tick_buttons">Rastita painikkeet järjestyksessä. Jokainen vaihe säilyttää laitteen, josta se tuli.</string>
   <string name="macros_cancel">Peruuta</string>
   <string name="missing_title">Puuttuuko koodi?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">merkki</string>
   <string name="analyzer_space">tilaa</string>
-  <string name="analyzer_us">%1$d meitä</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Valitse painike nähdäksesi sen pulssiajoitukset, kantoaallon ja protokollan.</string>
   <string name="analyzer_no_timing">Tällä painikkeella ei ole ajoitustietoja.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d pistettä</string>
-  <string name="analyzer_mark_range">&quot;merkitkää %1$d–%2$d meille · &quot;</string>
+  <string name="analyzer_mark_range">&quot;merkki %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Laattojen kohde</string>
   <string name="tile_pick_key">%1$s · valitse avain</string>
   <string name="tile_no_keys">Tämä kaukosäädin ei ratkaise avaimia, joten sitä ei voi kiinnittää.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Tässä kaukosäätimessä ei ole virtanäppäintä. Se kuljettaa: %1$s</string>
   <string name="ac_no_key_off">Tässä kaukosäätimessä ei ole virtapainiketta. Se kuljettaa: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Siistiä</string>
+  <string name="ac_mode_cool">Jäähdytys</string>
   <string name="ac_mode_heat">Lämpö</string>
   <string name="ac_mode_dry">Kuiva</string>
   <string name="ac_mode_fan">Tuuletin</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Kantoaallon on oltava %1$d-%2$d Hz (tyypillinen: 38000).</string>
   <string name="contrib_pattern_count">Kuvio tarvitsee parillisen määrän vähintään %1$d kestoa (merkki/välilyönti parit, välilyönti tai pilkuilla erotettu).</string>
   <string name="contrib_pattern_numeric">Kuvio saa olla vain numeroita – &quot;%1$s&quot; ei ole kesto.</string>
-  <string name="contrib_pattern_range">Kestojen on oltava positiivisia ja enintään %1$d meitä.</string>
+  <string name="contrib_pattern_range">Kestojen on oltava positiivisia ja enintään %1$d µs.</string>
   <string name="dbh_remotes_note">jokaisella etärivillä niputetussa tietokannassa</string>
   <string name="dbh_buttons_note">koodeja, jotka voidaan lähettää</string>
   <string name="dbh_empty_note">toimitetaan ilman painikkeita – haettavissa, mutta ei voi lähettää</string>
@@ -450,7 +450,7 @@
   <string name="up">Ylös</string>
   <string name="down">Alas</string>
   <string name="left">Vasen</string>
-  <string name="right">Oikein</string>
+  <string name="right">Oikea</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Avaa Controlix määrittääksesi</string>
   <string name="field_brand">Tuotemerkki</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Pölynkerääjät</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD-soittimet</string>
-  <string name="cat_fans">Fanit</string>
+  <string name="cat_fans">Tuulettimet</string>
   <string name="cat_fireplaces">Takat</string>
   <string name="cat_handicap_ceiling_lifts">Liikuntarajoitteiset kattohissit</string>
   <string name="cat_head_units">Pääyksiköt</string>

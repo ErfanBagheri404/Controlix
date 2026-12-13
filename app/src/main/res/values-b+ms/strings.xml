@@ -66,7 +66,7 @@
   <string name="backup_import">Import</string>
   <string name="backup_replace_confirm">Gantikan dengan %1$d peranti, %2$d makro?</string>
   <string name="backup_lost_one">Hilang %1$s — import yang selebihnya?</string>
-  <string name="backup_lost_many">%1$d kedai hilang (%2$s) — import yang lain?</string>
+  <string name="backup_lost_many">%1$d sandaran hilang (%2$s) — import yang lain?</string>
   <string name="backup_restored">Sandaran dipulihkan</string>
   <string name="backup_restored_partial">Dipulihkan, tetapi tidak dapat membaca: %1$s</string>
   <string name="backup_not_valid">Bukan fail sandaran yang sah</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Urutan yang merangkumi peranti anda. Satu ketukan mengalirkan keseluruhan rantai.</string>
   <string name="macros_add_device_first">Tambah peranti dahulu — butang main semula makro daripada alat kawalan jauh anda.</string>
   <string name="macros_sending">Menghantar…</string>
-  <string name="macros_run">Lari</string>
+  <string name="macros_run">Jalankan</string>
   <string name="macros_tick_buttons">Tandakan butang mengikut urutan. Setiap langkah mengekalkan peranti asalnya.</string>
   <string name="macros_cancel">Batal</string>
   <string name="missing_title">Tiada kod?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">tanda</string>
   <string name="analyzer_space">angkasa lepas</string>
-  <string name="analyzer_us">%1$d kami</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Pilih butang untuk melihat pemasaan nadi, pembawa dan protokolnya.</string>
   <string name="analyzer_no_timing">Butang ini tidak mempunyai data masa.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d markah</string>
-  <string name="analyzer_mark_range">&quot;tanda %1$d–%2$d kami · &quot;</string>
+  <string name="analyzer_mark_range">&quot;tanda %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Sasaran jubin</string>
   <string name="tile_pick_key">%1$s · pilih kunci</string>
   <string name="tile_no_keys">Alat kawalan jauh ini tidak menyelesaikan sebarang kekunci, jadi ia tidak boleh disematkan.</string>
@@ -299,12 +299,12 @@
   <string name="ac_no_key_on">Alat kawalan jauh ini tidak mempunyai kunci kuasa hidup. Ia membawa: %1$s</string>
   <string name="ac_no_key_off">Alat kawalan jauh ini tidak mempunyai kunci mati. Ia membawa: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Sejuk</string>
+  <string name="ac_mode_cool">Penyejukan</string>
   <string name="ac_mode_heat">Panas</string>
   <string name="ac_mode_dry">Kering</string>
   <string name="ac_mode_fan">kipas</string>
   <string name="ac_mode_auto">Auto</string>
-  <string name="builder_source_custom">Adat</string>
+  <string name="builder_source_custom">Tersuai</string>
   <string name="builder_search_hint">Taip untuk mencari pangkalan data.</string>
   <string name="builder_no_match">Tiada alat kawalan jauh sepadan.</string>
   <string name="home_scene_self">%1$s: rujukan adegan itu sendiri.</string>
@@ -327,7 +327,7 @@
   <string name="home_unpin_desc">keluarkan bintang itu</string>
   <string name="home_share_desc">tunjukkan kod QR</string>
   <string name="macros_new">Makro baharu</string>
-  <string name="macros_save">Jimat</string>
+  <string name="macros_save">Simpan</string>
   <string name="macros_save_count">Simpan (%1$d)</string>
   <string name="macros_default_name">Makro %1$d langkah</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Pembawa mestilah %1$d-%2$d Hz (biasa: 38000).</string>
   <string name="contrib_pattern_count">Corak memerlukan kiraan genap sekurang-kurangnya %1$d tempoh (pasangan tanda/ruang, ruang atau dipisahkan koma).</string>
   <string name="contrib_pattern_numeric">Corak mestilah nombor sahaja — &quot;%1$s&quot; bukan tempoh.</string>
-  <string name="contrib_pattern_range">Tempoh mesti positif dan paling banyak %1$d kami.</string>
+  <string name="contrib_pattern_range">Tempoh mesti positif dan paling banyak %1$d µs.</string>
   <string name="dbh_remotes_note">setiap baris jauh dalam DB yang digabungkan</string>
   <string name="dbh_buttons_note">kod yang boleh dihantar</string>
   <string name="dbh_empty_note">dihantar tanpa butang sama sekali — boleh dicari tetapi tidak dapat dihantar</string>
@@ -450,7 +450,7 @@
   <string name="up">Naik</string>
   <string name="down">Bawah</string>
   <string name="left">kiri</string>
-  <string name="right">Betul</string>
+  <string name="right">Kanan</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Buka Controlix untuk menyediakan</string>
   <string name="field_brand">Jenama</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Pengumpul Habuk</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Pemain DVD</string>
-  <string name="cat_fans">Peminat</string>
+  <string name="cat_fans">Kipas</string>
   <string name="cat_fireplaces">pendiangan</string>
   <string name="cat_handicap_ceiling_lifts">Lif Siling Cacat</string>
   <string name="cat_head_units">Ketua Unit</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">Bingkai Gambar</string>
   <string name="cat_projectors">Projektor</string>
   <string name="cat_soundbars">SoundBars</string>
-  <string name="cat_speakers">Penceramah</string>
+  <string name="cat_speakers">Speaker</string>
   <string name="cat_streaming_devices">Peranti Penstriman</string>
   <string name="cat_touchscreen_displays">Paparan Skrin Sentuh</string>
   <string name="cat_toys">mainan</string>

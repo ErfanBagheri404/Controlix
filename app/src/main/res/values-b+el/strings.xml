@@ -66,7 +66,7 @@
   <string name="backup_import">Εισαγωγή</string>
   <string name="backup_replace_confirm">Αντικατάσταση με %1$d συσκευές, %2$d μακροεντολές;</string>
   <string name="backup_lost_one">Έχασε το %1$s — εισαγωγή των υπολοίπων;</string>
-  <string name="backup_lost_many">Χάσατε %1$d καταστήματα (%2$s) — εισαγωγή των υπολοίπων;</string>
+  <string name="backup_lost_many">Χάσατε %1$d αντίγραφα ασφαλείας (%2$s) — εισαγωγή των υπολοίπων;</string>
   <string name="backup_restored">Έγινε επαναφορά του αντιγράφου ασφαλείας</string>
   <string name="backup_restored_partial">Έγινε επαναφορά, αλλά δεν ήταν δυνατή η ανάγνωση: %1$s</string>
   <string name="backup_not_valid">Δεν είναι έγκυρο αρχείο αντιγράφου ασφαλείας</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Ο έλεγχος απέτυχε - δεν ήταν δυνατή η πρόσβαση στο GitHub</string>
   <string name="update_modal_title">Διαθέσιμη ενημέρωση</string>
   <string name="update_modal_body">Η έκδοση %1$s έχει κυκλοφορήσει. Είστε στο %2$s.</string>
-  <string name="update_open_github">Ανοίξτε το GitHub</string>
+  <string name="update_open_github">Άνοιγμα στο GitHub</string>
   <string name="update_not_now">Όχι τώρα</string>
   <string name="dbhealth_title">Υγεία βάσης δεδομένων</string>
   <string name="dbhealth_intro">Έλεγχος μόνο για ανάγνωση της ομαδοποιημένης βάσης δεδομένων κώδικα. Κάθε σειρά παρακάτω αναφέρεται ως έχει — τίποτα δεν διαγράφεται ή κρύβεται.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Ακολουθίες που καλύπτουν τις συσκευές σας. Ένα πάτημα τρέχει όλη την αλυσίδα.</string>
   <string name="macros_add_device_first">Προσθέστε πρώτα μια συσκευή — κουμπιά επανάληψης μακροεντολών από τα τηλεχειριστήριά σας.</string>
   <string name="macros_sending">Αποστολή…</string>
-  <string name="macros_run">Τρέξε</string>
+  <string name="macros_run">Εκτέλεση</string>
   <string name="macros_tick_buttons">Σημειώστε τα κουμπιά με τη σειρά. Κάθε βήμα διατηρεί τη συσκευή από την οποία προήλθε.</string>
   <string name="macros_cancel">Ακύρωση</string>
   <string name="missing_title">Σας λείπει κωδικός;</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">σήμα</string>
   <string name="analyzer_space">χώρο</string>
-  <string name="analyzer_us">%1$d εμάς</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Επιλέξτε ένα κουμπί για να δείτε τους χρονισμούς παλμών, τον φορέα και το πρωτόκολλό του.</string>
   <string name="analyzer_no_timing">Αυτό το κουμπί δεν έχει δεδομένα χρονισμού.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d σημάδια</string>
-  <string name="analyzer_mark_range">&quot;επισήμανση %1$d–%2$d us · &quot;</string>
+  <string name="analyzer_mark_range">&quot;σήμανση %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Στόχος πλακιδίων</string>
   <string name="tile_pick_key">%1$s · επιλέξτε ένα κλειδί</string>
   <string name="tile_no_keys">Αυτό το τηλεχειριστήριο δεν επιλύει κλειδιά, επομένως δεν μπορεί να καρφιτσωθεί.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Αυτό το τηλεχειριστήριο δεν έχει κλειδί ενεργοποίησης. Μεταφέρει: %1$s</string>
   <string name="ac_no_key_off">Αυτό το τηλεχειριστήριο δεν έχει κλειδί απενεργοποίησης. Μεταφέρει: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Cool</string>
+  <string name="ac_mode_cool">Ψύξη</string>
   <string name="ac_mode_heat">Θερμότητα</string>
   <string name="ac_mode_dry">Ξηρό</string>
   <string name="ac_mode_fan">Ανεμιστήρας</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Ο πάροχος πρέπει να είναι %1$d-%2$d Hz (συνήθης: 38000).</string>
   <string name="contrib_pattern_count">Το μοτίβο χρειάζεται ζυγό πλήθος τουλάχιστον %1$d διάρκειων (ζεύγη σημαδιών/διαστήματος, διαστήματα ή κόμματα).</string>
   <string name="contrib_pattern_numeric">Το μοτίβο πρέπει να είναι μόνο αριθμοί — το &quot;%1$s&quot; δεν είναι διάρκεια.</string>
-  <string name="contrib_pattern_range">Οι διάρκειες πρέπει να είναι θετικές και το πολύ %1$d εμάς.</string>
+  <string name="contrib_pattern_range">Οι διάρκειες πρέπει να είναι θετικές και το πολύ %1$d µs.</string>
   <string name="dbh_remotes_note">κάθε απομακρυσμένη σειρά στο πακέτο DB</string>
   <string name="dbh_buttons_note">κωδικούς που μπορούν να μεταδοθούν</string>
   <string name="dbh_empty_note">αποστολή χωρίς καθόλου κουμπιά — με δυνατότητα αναζήτησης αλλά δεν είναι δυνατή η μετάδοση</string>
@@ -450,7 +450,7 @@
   <string name="up">Πάνω</string>
   <string name="down">Κάτω</string>
   <string name="left">Αριστερά</string>
-  <string name="right">Σωστά</string>
+  <string name="right">Δεξιά</string>
   <string name="ok">ΟΚ</string>
   <string name="widget_open_setup">Ανοίξτε το Controlix για ρύθμιση</string>
   <string name="field_brand">Μάρκα</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Συλλεκτές σκόνης</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Συσκευές αναπαραγωγής DVD</string>
-  <string name="cat_fans">Θαυμαστές</string>
+  <string name="cat_fans">Ανεμιστήρες</string>
   <string name="cat_fireplaces">Τζάκια</string>
   <string name="cat_handicap_ceiling_lifts">Ανυψωτικά οροφής με αναπηρία</string>
   <string name="cat_head_units">Επικεφαλής Μονάδες</string>

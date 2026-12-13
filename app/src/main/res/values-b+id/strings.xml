@@ -17,7 +17,7 @@
   <string name="home_remote_removed">%1$s dihapus</string>
   <string name="home_delete">Hapus</string>
   <string name="home_undo">Membatalkan</string>
-  <string name="menu">Tidak bisa</string>
+  <string name="menu">Menu</string>
   <string name="menu_air_conditioning">AC</string>
   <string name="menu_tools">Alat</string>
   <string name="menu_build_remote">Bangun jarak jauh</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">Impor</string>
   <string name="backup_replace_confirm">Ganti dengan %1$d perangkat, %2$d makro?</string>
   <string name="backup_lost_one">Hilang %1$s — impor sisanya?</string>
-  <string name="backup_lost_many">Kehilangan %1$d toko (%2$s) — mengimpor sisanya?</string>
+  <string name="backup_lost_many">Kehilangan %1$d cadangan (%2$s) — impor sisanya?</string>
   <string name="backup_restored">Cadangan dipulihkan</string>
   <string name="backup_restored_partial">Dipulihkan, tetapi tidak dapat membaca: %1$s</string>
   <string name="backup_not_valid">Bukan file cadangan yang valid</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">menandai</string>
   <string name="analyzer_space">ruang</string>
-  <string name="analyzer_us">%1$d kami</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Pilih tombol untuk melihat pengaturan waktu pulsa, operator, dan protokolnya.</string>
   <string name="analyzer_no_timing">Tombol ini tidak memiliki data waktu.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d nilai</string>
-  <string name="analyzer_mark_range">&quot;tandai %1$d–%2$d kami · &quot;</string>
+  <string name="analyzer_mark_range">&quot;tanda %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Target ubin</string>
   <string name="tile_pick_key">%1$s · pilih kunci</string>
   <string name="tile_no_keys">Remote ini tidak menyelesaikan kunci, sehingga tidak dapat disematkan.</string>
@@ -299,12 +299,12 @@
   <string name="ac_no_key_on">Remote ini tidak memiliki tombol daya. Ini membawa: %1$s</string>
   <string name="ac_no_key_off">Remote ini tidak memiliki tombol mematikan. Ini membawa: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Keren</string>
+  <string name="ac_mode_cool">Dingin</string>
   <string name="ac_mode_heat">Panas</string>
   <string name="ac_mode_dry">Kering</string>
   <string name="ac_mode_fan">Penggemar</string>
   <string name="ac_mode_auto">Otomatis</string>
-  <string name="builder_source_custom">Adat</string>
+  <string name="builder_source_custom">Kustom</string>
   <string name="builder_search_hint">Ketik untuk mencari database.</string>
   <string name="builder_no_match">Tidak ada remote yang cocok.</string>
   <string name="home_scene_self">%1$s: referensi adegan itu sendiri.</string>
@@ -328,7 +328,7 @@
   <string name="home_share_desc">tampilkan kode QR</string>
   <string name="macros_new">Makro baru</string>
   <string name="macros_save">Simpan</string>
-  <string name="macros_save_count">Hemat (%1$d)</string>
+  <string name="macros_save_count">Simpan (%1$d)</string>
   <string name="macros_default_name">Makro %1$d langkah</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
   <string name="macros_more_steps">%1$s → +%2$d</string>
@@ -450,7 +450,7 @@
   <string name="up">Naik</string>
   <string name="down">Turun</string>
   <string name="left">Kiri</string>
-  <string name="right">Benar</string>
+  <string name="right">Kanan</string>
   <string name="ok">Oke</string>
   <string name="widget_open_setup">Buka Controlix untuk menyiapkan</string>
   <string name="field_brand">Merek</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Pengumpul Debu</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Pemutar DVD</string>
-  <string name="cat_fans">Penggemar</string>
+  <string name="cat_fans">Kipas angin</string>
   <string name="cat_fireplaces">Perapian</string>
   <string name="cat_handicap_ceiling_lifts">Lift Plafon Handicap</string>
   <string name="cat_head_units">Unit Kepala</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">Bingkai Foto</string>
   <string name="cat_projectors">Proyektor</string>
   <string name="cat_soundbars">SoundBar</string>
-  <string name="cat_speakers">Pembicara</string>
+  <string name="cat_speakers">Pengeras suara</string>
   <string name="cat_streaming_devices">Perangkat Streaming</string>
   <string name="cat_touchscreen_displays">Tampilan Layar Sentuh</string>
   <string name="cat_toys">Mainan</string>

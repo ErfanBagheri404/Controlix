@@ -33,7 +33,7 @@
   <string name="menu_automation">Automatyzacja</string>
   <string name="menu_allow_external_broadcasts">Zezwalaj na transmisje zewnętrzne</string>
   <string name="menu_set_broadcast_token">Ustaw token transmisji (zalecane)</string>
-  <string name="menu_token_warning">Brak tokena: każda aplikacja na tym telefonie może uruchamiać kody. Ustawienie jednego kopiuje go do schowka — dodaj token --es &lt;wartość&gt; do każdego zadania.</string>
+  <string name="menu_token_warning">Brak tokena: każda aplikacja na tym telefonie może uruchamiać kody. Ustawienie jednego kopiuje go do schowka — dodaj --es token &lt;wartość&gt; do każdego zadania.</string>
   <string name="menu_rotate_token">Obróć token (kopiuje nową wartość)</string>
   <string name="menu_token_command">Token: %1$s\n --es nazwa_zdalnego &quot;TV&quot; --es przycisk zasilania --es token %2$s</string>
   <string name="menu_transmitter">Nadajnik</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">Importuj</string>
   <string name="backup_replace_confirm">Zamienić na %1$d urządzenia, %2$d makra?</string>
   <string name="backup_lost_one">Straciłeś %1$s — zaimportować resztę?</string>
-  <string name="backup_lost_many">Utracono %1$d sklepów (%2$s) — zaimportować resztę?</string>
+  <string name="backup_lost_many">Utracono %1$d kopii zapasowych (%2$s) — zaimportować resztę?</string>
   <string name="backup_restored">Kopia zapasowa przywrócona</string>
   <string name="backup_restored_partial">Przywrócono, ale nie udało się odczytać: %1$s</string>
   <string name="backup_not_valid">Nieprawidłowy plik kopii zapasowej</string>
@@ -90,8 +90,8 @@
   <string name="update_available_version">Dostępne %1$s</string>
   <string name="update_check_failed">Kontrola nie powiodła się - nie udało się osiągnąć GitHub</string>
   <string name="update_modal_title">Dostępna aktualizacja</string>
-  <string name="update_modal_body">Wersja %1$s jest niedostępna. Jesteś na %2$s.</string>
-  <string name="update_open_github">Otwarte na GitHub</string>
+  <string name="update_modal_body">Wersja %1$s jest dostępna. Jesteś na %2$s.</string>
+  <string name="update_open_github">Otwórz na GitHub</string>
   <string name="update_not_now">Nie teraz</string>
   <string name="dbhealth_title">Kondycja bazy danych</string>
   <string name="dbhealth_intro">Audyt tylko do odczytu bazy danych kodów pakietu. Każdy wiersz poniżej jest raportowany w niezmienionej postaci — nic nie jest usuwane ani ukrywane.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Sekwencje obejmujące Twoje urządzenia. Jedno dotknięcie uruchamia cały łańcuch.</string>
   <string name="macros_add_device_first">Najpierw dodaj urządzenie — przyciski odtwarzania makr z pilotów.</string>
   <string name="macros_sending">Wysyłam…</string>
-  <string name="macros_run">Biegnij</string>
+  <string name="macros_run">Uruchom</string>
   <string name="macros_tick_buttons">Zaznacz przyciski w kolejności. Każdy krok zachowuje urządzenie, z którego pochodzi.</string>
   <string name="macros_cancel">Anuluj</string>
   <string name="missing_title">Brakuje Ci kodu?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">znak</string>
   <string name="analyzer_space">przestrzeń</string>
-  <string name="analyzer_us">%1$d nas</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Wybierz przycisk, aby zobaczyć czasy impulsów, nośność i protokół.</string>
   <string name="analyzer_no_timing">Ten przycisk nie zawiera danych o czasie.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d znaków</string>
-  <string name="analyzer_mark_range">&quot;zaznacz %1$d–%2$d nas · &quot;</string>
+  <string name="analyzer_mark_range">&quot;zaznacz %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Cel płytki</string>
   <string name="tile_pick_key">%1$s · wybierz klucz</string>
   <string name="tile_no_keys">Ten pilot nie rozpoznaje żadnych klawiszy, więc nie można go przypiąć.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Ten pilot nie ma klawisza włączającego. Zawiera: %1$s</string>
   <string name="ac_no_key_off">Ten pilot nie ma przycisku wyłączania. Zawiera: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Fajne</string>
+  <string name="ac_mode_cool">Chłodzenie</string>
   <string name="ac_mode_heat">Ciepło</string>
   <string name="ac_mode_dry">Suche</string>
   <string name="ac_mode_fan">Wentylator</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Nośnik musi mieć %1$d-%2$d Hz (typowo: 38000).</string>
   <string name="contrib_pattern_count">Wzorzec wymaga parzystej liczby trwającej co najmniej %1$d czasu trwania (pary znak/spacja, oddzielone spacją lub przecinkiem).</string>
   <string name="contrib_pattern_numeric">Wzorzec może składać się wyłącznie z liczb — „%1$s” nie jest czasem trwania.</string>
-  <string name="contrib_pattern_range">Czasy trwania muszą być dodatnie i wynosić co najwyżej %1$d.</string>
+  <string name="contrib_pattern_range">Czasy trwania muszą być dodatnie i wynosić co najwyżej %1$d µs.</string>
   <string name="dbh_remotes_note">każdy zdalny wiersz w dołączonej bazie danych</string>
   <string name="dbh_buttons_note">kody, które można przesyłać</string>
   <string name="dbh_empty_note">statek nie ma żadnych przycisków — można go przeszukiwać, ale nie można przesyłać</string>
@@ -450,7 +450,7 @@
   <string name="up">W górę</string>
   <string name="down">W dół</string>
   <string name="left">Lewy</string>
-  <string name="right">Jasne</string>
+  <string name="right">W prawo</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Otwórz Controlix, aby dokonać konfiguracji</string>
   <string name="field_brand">Marka</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Odpylacze</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Odtwarzacze DVD</string>
-  <string name="cat_fans">Fani</string>
+  <string name="cat_fans">Wentylatory</string>
   <string name="cat_fireplaces">Kominki</string>
   <string name="cat_handicap_ceiling_lifts">Windy sufitowe dla osób niepełnosprawnych</string>
   <string name="cat_head_units">Jednostki główne</string>

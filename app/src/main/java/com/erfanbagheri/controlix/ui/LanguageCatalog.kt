@@ -24,7 +24,15 @@ internal fun systemLanguage(locale: Locale): String {
         val traditional = locale.script == "Hant" || locale.country in setOf("TW", "HK", "MO")
         return if (traditional) "zh-Hant" else "zh-Hans"
     }
+    // Pre-Android V returns legacy codes: iw/in, plus no for Norwegian and tl for Tagalog.
+    val language = when (locale.language) {
+        "iw" -> "he"
+        "in" -> "id"
+        "no" -> "nb"
+        "tl" -> "fil"
+        else -> locale.language
+    }
     return appLanguages.firstOrNull {
-        it.tag == locale.language || it.tag.startsWith("${locale.language}-")
+        it.tag == language || it.tag.startsWith("$language-")
     }?.tag ?: "en"
 }

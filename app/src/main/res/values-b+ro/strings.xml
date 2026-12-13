@@ -66,7 +66,7 @@
   <string name="backup_import">Import</string>
   <string name="backup_replace_confirm">Înlocuiți cu %1$d dispozitive, %2$d macrocomenzi?</string>
   <string name="backup_lost_one">Ați pierdut %1$s — importați restul?</string>
-  <string name="backup_lost_many">Ați pierdut %1$d magazine (%2$s) — importați restul?</string>
+  <string name="backup_lost_many">Ați pierdut %1$d copii de rezervă (%2$s) — importați restul?</string>
   <string name="backup_restored">Backup restaurat</string>
   <string name="backup_restored_partial">Restaurat, dar nu s-a putut citi: %1$s</string>
   <string name="backup_not_valid">Nu este un fișier de rezervă valid</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Secvențe care se întind pe dispozitivele dvs. O atingere rulează întregul lanț.</string>
   <string name="macros_add_device_first">Adăugați mai întâi un dispozitiv - butoanele de reluare a macrocomenzilor de pe telecomenzi.</string>
   <string name="macros_sending">Se trimite…</string>
-  <string name="macros_run">Fugi</string>
+  <string name="macros_run">Rulează</string>
   <string name="macros_tick_buttons">Bifați butoanele în ordine. Fiecare pas păstrează dispozitivul de la care a venit.</string>
   <string name="macros_cancel">Anulează</string>
   <string name="missing_title">Îți lipsește un cod?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">marca</string>
   <string name="analyzer_space">spatiu</string>
-  <string name="analyzer_us">%1$d noi</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Alegeți un buton pentru a vedea timpii pulsului, purtătorul și protocolul.</string>
   <string name="analyzer_no_timing">Acest buton nu are date de sincronizare.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d puncte</string>
-  <string name="analyzer_mark_range">&quot;marcați %1$d–%2$d noi · &quot;</string>
+  <string name="analyzer_mark_range">&quot;marcă %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">țintă de țiglă</string>
   <string name="tile_pick_key">%1$s · alege o cheie</string>
   <string name="tile_no_keys">Această telecomandă nu rezolvă nicio cheie, deci nu poate fi fixată.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Această telecomandă nu are cheie de pornire. Poartă: %1$s</string>
   <string name="ac_no_key_off">Această telecomandă nu are cheie de oprire. Poartă: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Cool</string>
+  <string name="ac_mode_cool">Răcire</string>
   <string name="ac_mode_heat">Căldură</string>
   <string name="ac_mode_dry">uscat</string>
   <string name="ac_mode_fan">ventilator</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Purtătorul trebuie să fie de %1$d-%2$d Hz (tipic: 38000).</string>
   <string name="contrib_pattern_count">Modelul necesită un număr par de cel puțin %1$d durate (perechi marca/spațiu, separate prin spațiu sau virgulă).</string>
   <string name="contrib_pattern_numeric">Modelul trebuie să fie doar cifre — „%1$s” nu este o durată.</string>
-  <string name="contrib_pattern_range">Duratele trebuie să fie pozitive și cel mult %1$d noi.</string>
+  <string name="contrib_pattern_range">Duratele trebuie să fie pozitive și cel mult %1$d µs.</string>
   <string name="dbh_remotes_note">fiecare rând de la distanță din DB inclus</string>
   <string name="dbh_buttons_note">coduri care pot fi transmise</string>
   <string name="dbh_empty_note">se livrează fără butoane - se poate căuta, dar nu poate transmite</string>
@@ -450,7 +450,7 @@
   <string name="up">Sus</string>
   <string name="down">Jos</string>
   <string name="left">Stânga</string>
-  <string name="right">Corect</string>
+  <string name="right">Dreapta</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Deschideți Controlix pentru a configura</string>
   <string name="field_brand">Marca</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Colectori de praf</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Playere DVD</string>
-  <string name="cat_fans">Fani</string>
+  <string name="cat_fans">Ventilatoare</string>
   <string name="cat_fireplaces">Seminee</string>
   <string name="cat_handicap_ceiling_lifts">Lifturi de tavan pentru handicap</string>
   <string name="cat_head_units">Unități principale</string>

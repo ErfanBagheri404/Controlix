@@ -66,7 +66,7 @@
   <string name="backup_import">Importera</string>
   <string name="backup_replace_confirm">Ersätta med %1$d enheter, %2$d makron?</string>
   <string name="backup_lost_one">Förlorat %1$s — importera resten?</string>
-  <string name="backup_lost_many">Förlorat %1$d butiker (%2$s) — importera resten?</string>
+  <string name="backup_lost_many">Förlorat %1$d säkerhetskopior (%2$s) — importera resten?</string>
   <string name="backup_restored">Säkerhetskopieringen återställd</string>
   <string name="backup_restored_partial">Återställd, men kunde inte läsa: %1$s</string>
   <string name="backup_not_valid">Inte en giltig säkerhetskopia</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">märke</string>
   <string name="analyzer_space">utrymme</string>
-  <string name="analyzer_us">%1$d oss</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Välj en knapp för att se dess pulstider, bärare och protokoll.</string>
   <string name="analyzer_no_timing">Den här knappen har ingen tidsdata.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d markeringar</string>
-  <string name="analyzer_mark_range">&quot;markera %1$d–%2$d oss · &quot;</string>
+  <string name="analyzer_mark_range">&quot;markering %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Kakelmål</string>
   <string name="tile_pick_key">%1$s · välj en nyckel</string>
   <string name="tile_no_keys">Den här fjärrkontrollen löser inga nycklar, så den kan inte fästas.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Denna fjärrkontroll har ingen strömbrytare. Den bär: %1$s</string>
   <string name="ac_no_key_off">Denna fjärrkontroll har ingen avstängningsknapp. Den bär: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Coolt</string>
+  <string name="ac_mode_cool">Kylning</string>
   <string name="ac_mode_heat">Värme</string>
   <string name="ac_mode_dry">Torr</string>
   <string name="ac_mode_fan">Fläkt</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Operatören måste vara %1$d-%2$d Hz (vanligtvis: 38 000).</string>
   <string name="contrib_pattern_count">Mönstret behöver ett jämnt antal på minst %1$d varaktigheter (markerings-/mellanslagspar, mellanslag eller kommaseparerade).</string>
   <string name="contrib_pattern_numeric">Mönstret måste endast vara siffror – &quot;%1$s&quot; är inte en varaktighet.</string>
-  <string name="contrib_pattern_range">Varaktigheter måste vara positiva och högst %1$d oss.</string>
+  <string name="contrib_pattern_range">Varaktigheter måste vara positiva och högst %1$d µs.</string>
   <string name="dbh_remotes_note">varje fjärrrad i den medföljande databasen</string>
   <string name="dbh_buttons_note">koder som kan överföras</string>
   <string name="dbh_empty_note">skickas utan knappar alls — sökbar men kan inte sända</string>
@@ -450,7 +450,7 @@
   <string name="up">Upp</string>
   <string name="down">Ner</string>
   <string name="left">Vänster</string>
-  <string name="right">Rätt</string>
+  <string name="right">Höger</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Öppna Controlix för att ställa in</string>
   <string name="field_brand">Varumärke</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Dammsamlare</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD-spelare</string>
-  <string name="cat_fans">Fans</string>
+  <string name="cat_fans">Fläktar</string>
   <string name="cat_fireplaces">Eldstäder</string>
   <string name="cat_handicap_ceiling_lifts">Takhissar för handikapp</string>
   <string name="cat_head_units">Huvudenheter</string>
@@ -539,7 +539,7 @@
   <string name="cat_led_lighting">LED-belysning</string>
   <string name="cat_minidisc">MiniDisc</string>
   <string name="cat_miscellaneous">Diverse</string>
-  <string name="cat_monitors">Övervakar</string>
+  <string name="cat_monitors">Bildskärmar</string>
   <string name="cat_multimedia">Multimedia</string>
   <string name="cat_picture_frames">Bildramar</string>
   <string name="cat_projectors">Projektorer</string>

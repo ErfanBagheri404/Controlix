@@ -66,7 +66,7 @@
   <string name="backup_import">Importar</string>
   <string name="backup_replace_confirm">¿Reemplazar con %1$d dispositivos, %2$d macros?</string>
   <string name="backup_lost_one">Perdiste %1$s: ¿importar el resto?</string>
-  <string name="backup_lost_many">%1$d tiendas perdidas (%2$s): ¿importar el resto?</string>
+  <string name="backup_lost_many">%1$d copias de seguridad perdidas (%2$s): ¿importar el resto?</string>
   <string name="backup_restored">Copia de seguridad restaurada</string>
   <string name="backup_restored_partial">Restaurado, pero no se pudo leer: %1$s</string>
   <string name="backup_not_valid">No es un archivo de copia de seguridad válido</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">La verificación falló: no se pudo alcanzar GitHub</string>
   <string name="update_modal_title">Actualización disponible</string>
   <string name="update_modal_body">La versión %1$s ya está disponible. Estás en %2$s.</string>
-  <string name="update_open_github">Abierto el GitHub</string>
+  <string name="update_open_github">Abrir en GitHub</string>
   <string name="update_not_now">Ahora no</string>
   <string name="dbhealth_title">Salud de la base de datos</string>
   <string name="dbhealth_intro">Auditoría de solo lectura de la base de datos de código incluida. Cada fila a continuación se informa tal cual: no se elimina ni se oculta nada.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Secuencias que abarcan tus dispositivos. Un toque recorre toda la cadena.</string>
   <string name="macros_add_device_first">Primero agregue un dispositivo: las macros reproducen los botones de sus controles remotos.</string>
   <string name="macros_sending">Enviando…</string>
-  <string name="macros_run">correr</string>
+  <string name="macros_run">Ejecutar</string>
   <string name="macros_tick_buttons">Marque los botones en orden. Cada paso conserva el dispositivo del que procede.</string>
   <string name="macros_cancel">Cancelar</string>
   <string name="missing_title">¿Falta un código?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">marca</string>
   <string name="analyzer_space">espacio</string>
-  <string name="analyzer_us">%1$d nosotros</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Elija un botón para ver los tiempos de pulso, la portadora y el protocolo.</string>
   <string name="analyzer_no_timing">Este botón no tiene datos de tiempo.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d puntos</string>
-  <string name="analyzer_mark_range">&quot;marca %1$d–%2$d nosotros · &quot;</string>
+  <string name="analyzer_mark_range">&quot;marca %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Objetivo de mosaico</string>
   <string name="tile_pick_key">%1$s · elige una clave</string>
   <string name="tile_no_keys">Este control remoto no resuelve claves, por lo que no se puede fijar.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Este control remoto no tiene tecla de encendido. Lleva: %1$s</string>
   <string name="ac_no_key_off">Este control remoto no tiene tecla de apagado. Lleva: %1$s</string>
   <string name="ac_selection_desc">%1$dºC %2$s</string>
-  <string name="ac_mode_cool">genial</string>
+  <string name="ac_mode_cool">Frío</string>
   <string name="ac_mode_heat">Calor</string>
   <string name="ac_mode_dry">seco</string>
   <string name="ac_mode_fan">ventilador</string>
@@ -328,7 +328,7 @@
   <string name="home_share_desc">mostrar código QR</string>
   <string name="macros_new">Nueva macro</string>
   <string name="macros_save">Guardar</string>
-  <string name="macros_save_count">Ahorrar (%1$d)</string>
+  <string name="macros_save_count">Guardar (%1$d)</string>
   <string name="macros_default_name">Macro %1$d pasos</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
   <string name="macros_more_steps">%1$s → +%2$d</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">La portadora debe ser %1$d-%2$d Hz (típico: 38000).</string>
   <string name="contrib_pattern_count">El patrón necesita un recuento par de al menos %1$d duraciones (pares de marca/espacio, separados por espacios o comas).</string>
   <string name="contrib_pattern_numeric">El patrón debe contener solo números: &quot;%1$s&quot; no es una duración.</string>
-  <string name="contrib_pattern_range">Las duraciones deben ser positivas y como máximo %1$d us.</string>
+  <string name="contrib_pattern_range">Las duraciones deben ser positivas y como máximo %1$d µs.</string>
   <string name="dbh_remotes_note">cada fila remota en la base de datos incluida</string>
   <string name="dbh_buttons_note">códigos que se pueden transmitir</string>
   <string name="dbh_empty_note">Se envía sin ningún botón: se puede buscar pero no se puede transmitir.</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Colectores de polvo</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Reproductores de DVD</string>
-  <string name="cat_fans">aficionados</string>
+  <string name="cat_fans">Ventiladores</string>
   <string name="cat_fireplaces">Chimeneas</string>
   <string name="cat_handicap_ceiling_lifts">Ascensores de techo para discapacitados</string>
   <string name="cat_head_units">Unidades principales</string>

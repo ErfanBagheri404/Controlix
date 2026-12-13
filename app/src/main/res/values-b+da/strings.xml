@@ -66,7 +66,7 @@
   <string name="backup_import">Importer</string>
   <string name="backup_replace_confirm">Vil du erstatte med %1$d enheder, %2$d makroer?</string>
   <string name="backup_lost_one">Mistet %1$s – importere resten?</string>
-  <string name="backup_lost_many">Mistet %1$d butikker (%2$s) — importere resten?</string>
+  <string name="backup_lost_many">Mistet %1$d backups (%2$s) — importere resten?</string>
   <string name="backup_restored">Backup gendannet</string>
   <string name="backup_restored_partial">Gendannet, men kunne ikke læse: %1$s</string>
   <string name="backup_not_valid">Ikke en gyldig sikkerhedskopifil</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Sekvenser, der spænder over dine enheder. Et tryk løber hele kæden.</string>
   <string name="macros_add_device_first">Tilføj en enhed først - makroer afspiller knapper fra dine fjernbetjeninger.</string>
   <string name="macros_sending">Sender...</string>
-  <string name="macros_run">Løb</string>
+  <string name="macros_run">Kør</string>
   <string name="macros_tick_buttons">Sæt kryds ved knapperne i rækkefølge. Hvert trin bevarer den enhed, det kom fra.</string>
   <string name="macros_cancel">Annuller</string>
   <string name="missing_title">Mangler du en kode?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">mærke</string>
   <string name="analyzer_space">plads</string>
-  <string name="analyzer_us">%1$d os</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Vælg en knap for at se dens pulstiminger, bærer og protokol.</string>
   <string name="analyzer_no_timing">Denne knap har ingen tidsdata.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d markeringer</string>
-  <string name="analyzer_mark_range">&quot;mærk %1$d–%2$d os · &quot;</string>
+  <string name="analyzer_mark_range">&quot;markering %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Flisemål</string>
   <string name="tile_pick_key">%1$s · vælg en nøgle</string>
   <string name="tile_no_keys">Denne fjernbetjening løser ingen nøgler, så den kan ikke fastgøres.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Denne fjernbetjening har ingen tændingsnøgle. Den bærer: %1$s</string>
   <string name="ac_no_key_off">Denne fjernbetjening har ingen sluk-knap. Den bærer: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Cool</string>
+  <string name="ac_mode_cool">Køling</string>
   <string name="ac_mode_heat">Varme</string>
   <string name="ac_mode_dry">Tør</string>
   <string name="ac_mode_fan">Fan</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Transportøren skal være %1$d-%2$d Hz (typisk: 38000).</string>
   <string name="contrib_pattern_count">Mønster skal have et lige antal på mindst %1$d varigheder (mærke/mellemrumspar, mellemrum eller kommasepareret).</string>
   <string name="contrib_pattern_numeric">Mønster skal kun være tal – &quot;%1$s&quot; er ikke en varighed.</string>
-  <string name="contrib_pattern_range">Varigheder skal være positive og højst %1$d os.</string>
+  <string name="contrib_pattern_range">Varigheder skal være positive og højst %1$d µs.</string>
   <string name="dbh_remotes_note">hver fjernrække i den medfølgende DB</string>
   <string name="dbh_buttons_note">koder, der kan overføres</string>
   <string name="dbh_empty_note">sendes uden knapper overhovedet - søgbar, men ude af stand til at sende</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Støvsamlere</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD-afspillere</string>
-  <string name="cat_fans">Fans</string>
+  <string name="cat_fans">Ventilatorer</string>
   <string name="cat_fireplaces">Pejse</string>
   <string name="cat_handicap_ceiling_lifts">Handicap loftslifte</string>
   <string name="cat_head_units">Hovedenheder</string>

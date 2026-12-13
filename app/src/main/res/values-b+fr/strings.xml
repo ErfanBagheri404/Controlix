@@ -17,7 +17,7 @@
   <string name="home_remote_removed">%1$s supprimé</string>
   <string name="home_delete">Supprimer</string>
   <string name="home_undo">Annuler</string>
-  <string name="menu">Menus</string>
+  <string name="menu">Menu</string>
   <string name="menu_air_conditioning">Climatisation</string>
   <string name="menu_tools">Outils</string>
   <string name="menu_build_remote">Construire à distance</string>
@@ -33,7 +33,7 @@
   <string name="menu_automation">Automatisation</string>
   <string name="menu_allow_external_broadcasts">Autoriser les diffusions externes</string>
   <string name="menu_set_broadcast_token">Définir un jeton de diffusion (recommandé)</string>
-  <string name="menu_token_warning">Pas de jeton : n\'importe quelle application sur ce téléphone peut déclencher des codes. En définir un le copie dans le presse-papiers - ajoutez le jeton --es &lt;value&gt; à chaque tâche.</string>
+  <string name="menu_token_warning">Pas de jeton : n\'importe quelle application sur ce téléphone peut déclencher des codes. En définir un le copie dans le presse-papiers - ajoutez --es token &lt;value&gt; à chaque tâche.</string>
   <string name="menu_rotate_token">Faire pivoter le jeton (copie la nouvelle valeur)</string>
   <string name="menu_token_command">Jeton : %1$s\n --es nom_distant &quot;TV&quot; --es bouton d\'alimentation --es jeton %2$s</string>
   <string name="menu_transmitter">Émetteur</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">Importer</string>
   <string name="backup_replace_confirm">Remplacer par %1$d appareils, %2$d macros ?</string>
   <string name="backup_lost_one">%1$s perdus : importer le reste ?</string>
-  <string name="backup_lost_many">%1$d magasins perdus (%2$s) — importer le reste ?</string>
+  <string name="backup_lost_many">%1$d sauvegardes perdues (%2$s) — importer le reste ?</string>
   <string name="backup_restored">Sauvegarde restaurée</string>
   <string name="backup_restored_partial">Restauré, mais impossible de lire : %1$s</string>
   <string name="backup_not_valid">Ce n\'est pas un fichier de sauvegarde valide</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Échec de la vérification : impossible d\'atteindre GitHub</string>
   <string name="update_modal_title">Mise à jour disponible</string>
   <string name="update_modal_body">La version %1$s est disponible. Vous êtes sur %2$s.</string>
-  <string name="update_open_github">Ouvert le GitHub</string>
+  <string name="update_open_github">Ouvrir sur GitHub</string>
   <string name="update_not_now">Pas maintenant</string>
   <string name="dbhealth_title">Santé de la base de données</string>
   <string name="dbhealth_intro">Audit en lecture seule de la base de données de codes groupée. Chaque ligne ci-dessous est signalée telle quelle : rien n\'est supprimé ou masqué.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Des séquences qui s\'étendent sur vos appareils. Un seul robinet parcourt toute la chaîne.</string>
   <string name="macros_add_device_first">Ajoutez d’abord un appareil : les macros rejouent les boutons de vos télécommandes.</string>
   <string name="macros_sending">Envoi…</string>
-  <string name="macros_run">Courir</string>
+  <string name="macros_run">Exécuter</string>
   <string name="macros_tick_buttons">Cochez les boutons dans l\'ordre. Chaque étape conserve l’appareil d’où elle provient.</string>
   <string name="macros_cancel">Annuler</string>
   <string name="missing_title">Il manque un code ?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">marque</string>
   <string name="analyzer_space">espace</string>
-  <string name="analyzer_us">%1$d nous</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Choisissez un bouton pour voir ses horaires d\'impulsion, sa porteuse et son protocole.</string>
   <string name="analyzer_no_timing">Ce bouton n\'a aucune donnée de synchronisation.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d points</string>
-  <string name="analyzer_mark_range">&quot;marquez %1$d–%2$d avec nous · &quot;</string>
+  <string name="analyzer_mark_range">&quot;marque %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Cible de tuile</string>
   <string name="tile_pick_key">%1$s · choisissez une clé</string>
   <string name="tile_no_keys">Cette télécommande ne résout aucune clé, elle ne peut donc pas être épinglée.</string>
@@ -247,7 +247,7 @@
   <string name="ac_power">Puissance</string>
   <string name="ac_fan">Ventilateur</string>
   <string name="ac_swing">Balançoire</string>
-  <string name="ac_on">Sur</string>
+  <string name="ac_on">Marche</string>
   <string name="ac_off">Désactivé</string>
   <string name="ac_temp">%1$d°C</string>
   <string name="ac_no_usable">Cette télécommande n\'a aucun code AC utilisable dans la base de données.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Cette télécommande n\'a pas de clé de mise sous tension. Il transporte : %1$s</string>
   <string name="ac_no_key_off">Cette télécommande n\'a pas de touche de mise hors tension. Il transporte : %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Frais</string>
+  <string name="ac_mode_cool">Froid</string>
   <string name="ac_mode_heat">Chaleur</string>
   <string name="ac_mode_dry">Sec</string>
   <string name="ac_mode_fan">Ventilateur</string>
@@ -328,7 +328,7 @@
   <string name="home_share_desc">afficher le code QR</string>
   <string name="macros_new">Nouvelle macro</string>
   <string name="macros_save">Enregistrer</string>
-  <string name="macros_save_count">Économisez (%1$d)</string>
+  <string name="macros_save_count">Enregistrer (%1$d)</string>
   <string name="macros_default_name">Macro %1$d étapes</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
   <string name="macros_more_steps">%1$s → +%2$d</string>

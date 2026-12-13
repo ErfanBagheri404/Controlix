@@ -33,7 +33,7 @@
   <string name="menu_automation">آٹومیشن</string>
   <string name="menu_allow_external_broadcasts">بیرونی نشریات کی اجازت دیں۔</string>
   <string name="menu_set_broadcast_token">براڈکاسٹ ٹوکن سیٹ کریں (تجویز کردہ)</string>
-  <string name="menu_token_warning">کوئی ٹوکن نہیں: اس فون پر کوئی بھی ایپ کوڈ فائر کر سکتی ہے۔ ایک سیٹ کرنا اسے کلپ بورڈ پر کاپی کرتا ہے — ہر کام میں --es ٹوکن &lt;value&gt; شامل کریں۔</string>
+  <string name="menu_token_warning">کوئی ٹوکن نہیں: اس فون پر کوئی بھی ایپ کوڈ فائر کر سکتی ہے۔ ایک سیٹ کرنا اسے کلپ بورڈ پر کاپی کرتا ہے — ہر کام میں --es token &lt;value&gt; شامل کریں۔</string>
   <string name="menu_rotate_token">ٹوکن گھمائیں (نئی قدر کاپی کریں)</string>
   <string name="menu_token_command">ٹوکن: %1$s\n --es remote_name &quot;TV&quot; --es بٹن کی طاقت --es ٹوکن %2$s</string>
   <string name="menu_transmitter">ٹرانسمیٹر</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">درآمد کریں۔</string>
   <string name="backup_replace_confirm">%1$d آلات، %2$d میکرو سے بدلیں؟</string>
   <string name="backup_lost_one">کھو گیا %1$s — باقی درآمد کریں؟</string>
-  <string name="backup_lost_many">کھوئے ہوئے %1$d اسٹورز (%2$s) — باقی درآمد کریں؟</string>
+  <string name="backup_lost_many">کھوئے ہوئے %1$d بیک اپ (%2$s) — باقی درآمد کریں؟</string>
   <string name="backup_restored">بیک اپ بحال ہو گیا۔</string>
   <string name="backup_restored_partial">بحال کیا گیا، لیکن پڑھا نہیں جا سکا: %1$s</string>
   <string name="backup_not_valid">درست بیک اپ فائل نہیں ہے۔</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">وہ سلسلے جو آپ کے آلات پر محیط ہیں۔ ایک نل پوری چین کو چلاتا ہے۔</string>
   <string name="macros_add_device_first">پہلے ایک ڈیوائس شامل کریں — اپنے ریموٹ سے میکرو ری پلے بٹن۔</string>
   <string name="macros_sending">بھیج رہا ہے…</string>
-  <string name="macros_run">دوڑو</string>
+  <string name="macros_run">چلائیں</string>
   <string name="macros_tick_buttons">بٹنوں کو ترتیب سے نشان زد کریں۔ ہر قدم اس آلے کو رکھتا ہے جس سے یہ آیا ہے۔</string>
   <string name="macros_cancel">منسوخ کریں۔</string>
   <string name="missing_title">ایک کوڈ غائب ہے؟</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">نشان</string>
   <string name="analyzer_space">جگہ</string>
-  <string name="analyzer_us">%1$d ہم</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">اس کی نبض کے اوقات، کیریئر اور پروٹوکول دیکھنے کے لیے ایک بٹن چنیں۔</string>
   <string name="analyzer_no_timing">اس بٹن میں ٹائمنگ ڈیٹا نہیں ہے۔</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d نشانات</string>
-  <string name="analyzer_mark_range">&quot;%1$d–%2$d ہمیں نشان زد کریں · &quot;</string>
+  <string name="analyzer_mark_range">&quot;%1$d–%2$d µs نشان · &quot;</string>
   <string name="tile_title">ٹائل کا ہدف</string>
   <string name="tile_pick_key">%1$s · ایک کلید چنیں۔</string>
   <string name="tile_no_keys">یہ ریموٹ کوئی کلید حل نہیں کرتا، اس لیے اسے پن نہیں کیا جا سکتا۔</string>
@@ -247,7 +247,7 @@
   <string name="ac_power">طاقت</string>
   <string name="ac_fan">پنکھا</string>
   <string name="ac_swing">جھولنا</string>
-  <string name="ac_on">پر</string>
+  <string name="ac_on">آن</string>
   <string name="ac_off">آف</string>
   <string name="ac_temp">%1$d°C</string>
   <string name="ac_no_usable">اس ریموٹ کے ڈیٹا بیس میں قابل استعمال AC کوڈز نہیں ہیں۔</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">اس ریموٹ میں کوئی پاور آن کلید نہیں ہے۔ یہ رکھتا ہے: %1$s</string>
   <string name="ac_no_key_off">اس ریموٹ میں کوئی پاور آف کلید نہیں ہے۔ یہ رکھتا ہے: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">ٹھنڈا</string>
+  <string name="ac_mode_cool">کولنگ</string>
   <string name="ac_mode_heat">گرمی</string>
   <string name="ac_mode_dry">خشک</string>
   <string name="ac_mode_fan">پنکھا</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">کیریئر %1$d-%2$d Hz (عام: 38000) ہونا چاہیے۔</string>
   <string name="contrib_pattern_count">پیٹرن کو کم از کم %1$d دورانیے کی یکساں گنتی کی ضرورت ہے (نشان/اسپیس جوڑے، اسپیس یا کوما سے الگ)۔</string>
   <string name="contrib_pattern_numeric">پیٹرن صرف نمبروں کا ہونا چاہیے — &quot;%1$s&quot; کوئی دورانیہ نہیں ہے۔</string>
-  <string name="contrib_pattern_range">دورانیے مثبت اور زیادہ سے زیادہ %1$d ہمارے ہونے چاہئیں۔</string>
+  <string name="contrib_pattern_range">دورانیے مثبت اور زیادہ سے زیادہ %1$d µs ہونے چاہئیں۔</string>
   <string name="dbh_remotes_note">بنڈل ڈی بی میں ہر دور دراز قطار</string>
   <string name="dbh_buttons_note">کوڈز جو منتقل کیے جاسکتے ہیں۔</string>
   <string name="dbh_empty_note">بغیر کسی بٹن کے جہاز — تلاش کے قابل لیکن منتقل کرنے سے قاصر</string>
@@ -450,7 +450,7 @@
   <string name="up">اوپر</string>
   <string name="down">نیچے</string>
   <string name="left">بائیں</string>
-  <string name="right">ٹھیک ہے۔</string>
+  <string name="right">دائیں</string>
   <string name="ok">ٹھیک ہے</string>
   <string name="widget_open_setup">سیٹ اپ کرنے کے لیے Controlix کھولیں۔</string>
   <string name="field_brand">برانڈ</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">دھول جمع کرنے والے</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">ڈی وی ڈی پلیئرز</string>
-  <string name="cat_fans">پرستار</string>
+  <string name="cat_fans">پنکھے</string>
   <string name="cat_fireplaces">چمنی</string>
   <string name="cat_handicap_ceiling_lifts">معذور چھت کی لفٹیں۔</string>
   <string name="cat_head_units">ہیڈ یونٹس</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">تصویر کے فریم</string>
   <string name="cat_projectors">پروجیکٹر</string>
   <string name="cat_soundbars">ساؤنڈ بارز</string>
-  <string name="cat_speakers">مقررین</string>
+  <string name="cat_speakers">اسپیکر</string>
   <string name="cat_streaming_devices">اسٹریمنگ ڈیوائسز</string>
   <string name="cat_touchscreen_displays">ٹچ اسکرین ڈسپلے</string>
   <string name="cat_toys">کھلونے</string>

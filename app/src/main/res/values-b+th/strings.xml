@@ -66,7 +66,7 @@
   <string name="backup_import">นำเข้า</string>
   <string name="backup_replace_confirm">แทนที่ด้วยอุปกรณ์ %1$d มาโคร %2$d ตัวใช่ไหม</string>
   <string name="backup_lost_one">สูญเสีย %1$s — นำเข้าที่เหลือใช่ไหม</string>
-  <string name="backup_lost_many">สูญเสียร้านค้า %1$d แห่ง (%2$s) — นำเข้าส่วนที่เหลือหรือไม่</string>
+  <string name="backup_lost_many">สูญเสียไฟล์สำรอง %1$d ไฟล์ (%2$s) — นำเข้าส่วนที่เหลือหรือไม่</string>
   <string name="backup_restored">กู้คืนข้อมูลสำรองแล้ว</string>
   <string name="backup_restored_partial">กู้คืนแล้ว แต่ไม่สามารถอ่านได้: %1$s</string>
   <string name="backup_not_valid">ไม่ใช่ไฟล์สำรองที่ถูกต้อง</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">การตรวจสอบล้มเหลว - ไม่สามารถเข้าถึง GitHub</string>
   <string name="update_modal_title">อัปเดตพร้อมใช้งาน</string>
   <string name="update_modal_body">เวอร์ชัน %1$s ออกแล้ว คุณอยู่ที่ %2$s</string>
-  <string name="update_open_github">เปิดวันที่ GitHub</string>
+  <string name="update_open_github">เปิดบน GitHub</string>
   <string name="update_not_now">ไม่ใช่ตอนนี้</string>
   <string name="dbhealth_title">ความสมบูรณ์ของฐานข้อมูล</string>
   <string name="dbhealth_intro">การตรวจสอบฐานข้อมูลโค้ดที่รวมแบบอ่านอย่างเดียว ทุกแถวด้านล่างจะถูกรายงานตามที่เป็น — ไม่มีอะไรถูกลบหรือซ่อน</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">ลำดับที่ครอบคลุมอุปกรณ์ของคุณ การแตะครั้งเดียวจะทำให้ทั้งโซ่ทำงาน</string>
   <string name="macros_add_device_first">เพิ่มอุปกรณ์ก่อน — ปุ่มเล่นมาโครซ้ำจากรีโมทของคุณ</string>
   <string name="macros_sending">กำลังส่ง...</string>
-  <string name="macros_run">วิ่ง</string>
+  <string name="macros_run">เรียกใช้</string>
   <string name="macros_tick_buttons">ทำเครื่องหมายที่ปุ่มตามลำดับ แต่ละขั้นตอนจะเก็บอุปกรณ์ที่มาจากอุปกรณ์นั้น</string>
   <string name="macros_cancel">ยกเลิก</string>
   <string name="missing_title">ลืมรหัส?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">ทำเครื่องหมาย</string>
   <string name="analyzer_space">พื้นที่</string>
-  <string name="analyzer_us">%1$d พวกเรา</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">เลือกปุ่มเพื่อดูการกำหนดเวลาพัลส์ พาหะ และโปรโตคอล</string>
   <string name="analyzer_no_timing">ปุ่มนี้ไม่มีข้อมูลเวลา</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d เครื่องหมาย</string>
-  <string name="analyzer_mark_range">&quot;ทำเครื่องหมาย %1$d–%2$d เรา · &quot;</string>
+  <string name="analyzer_mark_range">&quot;เครื่องหมาย %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">เป้าหมายไทล์</string>
   <string name="tile_pick_key">%1$s · เลือกกุญแจ</string>
   <string name="tile_no_keys">รีโมตนี้ไม่สามารถแก้ไขคีย์ได้ ดังนั้นจึงไม่สามารถปักหมุดได้</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">รีโมทนี้ไม่มีปุ่มเปิดเครื่อง มี: %1$s</string>
   <string name="ac_no_key_off">รีโมทนี้ไม่มีปุ่มปิดเครื่อง มี: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">เจ๋ง</string>
+  <string name="ac_mode_cool">ทำความเย็น</string>
   <string name="ac_mode_heat">ความร้อน</string>
   <string name="ac_mode_dry">แห้ง</string>
   <string name="ac_mode_fan">พัดลม</string>
@@ -337,8 +337,8 @@
   <string name="pad_fav_added">เพิ่ม %1$s ในรายการโปรดแล้ว</string>
   <string name="pad_fav_hint">แตะปุ่มเพื่อเพิ่มลงในแถวบ้าน</string>
   <string name="pad_fav_count">%1$d บนแถวบ้าน แตะเพื่อลบ</string>
-  <string name="pad_vol">ฉบับที่</string>
-  <string name="pad_ch">ช</string>
+  <string name="pad_vol">ระดับเสียง</string>
+  <string name="pad_ch">ช่อง</string>
   <string name="pad_keyboard">คีย์บอร์ด</string>
   <string name="pad_media">มีเดียแพด</string>
   <string name="pad_fallback">ระยะไกล</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">ผู้ให้บริการต้องเป็น %1$d-%2$d Hz (โดยทั่วไป: 38000)</string>
   <string name="contrib_pattern_count">รูปแบบต้องนับจำนวนคู่อย่างน้อย %1$d ระยะเวลา (คู่เครื่องหมาย/ช่องว่าง ช่องว่าง หรือคั่นด้วยเครื่องหมายจุลภาค)</string>
   <string name="contrib_pattern_numeric">รูปแบบต้องเป็นตัวเลขเท่านั้น — &quot;%1$s&quot; ไม่ใช่ระยะเวลา</string>
-  <string name="contrib_pattern_range">ระยะเวลาต้องเป็นค่าบวกและไม่เกิน %1$d เรา</string>
+  <string name="contrib_pattern_range">ระยะเวลาต้องเป็นค่าบวกและไม่เกิน %1$d µs</string>
   <string name="dbh_remotes_note">ทุกแถวระยะไกลใน DB ที่ให้มา</string>
   <string name="dbh_buttons_note">รหัสที่สามารถส่งได้</string>
   <string name="dbh_empty_note">จัดส่งโดยไม่มีปุ่มใดๆ เลย — ค้นหาได้แต่ไม่สามารถส่งได้</string>
@@ -445,12 +445,12 @@
   <string name="dbh_unusable_note">รูปแบบปุ่มที่ตัวส่งสัญญาณไม่สามารถขยายได้</string>
   <string name="db_idle">ไม่ได้ใช้งาน</string>
   <string name="refresh_no_source">ไม่มีการกำหนดค่าแหล่งอัปเดต — รสชาติการรีเฟรชยังไม่ได้สร้าง</string>
-  <string name="sendlog_no_ir">ไม่มีบลาสเตอร์ 10 บนอุปกรณ์นี้</string>
+  <string name="sendlog_no_ir">ไม่มีบลาสเตอร์ IR บนอุปกรณ์นี้</string>
   <string name="sendlog_not_sent">ไม่ได้ส่ง</string>
   <string name="up">ขึ้น</string>
   <string name="down">ลง</string>
   <string name="left">ซ้าย</string>
-  <string name="right">ถูกต้อง</string>
+  <string name="right">ขวา</string>
   <string name="ok">ตกลง</string>
   <string name="widget_open_setup">เปิด Controlix เพื่อตั้งค่า</string>
   <string name="field_brand">ยี่ห้อ</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">เครื่องดูดฝุ่น</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">เครื่องเล่นดีวีดี</string>
-  <string name="cat_fans">แฟนๆ</string>
+  <string name="cat_fans">พัดลม</string>
   <string name="cat_fireplaces">เตาผิง</string>
   <string name="cat_handicap_ceiling_lifts">ลิฟท์เพดานสำหรับคนพิการ</string>
   <string name="cat_head_units">หัวหน้าหน่วย</string>

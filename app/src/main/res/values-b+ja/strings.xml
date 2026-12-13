@@ -33,7 +33,7 @@
   <string name="menu_automation">自動化</string>
   <string name="menu_allow_external_broadcasts">外部ブロードキャストを許可する</string>
   <string name="menu_set_broadcast_token">ブロードキャスト トークンを設定する (推奨)</string>
-  <string name="menu_token_warning">トークンなし: この携帯電話上のどのアプリでもコードを起動できます。 1 を設定するとクリップボードにコピーされます。 --es トークン &lt;値&gt; を各タスクに追加します。</string>
+  <string name="menu_token_warning">トークンなし: この携帯電話上のどのアプリでもコードを起動できます。1 を設定するとクリップボードにコピーされます。各タスクに --es token &lt;value&gt; を追加します。</string>
   <string name="menu_rotate_token">トークンのローテーション (新しい値をコピー)</string>
   <string name="menu_token_command">トークン: %1$s\n --es リモート名 &quot;TV&quot; --es ボタン電源 --es トークン %2$s</string>
   <string name="menu_transmitter">送信機</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">インポート</string>
   <string name="backup_replace_confirm">%1$d 個のデバイス、%2$d マクロで置き換えますか?</string>
   <string name="backup_lost_one">%1$s が失われました — 残りをインポートしますか?</string>
-  <string name="backup_lost_many">%1$d ストア (%2$s) が失われました — 残りをインポートしますか?</string>
+  <string name="backup_lost_many">%1$d 件のバックアップ (%2$s) が失われました — 残りをインポートしますか?</string>
   <string name="backup_restored">バックアップが復元されました</string>
   <string name="backup_restored_partial">復元されましたが、読み取れませんでした: %1$s</string>
   <string name="backup_not_valid">有効なバックアップ ファイルではありません</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">チェックに失敗しました - GitHubに到達できませんでした</string>
   <string name="update_modal_title">利用可能なアップデート</string>
   <string name="update_modal_body">バージョン %1$s はリリースされました。 %2$s を利用しています。</string>
-  <string name="update_open_github">GitHubにオープン</string>
+  <string name="update_open_github">GitHub で開く</string>
   <string name="update_not_now">今ではありません</string>
   <string name="dbhealth_title">データベースの健全性</string>
   <string name="dbhealth_intro">バンドルされたコード データベースの読み取り専用監査。以下のすべての行は現状のままレポートされます。何も削除されたり非表示になったりすることはありません。</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">デバイスをまたがるシーケンス。 1 回のタップでチェーン全体が実行されます。</string>
   <string name="macros_add_device_first">最初にデバイスを追加します。マクロはリモコンのボタンを再生します。</string>
   <string name="macros_sending">送信中…</string>
-  <string name="macros_run">走る</string>
+  <string name="macros_run">実行</string>
   <string name="macros_tick_buttons">ボタンを順番にチェックしてください。各ステップでは、元のデバイスが保持されます。</string>
   <string name="macros_cancel">キャンセル</string>
   <string name="missing_title">コードがありませんか?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">マーク</string>
   <string name="analyzer_space">スペース</string>
-  <string name="analyzer_us">%1$d 私たち</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">ボタンを選択すると、パルスのタイミング、キャリア、プロトコルが表示されます。</string>
   <string name="analyzer_no_timing">このボタンにはタイミング データがありません。</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d マーク</string>
-  <string name="analyzer_mark_range">&quot;%1$d–%2$d をマークしてください · &quot;</string>
+  <string name="analyzer_mark_range">&quot;%1$d–%2$d µs をマーク · &quot;</string>
   <string name="tile_title">タイルターゲット</string>
   <string name="tile_pick_key">%1$s · キーを選択してください</string>
   <string name="tile_no_keys">このリモコンはキーを解決しないため、固定できません。</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">このリモコンには電源キーがありません。内容: %1$s</string>
   <string name="ac_no_key_off">このリモコンには電源オフキーがありません。内容: %1$s</string>
   <string name="ac_selection_desc">%1$d℃ %2$s</string>
-  <string name="ac_mode_cool">クール</string>
+  <string name="ac_mode_cool">冷房</string>
   <string name="ac_mode_heat">熱</string>
   <string name="ac_mode_dry">ドライ</string>
   <string name="ac_mode_fan">ファン</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">キャリアは %1$d-%2$d Hz (通常: 38000) である必要があります。</string>
   <string name="contrib_pattern_count">パターンには、少なくとも %1$d 期間の偶数カウントが必要です (マーク/スペースのペア、スペースまたはカンマ区切り)。</string>
   <string name="contrib_pattern_numeric">パターンは数値のみである必要があります。「%1$s」は期間ではありません。</string>
-  <string name="contrib_pattern_range">期間は正の値で、最大 %1$d である必要があります。</string>
+  <string name="contrib_pattern_range">期間は正の値で、最大 %1$d µs である必要があります。</string>
   <string name="dbh_remotes_note">バンドルされた DB 内のすべてのリモート行</string>
   <string name="dbh_buttons_note">送信できるコード</string>
   <string name="dbh_empty_note">ボタンがまったくない状態で出荷されます。検索は可能ですが、送信はできません</string>
@@ -484,7 +484,7 @@
   <string name="home_cancel_scene">%1$sをキャンセルします</string>
   <string name="widget_not_sent">送信されませんでした</string>
   <string name="missing_share_subject">IR コードがありません: %1$s %2$s</string>
-  <string name="missing_share_contribution">株式寄付</string>
+  <string name="missing_share_contribution">IRコードを共有</string>
   <string name="missing_prov_example">パブリック irdb ダンプ、自分のリモートで再テスト</string>
   <string name="hold_preflight">%1$d 台のデバイスが影響を受けます</string>
   <string name="whats_new_default">バグ修正とパフォーマンスの向上。</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">集塵機</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVDプレーヤー</string>
-  <string name="cat_fans">ファン</string>
+  <string name="cat_fans">扇風機</string>
   <string name="cat_fireplaces">暖炉</string>
   <string name="cat_handicap_ceiling_lifts">ハンディキャップ用天井エレベーター</string>
   <string name="cat_head_units">ヘッドユニット</string>

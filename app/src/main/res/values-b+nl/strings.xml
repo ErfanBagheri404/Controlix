@@ -17,7 +17,7 @@
   <string name="home_remote_removed">%1$s verwijderd</string>
   <string name="home_delete">Verwijderen</string>
   <string name="home_undo">Ongedaan maken</string>
-  <string name="menu">Menukaart</string>
+  <string name="menu">Menu</string>
   <string name="menu_air_conditioning">Airconditioning</string>
   <string name="menu_tools">Gereedschap</string>
   <string name="menu_build_remote">Bouw op afstand</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">Importeren</string>
   <string name="backup_replace_confirm">Vervangen door %1$d apparaten, %2$d macro\'s?</string>
   <string name="backup_lost_one">%1$s verloren — de rest importeren?</string>
-  <string name="backup_lost_many">%1$d winkels verloren (%2$s) — de rest importeren?</string>
+  <string name="backup_lost_many">%1$d back-ups verloren (%2$s) — de rest importeren?</string>
   <string name="backup_restored">Back-up hersteld</string>
   <string name="backup_restored_partial">Hersteld, maar kon niet lezen: %1$s</string>
   <string name="backup_not_valid">Geen geldig back-upbestand</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Controle mislukt - kon GitHub niet bereiken</string>
   <string name="update_modal_title">Update beschikbaar</string>
   <string name="update_modal_body">Versie %1$s is uit. Je bent op %2$s.</string>
-  <string name="update_open_github">Geopend op GitHub</string>
+  <string name="update_open_github">Openen op GitHub</string>
   <string name="update_not_now">Niet nu</string>
   <string name="dbhealth_title">Databasegezondheid</string>
   <string name="dbhealth_intro">Alleen-lezen audit van de gebundelde codedatabase. Elke rij hieronder wordt gerapporteerd zoals hij is: er wordt niets verwijderd of verborgen.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Reeksen die al uw apparaten bestrijken. Eén kraan bedient de hele keten.</string>
   <string name="macros_add_device_first">Voeg eerst een apparaat toe: macro\'s kunnen opnieuw worden afgespeeld vanaf uw afstandsbedieningen.</string>
   <string name="macros_sending">Verzenden…</string>
-  <string name="macros_run">Rennen</string>
+  <string name="macros_run">Uitvoeren</string>
   <string name="macros_tick_buttons">Vink de knoppen in volgorde aan. Bij elke stap blijft het apparaat behouden waar deze vandaan kwam.</string>
   <string name="macros_cancel">Annuleer</string>
   <string name="missing_title">Ontbreekt er een code?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">merk</string>
   <string name="analyzer_space">ruimte</string>
-  <string name="analyzer_us">%1$d ons</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Kies een knop om de pulstijden, provider en protocol te bekijken.</string>
   <string name="analyzer_no_timing">Deze knop heeft geen timinggegevens.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d punten</string>
-  <string name="analyzer_mark_range">&quot;markeer %1$d–%2$d ons · &quot;</string>
+  <string name="analyzer_mark_range">&quot;markeer %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Tegel doel</string>
   <string name="tile_pick_key">%1$s · kies een sleutel</string>
   <string name="tile_no_keys">Deze afstandsbediening lost geen sleutels op en kan dus niet worden vastgezet.</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">De provider moet %1$d-%2$d Hz zijn (typisch: 38000).</string>
   <string name="contrib_pattern_count">Het patroon heeft een even aantal van minimaal %1$d duur nodig (paren van markeringen/spaties, spaties of komma\'s gescheiden).</string>
   <string name="contrib_pattern_numeric">Patroon mag alleen uit cijfers bestaan. &quot;%1$s&quot; is geen duur.</string>
-  <string name="contrib_pattern_range">Duur moet positief zijn en maximaal %1$d ons.</string>
+  <string name="contrib_pattern_range">Duur moet positief zijn en maximaal %1$d µs.</string>
   <string name="dbh_remotes_note">elke externe rij in de gebundelde DB</string>
   <string name="dbh_buttons_note">codes die kunnen worden verzonden</string>
   <string name="dbh_empty_note">schip zonder knoppen - doorzoekbaar maar niet in staat om te verzenden</string>
@@ -450,7 +450,7 @@
   <string name="up">Op</string>
   <string name="down">Naar beneden</string>
   <string name="left">Links</string>
-  <string name="right">Juist</string>
+  <string name="right">Rechts</string>
   <string name="ok">Oké</string>
   <string name="widget_open_setup">Open Controlix om in te stellen</string>
   <string name="field_brand">Merk</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Stofafscheiders</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD-spelers</string>
-  <string name="cat_fans">Fans</string>
+  <string name="cat_fans">Ventilatoren</string>
   <string name="cat_fireplaces">Open haarden</string>
   <string name="cat_handicap_ceiling_lifts">Plafondliften voor gehandicapten</string>
   <string name="cat_head_units">Hoofdeenheden</string>

@@ -33,7 +33,7 @@
   <string name="menu_automation">অটোমেশন</string>
   <string name="menu_allow_external_broadcasts">বাহ্যিক সম্প্রচারের অনুমতি দিন</string>
   <string name="menu_set_broadcast_token">একটি সম্প্রচার টোকেন সেট করুন (প্রস্তাবিত)</string>
-  <string name="menu_token_warning">কোনো টোকেন নেই: এই ফোনের যেকোনো অ্যাপ কোড ফায়ার করতে পারে। একটি সেট করা হলে তা ক্লিপবোর্ডে অনুলিপি করা হয় — প্রতিটি কাজে --es টোকেন &lt;value&gt; যোগ করুন।</string>
+  <string name="menu_token_warning">কোনো টোকেন নেই: এই ফোনের যেকোনো অ্যাপ কোড ফায়ার করতে পারে। একটি সেট করা হলে তা ক্লিপবোর্ডে অনুলিপি করা হয় — প্রতিটি কাজে --es token &lt;value&gt; যোগ করুন।</string>
   <string name="menu_rotate_token">টোকেন ঘোরান (নতুন মান কপি করে)</string>
   <string name="menu_token_command">টোকেন: %1$s\n --es remote_name &quot;TV&quot; --es বোতামের শক্তি --es টোকেন %2$s</string>
   <string name="menu_transmitter">ট্রান্সমিটার</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">আমদানি</string>
   <string name="backup_replace_confirm">%1$d ডিভাইস, %2$d ম্যাক্রো দিয়ে প্রতিস্থাপন করবেন?</string>
   <string name="backup_lost_one">%1$s হারিয়েছেন — বাকিটা আমদানি করবেন?</string>
-  <string name="backup_lost_many">%1$d স্টোর (%2$s) হারিয়েছেন — বাকিটা আমদানি করবেন?</string>
+  <string name="backup_lost_many">%1$dটি ব্যাকআপ (%2$s) হারিয়েছে — বাকিগুলো আমদানি করবেন?</string>
   <string name="backup_restored">ব্যাকআপ পুনরুদ্ধার করা হয়েছে</string>
   <string name="backup_restored_partial">পুনরুদ্ধার করা হয়েছে, কিন্তু পড়তে পারেনি: %1$s৷</string>
   <string name="backup_not_valid">একটি বৈধ ব্যাকআপ ফাইল নয়৷</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">চিহ্ন</string>
   <string name="analyzer_space">স্থান</string>
-  <string name="analyzer_us">%1$d আমাদের</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">এর পালস সময়, ক্যারিয়ার এবং প্রোটোকল দেখতে একটি বোতাম বেছে নিন।</string>
   <string name="analyzer_no_timing">এই বোতামে কোন টাইমিং ডেটা নেই।</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d চিহ্ন</string>
-  <string name="analyzer_mark_range">&quot;মার্ক %1$d–%2$d আমাদের · &quot;</string>
+  <string name="analyzer_mark_range">&quot;মার্ক %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">টালি লক্ষ্য</string>
   <string name="tile_pick_key">%1$s · একটি কী বেছে নিন</string>
   <string name="tile_no_keys">এই রিমোট কোন কী সমাধান করে না, তাই এটি পিন করা যাবে না।</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">এই রিমোটের কোন পাওয়ার-অন কী নেই। এটি বহন করে: %1$s</string>
   <string name="ac_no_key_off">এই রিমোটের কোন পাওয়ার-অফ কী নেই। এটি বহন করে: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">কুল</string>
+  <string name="ac_mode_cool">শীতলকরণ</string>
   <string name="ac_mode_heat">তাপ</string>
   <string name="ac_mode_dry">শুষ্ক</string>
   <string name="ac_mode_fan">পাখা</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">ক্যারিয়ার অবশ্যই %1$d-%2$d Hz (সাধারণত: 38000) হতে হবে।</string>
   <string name="contrib_pattern_count">প্যাটার্নের জন্য কমপক্ষে %1$d সময়কালের সমান গণনা প্রয়োজন (চিহ্ন/স্পেস জোড়া, স্পেস বা কমা আলাদা করা)।</string>
   <string name="contrib_pattern_numeric">প্যাটার্ন শুধুমাত্র সংখ্যা হতে হবে — &quot;%1$s&quot; একটি সময়কাল নয়।</string>
-  <string name="contrib_pattern_range">সময়কাল অবশ্যই ইতিবাচক এবং সর্বাধিক %1$d আমাদের হতে হবে।</string>
+  <string name="contrib_pattern_range">সময়কাল অবশ্যই ইতিবাচক এবং সর্বাধিক %1$d µs হতে হবে।</string>
   <string name="dbh_remotes_note">বান্ডিল ডিবি-তে প্রতিটি দূরবর্তী সারি</string>
   <string name="dbh_buttons_note">কোড যা প্রেরণ করা যেতে পারে</string>
   <string name="dbh_empty_note">কোনো বোতাম ছাড়াই জাহাজ - অনুসন্ধানযোগ্য কিন্তু প্রেরণ করতে অক্ষম</string>
@@ -450,7 +450,7 @@
   <string name="up">উপরে</string>
   <string name="down">নিচে</string>
   <string name="left">বাম</string>
-  <string name="right">ঠিক</string>
+  <string name="right">ডান</string>
   <string name="ok">ঠিক আছে</string>
   <string name="widget_open_setup">সেট আপ করতে Controlix খুলুন</string>
   <string name="field_brand">ব্র্যান্ড</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">ধুলো সংগ্রাহক</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">ডিভিডি প্লেয়ার</string>
-  <string name="cat_fans">ভক্ত</string>
+  <string name="cat_fans">ফ্যান</string>
   <string name="cat_fireplaces">ফায়ারপ্লেস</string>
   <string name="cat_handicap_ceiling_lifts">প্রতিবন্ধী সিলিং লিফট</string>
   <string name="cat_head_units">প্রধান ইউনিট</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">ছবির ফ্রেম</string>
   <string name="cat_projectors">প্রজেক্টর</string>
   <string name="cat_soundbars">সাউন্ডবার</string>
-  <string name="cat_speakers">বক্তারা</string>
+  <string name="cat_speakers">স্পিকার</string>
   <string name="cat_streaming_devices">স্ট্রিমিং ডিভাইস</string>
   <string name="cat_touchscreen_displays">টাচস্ক্রিন ডিসপ্লে</string>
   <string name="cat_toys">খেলনা</string>

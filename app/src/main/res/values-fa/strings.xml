@@ -76,7 +76,7 @@
     <string name="backup_import">درون‌ریزی</string>
     <string name="backup_replace_confirm">با %1$d دستگاه و %2$d ماکرو جایگزین شود؟</string>
     <string name="backup_lost_one">%1$s از دست رفت — بقیه درون‌ریزی شود؟</string>
-    <string name="backup_lost_many">%1$d مخزن از دست رفت (%2$s) — بقیه درون‌ریزی شود؟</string>
+    <string name="backup_lost_many">%1$d نسخهٔ پشتیبان از دست رفت (%2$s) — آیا بقیه وارد شوند؟</string>
     <string name="backup_restored">پشتیبان بازیابی شد</string>
     <string name="backup_restored_partial">بازیابی شد، اما خواندنی نبود: %1$s</string>
     <string name="backup_not_valid">فایل پشتیبان معتبر نیست</string>
@@ -353,7 +353,7 @@
     <string name="ac_no_key_on">این ریموت کلید روشن ندارد. شامل: %1$s</string>
     <string name="ac_no_key_off">این ریموت کلید خاموش ندارد. شامل: %1$s</string>
     <string name="ac_selection_desc">%1$d°C %2$s</string>
-    <string name="ac_mode_cool">سرد</string>
+    <string name="ac_mode_cool">سرمایش</string>
     <string name="ac_mode_heat">گرم</string>
     <string name="ac_mode_dry">خشک</string>
     <string name="ac_mode_fan">فن</string>

@@ -17,7 +17,7 @@
   <string name="home_remote_removed">%1$s đã bị xóa</string>
   <string name="home_delete">Xóa bỏ</string>
   <string name="home_undo">Hoàn tác</string>
-  <string name="menu">Thực đơn</string>
+  <string name="menu">Menu</string>
   <string name="menu_air_conditioning">Điều hòa không khí</string>
   <string name="menu_tools">Công cụ</string>
   <string name="menu_build_remote">Xây dựng từ xa</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">Nhập khẩu</string>
   <string name="backup_replace_confirm">Thay thế bằng %1$d thiết bị, macro %2$d?</string>
   <string name="backup_lost_one">Bị mất %1$s — nhập phần còn lại?</string>
-  <string name="backup_lost_many">Mất %1$d cửa hàng (%2$s) — nhập phần còn lại?</string>
+  <string name="backup_lost_many">Mất %1$d bản sao lưu (%2$s) — nhập phần còn lại?</string>
   <string name="backup_restored">Đã khôi phục bản sao lưu</string>
   <string name="backup_restored_partial">Đã khôi phục nhưng không thể đọc: %1$s</string>
   <string name="backup_not_valid">Không phải là tệp sao lưu hợp lệ</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Kiểm tra không thành công - không thể truy cập GitHub</string>
   <string name="update_modal_title">Đã có bản cập nhật</string>
   <string name="update_modal_body">Phiên bản %1$s đã hết. Bạn đang ở trên %2$s.</string>
-  <string name="update_open_github">Mở vào GitHub</string>
+  <string name="update_open_github">Mở trên GitHub</string>
   <string name="update_not_now">Không phải bây giờ</string>
   <string name="dbhealth_title">Tình trạng cơ sở dữ liệu</string>
   <string name="dbhealth_intro">Kiểm tra chỉ đọc cơ sở dữ liệu mã đi kèm. Mọi hàng bên dưới đều được báo cáo nguyên trạng - không có gì bị xóa hoặc ẩn.</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">đánh dấu</string>
   <string name="analyzer_space">không gian</string>
-  <string name="analyzer_us">%1$d chúng tôi</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Chọn một nút để xem thời gian xung, sóng mang và giao thức của nó.</string>
   <string name="analyzer_no_timing">Nút này không có dữ liệu thời gian.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d điểm</string>
-  <string name="analyzer_mark_range">&quot;đánh dấu %1$d–%2$d chúng tôi · &quot;</string>
+  <string name="analyzer_mark_range">&quot;đánh dấu %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Mục tiêu ô xếp</string>
   <string name="tile_pick_key">%1$s · chọn một chìa khóa</string>
   <string name="tile_no_keys">Điều khiển từ xa này không có phím nên không thể ghim được.</string>
@@ -247,7 +247,7 @@
   <string name="ac_power">Quyền lực</string>
   <string name="ac_fan">Cái quạt</string>
   <string name="ac_swing">Xích đu</string>
-  <string name="ac_on">TRÊN</string>
+  <string name="ac_on">Bật</string>
   <string name="ac_off">Tắt</string>
   <string name="ac_temp">%1$d°C</string>
   <string name="ac_no_usable">Điều khiển từ xa này không có mã AC nào có thể sử dụng được trong cơ sở dữ liệu.</string>
@@ -299,12 +299,12 @@
   <string name="ac_no_key_on">Điều khiển từ xa này không có phím bật nguồn. Nó mang: %1$s</string>
   <string name="ac_no_key_off">Điều khiển từ xa này không có phím tắt nguồn. Nó mang: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Mát mẻ</string>
+  <string name="ac_mode_cool">Làm mát</string>
   <string name="ac_mode_heat">Nhiệt</string>
   <string name="ac_mode_dry">Khô</string>
   <string name="ac_mode_fan">Cái quạt</string>
   <string name="ac_mode_auto">Tự động</string>
-  <string name="builder_source_custom">Phong tục</string>
+  <string name="builder_source_custom">Tùy chỉnh</string>
   <string name="builder_search_hint">Gõ để tìm kiếm cơ sở dữ liệu.</string>
   <string name="builder_no_match">Không có điều khiển từ xa phù hợp.</string>
   <string name="home_scene_self">%1$s: chính cảnh tham chiếu.</string>
@@ -327,7 +327,7 @@
   <string name="home_unpin_desc">loại bỏ ngôi sao</string>
   <string name="home_share_desc">hiển thị mã QR</string>
   <string name="macros_new">Vĩ mô mới</string>
-  <string name="macros_save">Cứu</string>
+  <string name="macros_save">Lưu</string>
   <string name="macros_save_count">Lưu (%1$d)</string>
   <string name="macros_default_name">Các bước macro %1$d</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Sóng mang phải là %1$d-%2$d Hz (điển hình: 38000).</string>
   <string name="contrib_pattern_count">Mẫu cần số lượng chẵn ít nhất %1$d khoảng thời gian (cặp dấu/dấu cách, dấu cách hoặc dấu phẩy được phân tách).</string>
   <string name="contrib_pattern_numeric">Mẫu chỉ được là số — &quot;%1$s&quot; không phải là khoảng thời gian.</string>
-  <string name="contrib_pattern_range">Thời lượng phải dương và tối đa là %1$d us.</string>
+  <string name="contrib_pattern_range">Thời lượng phải dương và tối đa là %1$d µs.</string>
   <string name="dbh_remotes_note">mọi hàng từ xa trong DB đi kèm</string>
   <string name="dbh_buttons_note">mã có thể được truyền</string>
   <string name="dbh_empty_note">gửi mà không có nút nào cả - có thể tìm kiếm được nhưng không thể truyền tải</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Máy hút bụi</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Đầu DVD</string>
-  <string name="cat_fans">người hâm mộ</string>
+  <string name="cat_fans">Quạt</string>
   <string name="cat_fireplaces">Lò sưởi</string>
   <string name="cat_handicap_ceiling_lifts">Thang máy trần dành cho người khuyết tật</string>
   <string name="cat_head_units">Đơn vị đứng đầu</string>

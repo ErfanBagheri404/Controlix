@@ -66,7 +66,7 @@
   <string name="backup_import">Importer</string>
   <string name="backup_replace_confirm">Vil du erstatte med %1$d enheter, %2$d makroer?</string>
   <string name="backup_lost_one">Mistet %1$s – importere resten?</string>
-  <string name="backup_lost_many">Mistet %1$d butikker (%2$s) – importere resten?</string>
+  <string name="backup_lost_many">Mistet %1$d sikkerhetskopier (%2$s) – importere resten?</string>
   <string name="backup_restored">Sikkerhetskopien gjenopprettet</string>
   <string name="backup_restored_partial">Gjenopprettet, men kunne ikke lese: %1$s</string>
   <string name="backup_not_valid">Ikke en gyldig sikkerhetskopifil</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Sekvenser som spenner over enhetene dine. Ett trykk går hele kjeden.</string>
   <string name="macros_add_device_first">Legg til en enhet først - makroer spille av knapper fra fjernkontrollene dine.</string>
   <string name="macros_sending">Sender …</string>
-  <string name="macros_run">Løp</string>
+  <string name="macros_run">Kjør</string>
   <string name="macros_tick_buttons">Kryss av knappene i rekkefølge. Hvert trinn beholder enheten den kom fra.</string>
   <string name="macros_cancel">Avbryt</string>
   <string name="missing_title">Mangler du en kode?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">merke</string>
   <string name="analyzer_space">plass</string>
-  <string name="analyzer_us">%1$d oss</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Velg en knapp for å se pulstimingene, bæreren og protokollen.</string>
   <string name="analyzer_no_timing">Denne knappen har ingen tidsdata.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d merker</string>
-  <string name="analyzer_mark_range">&quot;merk %1$d–%2$d oss · &quot;</string>
+  <string name="analyzer_mark_range">&quot;marker %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Flisemål</string>
   <string name="tile_pick_key">%1$s · velg en nøkkel</string>
   <string name="tile_no_keys">Denne fjernkontrollen løser ingen nøkler, så den kan ikke festes.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Denne fjernkontrollen har ingen strømnøkkel. Den har: %1$s</string>
   <string name="ac_no_key_off">Denne fjernkontrollen har ingen av/på-nøkkel. Den har: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Kult</string>
+  <string name="ac_mode_cool">Kjøling</string>
   <string name="ac_mode_heat">Varme</string>
   <string name="ac_mode_dry">Tørr</string>
   <string name="ac_mode_fan">Vifte</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Transportøren må være %1$d-%2$d Hz (typisk: 38000).</string>
   <string name="contrib_pattern_count">Mønster trenger et jevnt antall på minst %1$d varigheter (merke-/mellomromspar, mellomrom eller kommaseparert).</string>
   <string name="contrib_pattern_numeric">Mønster må bare være tall – «%1$s» er ikke en varighet.</string>
-  <string name="contrib_pattern_range">Varighetene må være positive og maksimalt %1$d oss.</string>
+  <string name="contrib_pattern_range">Varighetene må være positive og maksimalt %1$d µs.</string>
   <string name="dbh_remotes_note">hver ekstern rad i den medfølgende databasen</string>
   <string name="dbh_buttons_note">koder som kan overføres</string>
   <string name="dbh_empty_note">sendes uten knapper i det hele tatt - søkbar, men kan ikke sendes</string>
@@ -493,8 +493,8 @@
   <string name="share_qr_desc_full">Denne koden har alle %1$d-knappene, slik at alle Controlix-telefoner kan importere den.</string>
   <string name="share_scan_desc">Skann med en annen Controlix-app for å importere denne fjernkontrollen.</string>
   <string name="menu_language">Språk</string>
-  <string name="language_system">System default</string>
-  <string name="language_search">Search languages</string>
+  <string name="language_system">Systemstandard</string>
+  <string name="language_search">Søk etter språk</string>
   <string name="lang_english">engelsk</string>
   <string name="lang_farsi">فارسی</string>
   <string name="lang_chinese">中文</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Støvsamlere</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD-spillere</string>
-  <string name="cat_fans">Fans</string>
+  <string name="cat_fans">Vifter</string>
   <string name="cat_fireplaces">Peiser</string>
   <string name="cat_handicap_ceiling_lifts">Handicap-takheiser</string>
   <string name="cat_head_units">Hovedenheter</string>

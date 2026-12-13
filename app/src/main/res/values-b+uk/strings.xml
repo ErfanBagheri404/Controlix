@@ -66,7 +66,7 @@
   <string name="backup_import">Імпорт</string>
   <string name="backup_replace_confirm">Замінити на %1$d пристрій, %2$d макрос?</string>
   <string name="backup_lost_one">Втрачено %1$s — імпортувати решту?</string>
-  <string name="backup_lost_many">Втрачено %1$d магазинів (%2$s) — імпортуйте решту?</string>
+  <string name="backup_lost_many">Втрачено %1$d резервних копій (%2$s) — імпортувати решту?</string>
   <string name="backup_restored">Резервну копію відновлено</string>
   <string name="backup_restored_partial">Відновлено, але не вдалося прочитати: %1$s</string>
   <string name="backup_not_valid">Недійсний файл резервної копії</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Не вдалося перевірити - не вдалося досягти GitHub</string>
   <string name="update_modal_title">Доступне оновлення</string>
   <string name="update_modal_body">Версія %1$s вийшла. Ви на %2$s.</string>
-  <string name="update_open_github">Відкрито GitHub</string>
+  <string name="update_open_github">Відкрити на GitHub</string>
   <string name="update_not_now">Не зараз</string>
   <string name="dbhealth_title">Справність бази даних</string>
   <string name="dbhealth_intro">Аудит бази даних пакетного коду лише для читання. Кожен рядок нижче повідомляється як є — нічого не видалено чи приховано.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Послідовності, які охоплюють ваші пристрої. Один кран запускає весь ланцюг.</string>
   <string name="macros_add_device_first">Спочатку додайте пристрій — кнопки відтворення макросів із пультів.</string>
   <string name="macros_sending">Надсилання…</string>
-  <string name="macros_run">бігти</string>
+  <string name="macros_run">Запустити</string>
   <string name="macros_tick_buttons">Позначте галочками кнопки по порядку. Кожен крок зберігає пристрій, з якого він надійшов.</string>
   <string name="macros_cancel">Скасувати</string>
   <string name="missing_title">Бракує коду?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">знак</string>
   <string name="analyzer_space">простір</string>
-  <string name="analyzer_us">%1$d нас</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Виберіть кнопку, щоб побачити її час імпульсу, носій і протокол.</string>
   <string name="analyzer_no_timing">Ця кнопка не має даних про час.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d бали</string>
-  <string name="analyzer_mark_range">&quot;позначити %1$d–%2$d нас · &quot;</string>
+  <string name="analyzer_mark_range">&quot;позначка %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Плитка ціль</string>
   <string name="tile_pick_key">%1$s · вибрати ключ</string>
   <string name="tile_no_keys">Цей пульт не розпізнає ключі, тому його не можна закріпити.</string>
@@ -299,12 +299,12 @@
   <string name="ac_no_key_on">Цей пульт не має кнопки ввімкнення. Він містить: %1$s</string>
   <string name="ac_no_key_off">Цей пульт не має кнопки вимкнення. Він містить: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">круто</string>
+  <string name="ac_mode_cool">Охолодження</string>
   <string name="ac_mode_heat">Тепло</string>
   <string name="ac_mode_dry">Сухий</string>
   <string name="ac_mode_fan">вентилятор</string>
   <string name="ac_mode_auto">Авто</string>
-  <string name="builder_source_custom">Custom</string>
+  <string name="builder_source_custom">Власний</string>
   <string name="builder_search_hint">Введіть для пошуку в базі даних.</string>
   <string name="builder_no_match">Немає відповідних пультів.</string>
   <string name="home_scene_self">%1$s: сцена посилається на себе.</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Несуча має бути %1$d-%2$d Гц (типово: 38000).</string>
   <string name="contrib_pattern_count">Шаблон потребує рівної кількості принаймні %1$d тривалості (пари знак/пробіл, розділені пробілом або комою).</string>
   <string name="contrib_pattern_numeric">Шаблон має складатися лише з цифр — &quot;%1$s&quot; не є тривалістю.</string>
-  <string name="contrib_pattern_range">Тривалість має бути додатною та становити не більше %1$d нас.</string>
+  <string name="contrib_pattern_range">Тривалість має бути додатною та становити не більше %1$d мкс.</string>
   <string name="dbh_remotes_note">кожен віддалений рядок у пов\'язаній БД</string>
   <string name="dbh_buttons_note">коди, які можна передати</string>
   <string name="dbh_empty_note">корабель взагалі без кнопок — доступний для пошуку, але неможливий для передачі</string>
@@ -450,7 +450,7 @@
   <string name="up">вгору</string>
   <string name="down">вниз</string>
   <string name="left">Ліворуч</string>
-  <string name="right">правильно</string>
+  <string name="right">Праворуч</string>
   <string name="ok">добре</string>
   <string name="widget_open_setup">Відкрийте Controlix, щоб налаштувати</string>
   <string name="field_brand">Бренд</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Пилозбірники</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD плеєри</string>
-  <string name="cat_fans">вболівальники</string>
+  <string name="cat_fans">Вентилятори</string>
   <string name="cat_fireplaces">Каміни</string>
   <string name="cat_handicap_ceiling_lifts">Стельові підйомники для інвалідів</string>
   <string name="cat_head_units">Головні пристрої</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">Фоторамки</string>
   <string name="cat_projectors">Проектори</string>
   <string name="cat_soundbars">Саундбари</string>
-  <string name="cat_speakers">Доповідачі</string>
+  <string name="cat_speakers">Динаміки</string>
   <string name="cat_streaming_devices">Потокові пристрої</string>
   <string name="cat_touchscreen_displays">Сенсорні дисплеї</string>
   <string name="cat_toys">Іграшки</string>

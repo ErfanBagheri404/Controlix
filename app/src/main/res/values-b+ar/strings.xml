@@ -33,7 +33,7 @@
   <string name="menu_automation">الأتمتة</string>
   <string name="menu_allow_external_broadcasts">السماح بالبث الخارجي</string>
   <string name="menu_set_broadcast_token">تعيين رمز البث (مستحسن)</string>
-  <string name="menu_token_warning">لا يوجد رمز مميز: يمكن لأي تطبيق على هذا الهاتف إطلاق الرموز. يؤدي تعيين واحد إلى نسخه إلى الحافظة - أضف رمز --es المميز &lt;القيمة&gt; إلى كل مهمة.</string>
+  <string name="menu_token_warning">لا يوجد رمز مميز: يمكن لأي تطبيق على هذا الهاتف إطلاق الرموز. يؤدي تعيين واحد إلى نسخه إلى الحافظة - أضف ‎--es token &lt;value&gt; إلى كل مهمة.</string>
   <string name="menu_rotate_token">تدوير الرمز المميز (نسخ القيمة الجديدة)</string>
   <string name="menu_token_command">الرمز المميز: %1$s\n --es Remote_name &quot;TV&quot; --es زر الطاقة --es الرمز المميز %2$s</string>
   <string name="menu_transmitter">الارسال</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">استيراد</string>
   <string name="backup_replace_confirm">هل تريد الاستبدال بـ %1$d من الأجهزة و%2$d من وحدات الماكرو؟</string>
   <string name="backup_lost_one">هل فقدت %1$s — هل تريد استيراد الباقي؟</string>
-  <string name="backup_lost_many">هل فقدت %1$d من المتاجر (%2$s) — هل ترغب في استيراد الباقي؟</string>
+  <string name="backup_lost_many">فقدت %1$d نسخ احتياطية (%2$s) — هل تريد استيراد الباقي؟</string>
   <string name="backup_restored">تمت استعادة النسخة الاحتياطية</string>
   <string name="backup_restored_partial">تمت الاستعادة، ولكن لا يمكن قراءة: %1$s</string>
   <string name="backup_not_valid">ليس ملف النسخ الاحتياطي صالح</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">علامة</string>
   <string name="analyzer_space">الفضاء</string>
-  <string name="analyzer_us">%1$d لنا</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">اختر زرًا لرؤية توقيت النبض والناقل والبروتوكول.</string>
   <string name="analyzer_no_timing">لا يحتوي هذا الزر على بيانات توقيت.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d علامة</string>
-  <string name="analyzer_mark_range">&quot;ضع علامة على %1$d–%2$d لنا · &quot;</string>
+  <string name="analyzer_mark_range">&quot;علامة %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">هدف البلاط</string>
   <string name="tile_pick_key">%1$s · اختر مفتاحًا</string>
   <string name="tile_no_keys">جهاز التحكم عن بعد هذا لا يحل أي مفاتيح، لذلك لا يمكن تثبيته.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">لا يحتوي جهاز التحكم عن بعد هذا على مفتاح تشغيل. يحمل: %1$s</string>
   <string name="ac_no_key_off">لا يحتوي جهاز التحكم عن بعد هذا على مفتاح إيقاف التشغيل. يحمل: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">رائع</string>
+  <string name="ac_mode_cool">تبريد</string>
   <string name="ac_mode_heat">الحرارة</string>
   <string name="ac_mode_dry">جاف</string>
   <string name="ac_mode_fan">مروحة</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">يجب أن يكون الناقل %1$d-%2$d هرتز (نموذجي: 38000).</string>
   <string name="contrib_pattern_count">يحتاج النمط إلى عدد زوجي لا يقل عن %1$d من المدة (أزواج علامة/مسافة، مسافة أو فاصلة مفصولة).</string>
   <string name="contrib_pattern_numeric">يجب أن يكون النمط عبارة عن أرقام فقط — &quot;%1$s&quot; ليست مدة.</string>
-  <string name="contrib_pattern_range">يجب أن تكون المدد موجبة وعلى الأكثر %1$d لنا.</string>
+  <string name="contrib_pattern_range">يجب أن تكون المدد موجبة وعلى الأكثر %1$d µs.</string>
   <string name="dbh_remotes_note">كل صف بعيد في قاعدة البيانات المجمعة</string>
   <string name="dbh_buttons_note">الرموز التي يمكن إرسالها</string>
   <string name="dbh_empty_note">يتم الشحن بدون أزرار على الإطلاق - يمكن البحث فيه ولكن غير قادر على الإرسال</string>
@@ -450,7 +450,7 @@
   <string name="up">لأعلى</string>
   <string name="down">أسفل</string>
   <string name="left">اليسار</string>
-  <string name="right">صحيح</string>
+  <string name="right">يمين</string>
   <string name="ok">حسنًا</string>
   <string name="widget_open_setup">افتح Controlix للإعداد</string>
   <string name="field_brand">العلامة التجارية</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">جامعي الغبار</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">مشغلات DVD</string>
-  <string name="cat_fans">المشجعين</string>
+  <string name="cat_fans">المراوح</string>
   <string name="cat_fireplaces">المواقد</string>
   <string name="cat_handicap_ceiling_lifts">مصاعد السقف للمعاقين</string>
   <string name="cat_head_units">وحدات الرأس</string>

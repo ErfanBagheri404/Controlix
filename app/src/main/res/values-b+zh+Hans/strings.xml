@@ -76,7 +76,7 @@
     <string name="backup_import">导入</string>
     <string name="backup_replace_confirm">替换为 %1$d 个设备、%2$d 个宏？</string>
     <string name="backup_lost_one">丢失了 %1$s——是否导入其余内容？</string>
-    <string name="backup_lost_many">丢失了 %1$d 个存储项（%2$s）——是否导入其余内容？</string>
+    <string name="backup_lost_many">丢失了 %1$d 个备份（%2$s）——是否导入其余内容？</string>
     <string name="backup_restored">备份已恢复</string>
     <string name="backup_restored_partial">已恢复，但无法读取：%1$s</string>
     <string name="backup_not_valid">不是有效的备份文件</string>
@@ -247,7 +247,7 @@
     <string name="analyzer_pick_button">选择一个按键以查看其脉冲时序、载波和协议。</string>
     <string name="analyzer_no_timing">此按键没有时序数据。</string>
     <string name="analyzer_summary">%1$s · %2$s · %3$d 个标记</string>
-    <string name="analyzer_mark_range">"标记 %1$d–%2$d 微秒 · "</string>
+    <string name="analyzer_mark_range">&quot;标记 %1$d–%2$d 微秒 · &quot;</string>
 
     <!-- Tile target -->
     <string name="tile_title">快捷设置磁贴目标</string>

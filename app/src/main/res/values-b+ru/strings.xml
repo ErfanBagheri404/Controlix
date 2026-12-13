@@ -33,7 +33,7 @@
   <string name="menu_automation">Автоматизация</string>
   <string name="menu_allow_external_broadcasts">Разрешить внешние трансляции</string>
   <string name="menu_set_broadcast_token">Установите широковещательный токен (рекомендуется)</string>
-  <string name="menu_token_warning">Нет токена: любое приложение на этом телефоне может активировать коды. Установка одного копирует его в буфер обмена — добавьте токен --es &lt;value&gt; к каждой задаче.</string>
+  <string name="menu_token_warning">Нет токена: любое приложение на этом телефоне может активировать коды. Установка одного копирует его в буфер обмена — добавьте --es token &lt;value&gt; к каждой задаче.</string>
   <string name="menu_rotate_token">Повернуть токен (копирует новое значение)</string>
   <string name="menu_token_command">Токен: %1$s\n --es имя_удалённого_устройства &quot;TV&quot; --es кнопка питания --es токен %2$s</string>
   <string name="menu_transmitter">Передатчик</string>
@@ -66,7 +66,7 @@
   <string name="backup_import">Импорт</string>
   <string name="backup_replace_confirm">Заменить устройствами %1$d, макросами %2$d?</string>
   <string name="backup_lost_one">Потерян %1$s — импортировать остальное?</string>
-  <string name="backup_lost_many">Потеряно %1$d магазинов (%2$s) — импортировать остальное?</string>
+  <string name="backup_lost_many">Потеряно %1$d резервных копий (%2$s) — импортировать остальное?</string>
   <string name="backup_restored">Резервная копия восстановлена</string>
   <string name="backup_restored_partial">Восстановлено, но не удалось прочитать: %1$s</string>
   <string name="backup_not_valid">Недопустимый файл резервной копии</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Проверка не удалась – не удалось достичь GitHub</string>
   <string name="update_modal_title">Доступно обновление</string>
   <string name="update_modal_body">Версия %1$s вышла. Вы находитесь на %2$s.</string>
-  <string name="update_open_github">Открыто GitHub</string>
+  <string name="update_open_github">Открыть на GitHub</string>
   <string name="update_not_now">Не сейчас</string>
   <string name="dbhealth_title">Состояние базы данных</string>
   <string name="dbhealth_intro">Аудит связанной базы данных кода только для чтения. Каждая строка ниже отображается как есть — ничего не удалено и не скрыто.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Последовательности, охватывающие ваши устройства. Один кран запускает всю цепочку.</string>
   <string name="macros_add_device_first">Сначала добавьте устройство — макросы воспроизводятся кнопками с пультов.</string>
   <string name="macros_sending">Отправка…</string>
-  <string name="macros_run">Беги</string>
+  <string name="macros_run">Запустить</string>
   <string name="macros_tick_buttons">Отметьте кнопки по порядку. Каждый шаг сохраняет устройство, с которого он был выполнен.</string>
   <string name="macros_cancel">Отмена</string>
   <string name="missing_title">Не хватает кода?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">отметка</string>
   <string name="analyzer_space">пространство</string>
-  <string name="analyzer_us">%1$d нас</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Нажмите кнопку, чтобы увидеть время импульса, несущую и протокол.</string>
   <string name="analyzer_no_timing">Эта кнопка не имеет данных о времени.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d оценок</string>
-  <string name="analyzer_mark_range">&quot;отметьте нас %1$d–%2$d · &quot;</string>
+  <string name="analyzer_mark_range">&quot;отметка %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Цель плитки</string>
   <string name="tile_pick_key">%1$s · подобрать ключ</string>
   <string name="tile_no_keys">Этот пульт не распознает клавиши, поэтому его нельзя закрепить.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">У этого пульта нет кнопки включения. Он несет: %1$s</string>
   <string name="ac_no_key_off">У этого пульта нет кнопки выключения. Он несет: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Круто</string>
+  <string name="ac_mode_cool">Охлаждение</string>
   <string name="ac_mode_heat">Тепло</string>
   <string name="ac_mode_dry">Сухой</string>
   <string name="ac_mode_fan">Вентилятор</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Несущая должна быть %1$d–%2$d Гц (типично: 38000).</string>
   <string name="contrib_pattern_count">Для шаблона требуется четное количество продолжительностей не менее %1$d (пары знак/пробел, разделенные пробелом или запятой).</string>
   <string name="contrib_pattern_numeric">Шаблон должен состоять только из чисел — «%1$s» не является продолжительностью.</string>
-  <string name="contrib_pattern_range">Длительность должна быть положительной и не превышать %1$d нас.</string>
+  <string name="contrib_pattern_range">Длительность должна быть положительной и не превышать %1$d мкс.</string>
   <string name="dbh_remotes_note">каждая удаленная строка в связанной БД</string>
   <string name="dbh_buttons_note">коды, которые можно передавать</string>
   <string name="dbh_empty_note">корабль вообще без кнопок — доступен поиск, но невозможно передать</string>
@@ -450,7 +450,7 @@
   <string name="up">Вверх</string>
   <string name="down">Вниз</string>
   <string name="left">Левый</string>
-  <string name="right">Правильно</string>
+  <string name="right">Вправо</string>
   <string name="ok">ОК</string>
   <string name="widget_open_setup">Откройте Controlix, чтобы настроить</string>
   <string name="field_brand">Бренд</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Пылесборники</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD-плееры</string>
-  <string name="cat_fans">Фанаты</string>
+  <string name="cat_fans">Вентиляторы</string>
   <string name="cat_fireplaces">Камины</string>
   <string name="cat_handicap_ceiling_lifts">Потолочные подъемники для инвалидов</string>
   <string name="cat_head_units">Головные устройства</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">Рамки для фотографий</string>
   <string name="cat_projectors">Проекторы</string>
   <string name="cat_soundbars">Саундбары</string>
-  <string name="cat_speakers">Спикеры</string>
+  <string name="cat_speakers">Динамики</string>
   <string name="cat_streaming_devices">Потоковые устройства</string>
   <string name="cat_touchscreen_displays">Сенсорные дисплеи</string>
   <string name="cat_toys">Игрушки</string>

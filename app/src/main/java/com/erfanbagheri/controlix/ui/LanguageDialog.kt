@@ -25,6 +25,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.erfanbagheri.controlix.R
 import com.erfanbagheri.controlix.tr
@@ -106,6 +108,7 @@ private fun LanguageOption(label: String, selected: Boolean, onClick: () -> Unit
         Modifier
             .fillMaxWidth()
             .height(44.dp)
+            .semantics { this.selected = selected }
             .pressable(onClick)
             .padding(horizontal = 24.dp),
         verticalAlignment = Alignment.CenterVertically,

@@ -66,7 +66,7 @@
   <string name="backup_import">Importieren</string>
   <string name="backup_replace_confirm">Durch %1$d Geräte, %2$d Makros ersetzen?</string>
   <string name="backup_lost_one">%1$s verloren – den Rest importieren?</string>
-  <string name="backup_lost_many">%1$d Speicher verloren (%2$s) – den Rest importieren?</string>
+  <string name="backup_lost_many">%1$d Backups verloren (%2$s) – den Rest importieren?</string>
   <string name="backup_restored">Sicherung wiederhergestellt</string>
   <string name="backup_restored_partial">Wiederhergestellt, konnte aber nicht lesen: %1$s</string>
   <string name="backup_not_valid">Keine gültige Sicherungsdatei</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Die Prüfung ist fehlgeschlagen. GitHub konnte nicht erreicht werden</string>
   <string name="update_modal_title">Update verfügbar</string>
   <string name="update_modal_body">Version %1$s ist erschienen. Du bist auf %2$s.</string>
-  <string name="update_open_github">Geöffnet am GitHub</string>
+  <string name="update_open_github">Auf GitHub öffnen</string>
   <string name="update_not_now">Nicht jetzt</string>
   <string name="dbhealth_title">Datenbankzustand</string>
   <string name="dbhealth_intro">Nur-Lese-Prüfung der gebündelten Codedatenbank. Jede Zeile unten wird unverändert gemeldet – nichts wird gelöscht oder ausgeblendet.</string>
@@ -139,7 +139,7 @@
   <string name="macros_intro">Sequenzen, die Ihre Geräte umfassen. Mit einem Fingertipp läuft die gesamte Kette.</string>
   <string name="macros_add_device_first">Fügen Sie zuerst ein Gerät hinzu – Makros geben die Tasten Ihrer Fernbedienungen wieder.</string>
   <string name="macros_sending">Senden…</string>
-  <string name="macros_run">Lauf</string>
+  <string name="macros_run">Ausführen</string>
   <string name="macros_tick_buttons">Kreuzen Sie die Schaltflächen der Reihe nach an. Bei jedem Schritt bleibt das Gerät erhalten, von dem es stammt.</string>
   <string name="macros_cancel">Abbrechen</string>
   <string name="missing_title">Fehlt Ihnen ein Code?</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">markieren</string>
   <string name="analyzer_space">Raum</string>
-  <string name="analyzer_us">%1$d uns</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Wählen Sie eine Schaltfläche aus, um deren Pulszeiten, Träger und Protokoll anzuzeigen.</string>
   <string name="analyzer_no_timing">Diese Schaltfläche enthält keine Zeitdaten.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d Markierungen</string>
-  <string name="analyzer_mark_range">&quot;markiere %1$d–%2$d uns · &quot;</string>
+  <string name="analyzer_mark_range">&quot;Markierung %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Kachelziel</string>
   <string name="tile_pick_key">%1$s · Wähle einen Schlüssel</string>
   <string name="tile_no_keys">Diese Fernbedienung löst keine Schlüssel auf und kann daher nicht angeheftet werden.</string>
@@ -247,7 +247,7 @@
   <string name="ac_power">Macht</string>
   <string name="ac_fan">Fan</string>
   <string name="ac_swing">Schaukel</string>
-  <string name="ac_on">Auf</string>
+  <string name="ac_on">Ein</string>
   <string name="ac_off">Aus</string>
   <string name="ac_temp">%1$d°C</string>
   <string name="ac_no_usable">Diese Fernbedienung hat keine verwendbaren AC-Codes in der Datenbank.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Diese Fernbedienung verfügt über keine Einschalttaste. Es trägt: %1$s</string>
   <string name="ac_no_key_off">Diese Fernbedienung hat keine Ausschalttaste. Es trägt: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Cool</string>
+  <string name="ac_mode_cool">Kühlen</string>
   <string name="ac_mode_heat">Hitze</string>
   <string name="ac_mode_dry">Trocken</string>
   <string name="ac_mode_fan">Fan</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Der Träger muss %1$d-%2$d Hz sein (typisch: 38000).</string>
   <string name="contrib_pattern_count">Das Muster erfordert eine gerade Anzahl von mindestens %1$d Dauern (Zeichen-/Leerzeichenpaare, durch Leerzeichen oder Kommas getrennt).</string>
   <string name="contrib_pattern_numeric">Das Muster darf nur aus Zahlen bestehen – „%1$s“ ist keine Dauer.</string>
-  <string name="contrib_pattern_range">Die Dauer muss positiv sein und darf höchstens %1$d betragen.</string>
+  <string name="contrib_pattern_range">Die Dauer muss positiv sein und darf höchstens %1$d µs betragen.</string>
   <string name="dbh_remotes_note">jede Remote-Zeile in der gebündelten Datenbank</string>
   <string name="dbh_buttons_note">Codes, die übertragen werden können</string>
   <string name="dbh_empty_note">Schiff ohne Knöpfe – durchsuchbar, aber nicht in der Lage zu senden</string>
@@ -450,7 +450,7 @@
   <string name="up">Auf</string>
   <string name="down">Runter</string>
   <string name="left">Links</string>
-  <string name="right">Richtig</string>
+  <string name="right">Rechts</string>
   <string name="ok">Okay</string>
   <string name="widget_open_setup">Öffnen Sie Controlix zum Einrichten</string>
   <string name="field_brand">Marke</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Staubsammler</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD-Player</string>
-  <string name="cat_fans">Fans</string>
+  <string name="cat_fans">Ventilatoren</string>
   <string name="cat_fireplaces">Kamine</string>
   <string name="cat_handicap_ceiling_lifts">Behindertendeckenlifte</string>
   <string name="cat_head_units">Haupteinheiten</string>

@@ -65,8 +65,8 @@
   <string name="backup_couldnt_read">Hindi mabasa ang file na iyon</string>
   <string name="backup_import">Mag-import</string>
   <string name="backup_replace_confirm">Palitan ng %1$d device, %2$d macros?</string>
-  <string name="backup_lost_one">Nawala %1$s — import the rest?</string>
-  <string name="backup_lost_many">Nawalang %1$d tindahan (%2$s) — i-import ang natitira?</string>
+  <string name="backup_lost_one">Nawala ang %1$s — i-import ang natitira?</string>
+  <string name="backup_lost_many">Nawalang %1$d backup (%2$s) — i-import ang natitira?</string>
   <string name="backup_restored">Na-restore ang backup</string>
   <string name="backup_restored_partial">Naibalik, ngunit hindi mabasa: %1$s</string>
   <string name="backup_not_valid">Hindi wastong backup file</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">marka</string>
   <string name="analyzer_space">espasyo</string>
-  <string name="analyzer_us">%1$d kami</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Pumili ng button para makita ang mga tiyempo ng pulso, carrier at protocol nito.</string>
   <string name="analyzer_no_timing">Walang data ng timing ang button na ito.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d marka</string>
-  <string name="analyzer_mark_range">&quot;mark %1$d–%2$d us · &quot;</string>
+  <string name="analyzer_mark_range">&quot;mark %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Target ng tile</string>
   <string name="tile_pick_key">%1$s · pumili ng susi</string>
   <string name="tile_no_keys">Walang susi ang nireresolba ng remote na ito, kaya hindi ito mai-pin.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Walang power-on key ang remote na ito. May dala itong: %1$s</string>
   <string name="ac_no_key_off">Walang power-off key ang remote na ito. May dala itong: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Astig</string>
+  <string name="ac_mode_cool">Pagpapalamig</string>
   <string name="ac_mode_heat">Init</string>
   <string name="ac_mode_dry">tuyo</string>
   <string name="ac_mode_fan">Fan</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Ang carrier ay dapat na %1$d-%2$d Hz (karaniwang: 38000).</string>
   <string name="contrib_pattern_count">Ang pattern ay nangangailangan ng pantay na bilang ng hindi bababa sa %1$d na tagal (marka/space pairs, space o comma separated).</string>
   <string name="contrib_pattern_numeric">Ang pattern ay dapat na mga numero lamang — &quot;%1$s&quot; ay hindi isang tagal.</string>
-  <string name="contrib_pattern_range">Ang mga tagal ay dapat na positibo at hindi hihigit sa %1$d sa amin.</string>
+  <string name="contrib_pattern_range">Ang mga tagal ay dapat na positibo at hindi hihigit sa %1$d µs.</string>
   <string name="dbh_remotes_note">bawat malayong hilera sa naka-bundle na DB</string>
   <string name="dbh_buttons_note">mga code na maaaring ipadala</string>
   <string name="dbh_empty_note">barko na walang mga pindutan - mahahanap ngunit hindi maipadala</string>
@@ -450,7 +450,7 @@
   <string name="up">pataas</string>
   <string name="down">Pababa</string>
   <string name="left">Kaliwa</string>
-  <string name="right">Tama</string>
+  <string name="right">Kanan</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Buksan ang Controlix para i-set up</string>
   <string name="field_brand">Tatak</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Mga Tagakolekta ng Alikabok</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">Mga DVD Player</string>
-  <string name="cat_fans">Mga tagahanga</string>
+  <string name="cat_fans">Mga bentilador</string>
   <string name="cat_fireplaces">Mga fireplace</string>
   <string name="cat_handicap_ceiling_lifts">Mga Handicap Ceiling Lift</string>
   <string name="cat_head_units">Mga Head Unit</string>
@@ -544,7 +544,7 @@
   <string name="cat_picture_frames">Mga Frame ng Larawan</string>
   <string name="cat_projectors">Mga projector</string>
   <string name="cat_soundbars">Mga SoundBar</string>
-  <string name="cat_speakers">Mga nagsasalita</string>
+  <string name="cat_speakers">Mga speaker</string>
   <string name="cat_streaming_devices">Mga Streaming Device</string>
   <string name="cat_touchscreen_displays">Mga Display ng Touchscreen</string>
   <string name="cat_toys">Mga laruan</string>

@@ -66,7 +66,7 @@
   <string name="backup_import">Importovat</string>
   <string name="backup_replace_confirm">Nahradit %1$d zařízeními, %2$d makry?</string>
   <string name="backup_lost_one">Ztratili jste %1$s – importovat zbytek?</string>
-  <string name="backup_lost_many">Ztratili jste %1$d obchodů (%2$s) – importovat zbytek?</string>
+  <string name="backup_lost_many">Ztratili jste %1$d záloh (%2$s) – importovat zbytek?</string>
   <string name="backup_restored">Záloha obnovena</string>
   <string name="backup_restored_partial">Obnoveno, ale nelze číst: %1$s</string>
   <string name="backup_not_valid">Neplatný záložní soubor</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">značka</string>
   <string name="analyzer_space">prostor</string>
-  <string name="analyzer_us">%1$d nás</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Výběrem tlačítka zobrazíte jeho časování pulzů, nosič a protokol.</string>
   <string name="analyzer_no_timing">Toto tlačítko nemá žádné časové údaje.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d bodů</string>
-  <string name="analyzer_mark_range">&quot;označte nás %1$d–%2$d · &quot;</string>
+  <string name="analyzer_mark_range">&quot;značka %1$d–%2$d µs · &quot;</string>
   <string name="tile_title">Dlaždicový cíl</string>
   <string name="tile_pick_key">%1$s · vybrat klíč</string>
   <string name="tile_no_keys">Toto dálkové ovládání nerozkládá žádné klíče, takže jej nelze připnout.</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Tento dálkový ovladač nemá klíč pro zapnutí. Obsahuje: %1$s</string>
   <string name="ac_no_key_off">Tento dálkový ovladač nemá klíč pro vypnutí. Obsahuje: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">V pohodě</string>
+  <string name="ac_mode_cool">Chlazení</string>
   <string name="ac_mode_heat">Teplo</string>
   <string name="ac_mode_dry">Suché</string>
   <string name="ac_mode_fan">Fan</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Nosič musí být %1$d-%2$d Hz (typicky: 38000).</string>
   <string name="contrib_pattern_count">Vzor potřebuje sudý počet trvání alespoň %1$d (páry značka/mezera, oddělené mezerou nebo čárkou).</string>
   <string name="contrib_pattern_numeric">Vzor musí obsahovat pouze čísla — „%1$s“ není doba trvání.</string>
-  <string name="contrib_pattern_range">Doba trvání musí být kladná a maximálně %1$d nás.</string>
+  <string name="contrib_pattern_range">Doba trvání musí být kladná a maximálně %1$d µs.</string>
   <string name="dbh_remotes_note">každý vzdálený řádek v přibalené DB</string>
   <string name="dbh_buttons_note">kódy, které lze přenášet</string>
   <string name="dbh_empty_note">loď bez tlačítek – lze prohledávat, ale nelze přenášet</string>
@@ -450,7 +450,7 @@
   <string name="up">Nahoru</string>
   <string name="down">Dolů</string>
   <string name="left">Vlevo</string>
-  <string name="right">Správně</string>
+  <string name="right">Vpravo</string>
   <string name="ok">OK</string>
   <string name="widget_open_setup">Otevřete Controlix a nastavte</string>
   <string name="field_brand">Značka</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Sběrače prachu</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD přehrávače</string>
-  <string name="cat_fans">Fanoušci</string>
+  <string name="cat_fans">Ventilátory</string>
   <string name="cat_fireplaces">Krby</string>
   <string name="cat_handicap_ceiling_lifts">Handicap Stropní výtahy</string>
   <string name="cat_head_units">Hlavní jednotky</string>

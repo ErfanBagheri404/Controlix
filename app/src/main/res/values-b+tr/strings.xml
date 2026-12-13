@@ -66,7 +66,7 @@
   <string name="backup_import">İthalat</string>
   <string name="backup_replace_confirm">%1$d cihazla, %2$d makroyla değiştirilsin mi?</string>
   <string name="backup_lost_one">%1$s kaybedildi — geri kalanı içe aktarılsın mı?</string>
-  <string name="backup_lost_many">%1$d mağaza (%2$s) kaybedildi — geri kalanı içe aktarılsın mı?</string>
+  <string name="backup_lost_many">%1$d yedek (%2$s) kaybedildi — geri kalanı içe aktarılsın mı?</string>
   <string name="backup_restored">Yedekleme geri yüklendi</string>
   <string name="backup_restored_partial">Geri yüklendi ancak okunamadı: %1$s</string>
   <string name="backup_not_valid">Geçerli bir yedekleme dosyası değil</string>
@@ -91,7 +91,7 @@
   <string name="update_check_failed">Kontrol başarısız oldu - GitHub\'ye ulaşılamadı</string>
   <string name="update_modal_title">Güncelleme mevcut</string>
   <string name="update_modal_body">%1$s sürümü çıktı. %2$s\'dasınız.</string>
-  <string name="update_open_github">GitHub tarihinde açılıyor</string>
+  <string name="update_open_github">GitHub\'da aç</string>
   <string name="update_not_now">Şimdi değil</string>
   <string name="dbhealth_title">Veritabanı durumu</string>
   <string name="dbhealth_intro">Paketlenmiş kod veritabanının salt okunur denetimi. Aşağıdaki her satır olduğu gibi raporlanır; hiçbir şey silinmez veya gizlenmez.</string>
@@ -207,11 +207,11 @@
   <string name="analyzer_index">#%1$d</string>
   <string name="analyzer_mark">işaret</string>
   <string name="analyzer_space">uzay</string>
-  <string name="analyzer_us">%1$d bize</string>
+  <string name="analyzer_us">%1$d µs</string>
   <string name="analyzer_pick_button">Darbe zamanlamasını, taşıyıcısını ve protokolünü görmek için bir düğme seçin.</string>
   <string name="analyzer_no_timing">Bu düğmenin zamanlama verisi yoktur.</string>
   <string name="analyzer_summary">%1$s · %2$s · %3$d puan</string>
-  <string name="analyzer_mark_range">&quot;%1$d–%2$d bizi işaretleyin · &quot;</string>
+  <string name="analyzer_mark_range">&quot;%1$d–%2$d µs işareti · &quot;</string>
   <string name="tile_title">Döşeme hedefi</string>
   <string name="tile_pick_key">%1$s · bir anahtar seç</string>
   <string name="tile_no_keys">Bu uzaktan kumanda hiçbir anahtarı çözemediğinden sabitlenemez.</string>
@@ -245,7 +245,7 @@
   <string name="ac_target">Hedef</string>
   <string name="ac_mode">Mod</string>
   <string name="ac_power">Güç</string>
-  <string name="ac_fan">hayran</string>
+  <string name="ac_fan">Fan</string>
   <string name="ac_swing">Salıncak</string>
   <string name="ac_on">Açık</string>
   <string name="ac_off">Kapalı</string>
@@ -299,7 +299,7 @@
   <string name="ac_no_key_on">Bu uzaktan kumandanın açma anahtarı yoktur. Şunu taşır: %1$s</string>
   <string name="ac_no_key_off">Bu uzaktan kumandanın kapatma tuşu yoktur. Şunu taşır: %1$s</string>
   <string name="ac_selection_desc">%1$d°C %2$s</string>
-  <string name="ac_mode_cool">Harika</string>
+  <string name="ac_mode_cool">Soğutma</string>
   <string name="ac_mode_heat">Isı</string>
   <string name="ac_mode_dry">Kuru</string>
   <string name="ac_mode_fan">hayran</string>
@@ -328,7 +328,7 @@
   <string name="home_share_desc">QR kodunu göster</string>
   <string name="macros_new">Yeni makro</string>
   <string name="macros_save">Kaydet</string>
-  <string name="macros_save_count">Tasarruf (%1$d)</string>
+  <string name="macros_save_count">Kaydet (%1$d)</string>
   <string name="macros_default_name">Makro %1$d adım</string>
   <string name="macros_step_line">%1$d. %2$s %3$s</string>
   <string name="macros_more_steps">%1$s → +%2$d</string>
@@ -421,7 +421,7 @@
   <string name="contrib_carrier_range">Taşıyıcı %1$d-%2$d Hz olmalıdır (tipik: 38000).</string>
   <string name="contrib_pattern_count">Desen en az %1$d sürelik çift sayım gerektirir (işaret/boşluk çiftleri, boşluk veya virgülle ayrılmış).</string>
   <string name="contrib_pattern_numeric">Desen yalnızca sayılardan oluşmalıdır — &quot;%1$s&quot; bir süre değildir.</string>
-  <string name="contrib_pattern_range">Süreler pozitif ve en fazla %1$d olmalıdır.</string>
+  <string name="contrib_pattern_range">Süreler pozitif ve en fazla %1$d µs olmalıdır.</string>
   <string name="dbh_remotes_note">paketlenmiş veritabanındaki her uzak satır</string>
   <string name="dbh_buttons_note">iletilebilecek kodlar</string>
   <string name="dbh_empty_note">hiçbir düğmesiz olarak gönderilir - aranabilir ancak iletilemez</string>
@@ -528,7 +528,7 @@
   <string name="cat_dust_collectors">Toz Toplayıcılar</string>
   <string name="cat_dvb_t">DVB-T</string>
   <string name="cat_dvd_players">DVD Oynatıcılar</string>
-  <string name="cat_fans">Hayranlar</string>
+  <string name="cat_fans">Vantilatörler</string>
   <string name="cat_fireplaces">Şömineler</string>
   <string name="cat_handicap_ceiling_lifts">Engelli Tavan Asansörü</string>
   <string name="cat_head_units">Ana Üniteler</string>
