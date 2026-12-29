@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Import the irlingo climate remotes into bundled assets and test vectors.
+
+irlingo (https://github.com/mortenmathiasen/irlingo, MIT) stores its air
+conditioner remotes as JSON.  This importer pins the upstream commit in
+NOTICE.md and ships:
+
+  app/src/main/assets/irlingo_climate/<brand>/<remote>.json
+      runtime definitions, with the upstream test vectors stripped
+  app/src/main/assets/irlingo_climate/index.json
+      the catalog shown to the app
+  app/src/main/assets/irlingo_climate/LICENSE + NOTICE.md
+      upstream MIT license and provenance
+  app/src/test/resources/irlingo_climate_tests.json
+      every remote plus all upstream test vectors, with an independent
+      SHA-256 of the reference encoder's signed timings for each vector
+
+Usage:
+  python src/main/python/import_irlingo_climate.py --irlingo /path/to/irlingo
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ASSET_DIR = Path("app/src/main/assets/irlingo_climate")
+TEST_FILE = Path("app/src/test/resources/irlingo_climate_tests.json")
+UPSTREAM_URL = "https://github.com/mortenmathiasen/irlingo"
+
+
+def git(repo: Path, *args: str) -> str:
+    try:
+        out = subprocess.check_output(["git", "-C", str(repo), *args], text=True, stderr=subprocess.DEVNULL)
+        return out.strip()
+    except Exception:
+        return ""
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--irlingo", required=True, type=Path, help="checkout of mortenmathiasen/irlingo")
+    parser.add_argument("--out", default=Path("."), type=Path, help="Controlix repository root")
+    args = parser.parse_args()
+
+    repo = args.irlingo.resolve()
+    out = args.out.resolve()
+    remotes_dir = repo / "conf" / "remotes"
+    encoder_dir = repo / "custom_components" / "irlingo"
+    if not (remotes_dir.is_dir() and (encoder_dir / "encoder.py").is_file()):
+        print(f"not an irlingo checkout: {repo}", file=sys.stderr)
+        return 1
+
+    sys.path.insert(0, str(encoder_dir))
+    import encoder  # type: ignore  # the upstream reference implementation
+
+    files = sorted(remotes_dir.glob("*/hvac_*.json"))
+    if not files:
+        print("no hvac_*.json remotes found", file=sys.stderr)
+        return 1
+
+    asset_dir = out / ASSET_DIR
+    if asset_dir.exists():
+        shutil.rmtree(asset_dir)
+    asset_dir.mkdir(parents=True)
+    test_path = out / TEST_FILE
+    test_path.parent.mkdir(parents=True, exist_ok=True)
+
+    version = "unknown"
+    cmake = repo / "CMakeLists.txt"
+    if cmake.is_file():
+        for line in cmake.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line.startswith("VERSION "):
+                version = line.split()[1]
+                break
+    commit = git(repo, "rev-parse", "HEAD") or "unknown"
+    committed = git(repo, "log", "-1", "--format=%cI") or "unknown"
+
+    index = []
+    test_remotes = {}
+    vectors = 0
+    for source in files:
+        brand = source.parent.name
+        rel = f"{brand}/{source.name}"
+        data = json.loads(source.read_text(encoding="utf-8"))
+        if "mode" not in data.get("features", {}):
+            continue
+
+        rid = f"{brand}/{source.stem}"
+        description = data.get("description", "")
+        index.append({"id": rid, "description": description, "file": rel})
+
+        # Runtime definition: everything but the test vectors and their hashes.
+        runtime = {k: v for k, v in data.items() if k != "tests"}
+        target = asset_dir / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(runtime, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+        # Test fixture: definitions plus vectors and reference timing digests.
+        remote = encoder.Remote(data, rid)
+        tests = []
+        for tv in data.get("tests", []):
+            timings = remote.timings(tv["outcome"])
+            digest = hashlib.sha256(",".join(str(t) for t in timings).encode("utf-8")).hexdigest()
+            item = dict(tv)
+            item["timingsSha256"] = digest
+            item["pulseCount"] = len(timings)
+            tests.append(item)
+            vectors += 1
+        test_remotes[rid] = {**data, "tests": tests}
+
+    index.sort(key=lambda e: e["id"])
+    (asset_dir / "index.json").write_text(json.dumps({"remotes": index}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+    license_src = repo / "LICENSE"
+    if license_src.is_file():
+        shutil.copyfile(license_src, asset_dir / "LICENSE")
+    notice = f"""# irlingo climate data
+
+Air conditioner protocol definitions and test vectors in this directory come
+from irlingo: {UPSTREAM_URL}
+
+- Version: {version}
+- Commit: {commit}
+- Commit date: {committed}
+- Upstream license: MIT (see LICENSE in this directory)
+- Upstream copyright: Morten Mathiasen and irlingo contributors
+
+The definitions are generated by `src/main/python/import_irlingo_climate.py`.
+Some upstream definitions are derived from arduino-heatpumpir (GPL-2.0),
+ESPHome (GPL-3.0) and infrared-protocols (MIT), as documented in irlingo's
+`doc/remotes.md`. Review that provenance before distributing a release.
+"""
+    (asset_dir / "NOTICE.md").write_text(notice, encoding="utf-8")
+
+    fixture = {
+        "source": {"project": "irlingo", "version": version, "commit": commit, "url": UPSTREAM_URL},
+        "remotes": test_remotes,
+    }
+    test_path.write_text(json.dumps(fixture, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+    print(f"imported {len(index)} remotes, {vectors} test vectors")
+    print(f"assets: {asset_dir}")
+    print(f"tests:  {test_path} ({test_path.stat().st_size} bytes)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
