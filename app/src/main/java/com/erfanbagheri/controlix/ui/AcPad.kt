@@ -26,7 +26,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.erfanbagheri.controlix.data.AcClimateState
 import com.erfanbagheri.controlix.data.AcMode
+import com.erfanbagheri.controlix.data.AcPassiveGate
 import com.erfanbagheri.controlix.data.Copy
 import com.erfanbagheri.controlix.data.AcOutcome
 import com.erfanbagheri.controlix.data.AcSelection
@@ -89,8 +91,9 @@ fun AcPadScreen(
 
     val view = LocalView.current
     var lastSent by remember(remoteId) { mutableStateOf<String?>(null) }
+    val passive = remember(remoteId) { AcPassiveGate() }
 
-    fun transmit(button: EffectiveButtons.Resolved, label: String) {
+    fun transmit(button: EffectiveButtons.Resolved, label: String, state: AcClimateState? = null) {
         // Issue #68: same log as the pad — an AC tap is a real send.
         val result = transmitter.transmitButtonResult(button.carrierHz, button.pattern)
         sendLog.record(
@@ -98,6 +101,7 @@ fun AcPadScreen(
             else SendLog.nothingSent(deviceName ?: tr(R.string.pad_fallback), button.name, sendFailureReason(result), System.currentTimeMillis()),
         )
         if (result is SendResult.Sent) {
+            state?.let(passive::markSent)
             Feedback.send(view)
             lastSent = tr(R.string.ac_sent, button.name)
         } else {
@@ -110,8 +114,12 @@ fun AcPadScreen(
     }
 
     fun send(selection: AcSelection) {
+        // Passive mode: only a complete state change sends. Explicit fan/swing
+        // action keys still transmit on every tap (see below).
+        val state = AcClimateState(selection.mode.label, selection.tempC, selection.power)
+        if (!passive.shouldSend(state)) return
         when (val out = selection.resolve(available)) {
-            is AcOutcome.Resolved -> transmit(out.button, selection.describe())
+            is AcOutcome.Resolved -> transmit(out.button, selection.describe(), state)
             is AcOutcome.NotSupported -> toast.show(explain(selection, out))
         }
     }
