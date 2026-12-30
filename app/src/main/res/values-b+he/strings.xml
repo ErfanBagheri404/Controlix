@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">לוחות ציור</string>
   <string name="cat_window_cleaners">מנקי חלונות</string>
   <string name="cat_iodn_irblaster">IR Blaster (קהילה)</string>
+  <string name="safety_pick">בחר השלט שלך</string>
+  <string name="safety_pick_hint">בחר את השלט המתאים למכשיר שלך ולאחר מכן בדוק אותו ביד. שום דבר לא נשלח אוטומטית.</string>
+  <string name="safety_point">כוון את השלט למכשיר ולחץ על הכפתור</string>
+  <string name="safety_no_auto">האפליקציה לעולם לא שולחת קוד בעצמה. לחץ על כפתור רק כאשר אתה מוכן.</string>
+  <string name="safety_press_power">לחץ על לחצן ההפעלה</string>
+  <string name="safety_press_speed">לחץ על כפתור המהירות</string>
+  <string name="safety_q_power">האם המכשיר נדלק או כבה?</string>
+  <string name="safety_q_speed">האם המהירות השתנתה?</string>
+  <string name="safety_try_other">לא קרה כלום? חזור ובחר שלט אחר, או לחץ שוב על לחצן ההפעלה כדי לבצע בדיקה חוזרת.</string>
+  <string name="safety_speed_no">המהירות לא השתנתה. חזור ובחר שלט אחר, או לחץ שוב על לחצן המהירות.</string>
+  <string name="safety_speed_ready">כפתור ההפעלה עבד. כעת בדוק מהירות.</string>
+  <string name="safety_empty">אין שלט עם לחצן הפעלה שמיש עבור %1$s ב-%2$s.</string>
 </resources>

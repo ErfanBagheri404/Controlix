@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Quadros brancos</string>
   <string name="cat_window_cleaners">Limpadores de janelas</string>
   <string name="cat_iodn_irblaster">IR Blaster (comunidade)</string>
+  <string name="safety_pick">Escolha seu controle remoto</string>
+  <string name="safety_pick_hint">Escolha o controle remoto que corresponde ao seu dispositivo e teste-o manualmente. Nada é enviado automaticamente.</string>
+  <string name="safety_point">Aponte o controle remoto para o dispositivo e pressione o botão</string>
+  <string name="safety_no_auto">O aplicativo nunca envia um código sozinho. Pressione um botão somente quando estiver pronto.</string>
+  <string name="safety_press_power">Pressione o botão liga / desliga</string>
+  <string name="safety_press_speed">Pressione o botão de velocidade</string>
+  <string name="safety_q_power">O dispositivo ligou ou desligou?</string>
+  <string name="safety_q_speed">A velocidade mudou?</string>
+  <string name="safety_try_other">Nada aconteceu? Volte e escolha outro controle remoto ou pressione o botão liga / desliga novamente para testar novamente.</string>
+  <string name="safety_speed_no">A velocidade não mudou. Volte e escolha outro controle remoto ou pressione o botão de velocidade novamente.</string>
+  <string name="safety_speed_ready">O botão liga / desliga funcionou. Agora teste a velocidade.</string>
+  <string name="safety_empty">Nenhum controle remoto com botão liga/desliga utilizável por %1$s em %2$s.</string>
 </resources>

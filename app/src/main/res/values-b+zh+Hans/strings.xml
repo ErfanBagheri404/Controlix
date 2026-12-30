@@ -611,4 +611,17 @@
     <string name="cat_videoconferencing">视频会议</string>
     <string name="cat_whiteboards">白板</string>
     <string name="cat_window_cleaners">擦窗机</string>
-    <string name="cat_iodn_irblaster">红外发射器（社区）</string></resources>
+    <string name="cat_iodn_irblaster">红外发射器（社区）</string>
+  <string name="safety_pick">选择您的遥控器</string>
+  <string name="safety_pick_hint">选择与您的设备匹配的遥控器，然后手动测试。不会自动发送任何内容。</string>
+  <string name="safety_point">将遥控器指向设备并按下按钮</string>
+  <string name="safety_no_auto">该应用程序从不自行发送代码。仅当您准备好时才按按钮。</string>
+  <string name="safety_press_power">按电源按钮</string>
+  <string name="safety_press_speed">按速度按钮</string>
+  <string name="safety_q_power">设备打开或关闭了吗？</string>
+  <string name="safety_q_speed">速度有变化吗？</string>
+  <string name="safety_try_other">什么都没发生？返回并选择另一个遥控器，或再次按电源按钮重新测试。</string>
+  <string name="safety_speed_no">速度没有改变。返回并选择另一个遥控器，或再次按速度按钮。</string>
+  <string name="safety_speed_ready">电源按钮起作用了。现在测试速度。</string>
+  <string name="safety_empty">%2$s 中的 %1$s 没有带有可用电源按钮的遥控器。</string>
+</resources>

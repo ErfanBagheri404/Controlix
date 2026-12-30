@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Whiteboards</string>
   <string name="cat_window_cleaners">Vinduespudser</string>
   <string name="cat_iodn_irblaster">IR Blaster (fællesskab)</string>
+  <string name="safety_pick">Vælg din fjernbetjening</string>
+  <string name="safety_pick_hint">Vælg den fjernbetjening, der passer til din enhed, og test den derefter i hånden. Intet sendes automatisk.</string>
+  <string name="safety_point">Ret fjernbetjeningen mod enheden, og tryk på knappen</string>
+  <string name="safety_no_auto">Appen sender aldrig en kode af sig selv. Tryk kun på en knap, når du er klar.</string>
+  <string name="safety_press_power">Tryk på tænd/sluk-knappen</string>
+  <string name="safety_press_speed">Tryk på hastighedsknappen</string>
+  <string name="safety_q_power">Tændte eller slukkede enheden?</string>
+  <string name="safety_q_speed">Ændrede hastigheden sig?</string>
+  <string name="safety_try_other">Er der ikke sket noget? Gå tilbage og vælg en anden fjernbetjening, eller tryk på tænd/sluk-knappen igen for at teste igen.</string>
+  <string name="safety_speed_no">Hastigheden ændrede sig ikke. Gå tilbage og vælg en anden fjernbetjening, eller tryk på hastighedsknappen igen.</string>
+  <string name="safety_speed_ready">Tænd/sluk-knappen virkede. Test nu hastigheden.</string>
+  <string name="safety_empty">Ingen fjernbetjening med en brugbar tænd/sluk-knap til %1$s i %2$s.</string>
 </resources>

@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Mga whiteboard</string>
   <string name="cat_window_cleaners">Mga panlinis ng bintana</string>
   <string name="cat_iodn_irblaster">IR Blaster (komunidad)</string>
+  <string name="safety_pick">Piliin ang iyong remote</string>
+  <string name="safety_pick_hint">Piliin ang remote na tumutugma sa iyong device, pagkatapos ay subukan ito sa pamamagitan ng kamay. Walang awtomatikong ipinapadala.</string>
+  <string name="safety_point">Ituro ang remote sa device at pindutin ang button</string>
+  <string name="safety_no_auto">Ang app ay hindi nagpapadala ng isang code nang mag-isa. Pindutin lamang ang isang pindutan kapag handa ka na.</string>
+  <string name="safety_press_power">Pindutin ang power button</string>
+  <string name="safety_press_speed">Pindutin ang pindutan ng bilis</string>
+  <string name="safety_q_power">Na-on o naka-off ba ang device?</string>
+  <string name="safety_q_speed">Nagbago ba ang bilis?</string>
+  <string name="safety_try_other">walang nangyari? Bumalik at pumili ng isa pang remote, o pindutin muli ang power button upang muling subukan.</string>
+  <string name="safety_speed_no">Ang bilis ay hindi nagbago. Bumalik at pumili ng isa pang remote, o pindutin muli ang speed button.</string>
+  <string name="safety_speed_ready">Gumagana ang power button. Ngayon subukan ang bilis.</string>
+  <string name="safety_empty">Walang remote na may magagamit na power button para sa %1$s sa %2$s.</string>
 </resources>

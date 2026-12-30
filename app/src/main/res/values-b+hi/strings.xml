@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">व्हाइटबोर्ड</string>
   <string name="cat_window_cleaners">खिड़की साफ़ करने वाले</string>
   <string name="cat_iodn_irblaster">IR ब्लास्टर (समुदाय)</string>
+  <string name="safety_pick">अपना रिमोट उठाओ</string>
+  <string name="safety_pick_hint">वह रिमोट चुनें जो आपके डिवाइस से मेल खाता हो, फिर उसे हाथ से जांचें। कुछ भी स्वचालित रूप से नहीं भेजा जाता है.</string>
+  <string name="safety_point">रिमोट को डिवाइस की ओर इंगित करें और बटन दबाएं</string>
+  <string name="safety_no_auto">ऐप कभी भी अपने आप कोई कोड नहीं भेजता। बटन तभी दबाएँ जब आप तैयार हों।</string>
+  <string name="safety_press_power">पावर बटन दबाएँ</string>
+  <string name="safety_press_speed">स्पीड बटन दबाएँ</string>
+  <string name="safety_q_power">क्या डिवाइस चालू या बंद हुआ?</string>
+  <string name="safety_q_speed">क्या गति बदल गई?</string>
+  <string name="safety_try_other">कुछ नहीँ हुआ? वापस जाएं और दूसरा रिमोट चुनें, या फिर से परीक्षण करने के लिए पावर बटन दोबारा दबाएं।</string>
+  <string name="safety_speed_no">गति नहीं बदली. वापस जाएँ और दूसरा रिमोट चुनें, या स्पीड बटन फिर से दबाएँ।</string>
+  <string name="safety_speed_ready">पावर बटन ने काम किया. अब गति का परीक्षण करें.</string>
+  <string name="safety_empty">%2$s में %1$s के लिए उपयोग करने योग्य पावर बटन वाला कोई रिमोट नहीं।</string>
 </resources>

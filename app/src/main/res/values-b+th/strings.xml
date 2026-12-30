@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">ไวท์บอร์ด</string>
   <string name="cat_window_cleaners">น้ำยาทำความสะอาดหน้าต่าง</string>
   <string name="cat_iodn_irblaster">IR บลาสเตอร์ (ชุมชน)</string>
+  <string name="safety_pick">เลือกรีโมตของคุณ</string>
+  <string name="safety_pick_hint">เลือกรีโมทที่ตรงกับอุปกรณ์ของคุณ จากนั้นทดสอบด้วยมือ ไม่มีสิ่งใดถูกส่งโดยอัตโนมัติ</string>
+  <string name="safety_point">ชี้รีโมทไปที่อุปกรณ์แล้วกดปุ่ม</string>
+  <string name="safety_no_auto">แอปไม่เคยส่งรหัสด้วยตัวเอง กดปุ่มเมื่อคุณพร้อมเท่านั้น</string>
+  <string name="safety_press_power">กดปุ่มเปิด/ปิด</string>
+  <string name="safety_press_speed">กดปุ่มความเร็ว</string>
+  <string name="safety_q_power">อุปกรณ์เปิดหรือปิดหรือไม่?</string>
+  <string name="safety_q_speed">ความเร็วเปลี่ยนไปหรือไม่?</string>
+  <string name="safety_try_other">ไม่มีอะไรเกิดขึ้น? ย้อนกลับไปและเลือกรีโมตอื่น หรือกดปุ่มเปิด/ปิดอีกครั้งเพื่อทดสอบอีกครั้ง</string>
+  <string name="safety_speed_no">ความเร็วไม่เปลี่ยนแปลง กลับไปเลือกรีโมตอื่นหรือกดปุ่มความเร็วอีกครั้ง</string>
+  <string name="safety_speed_ready">ปุ่มเปิดปิดทำงานได้ ตอนนี้ทดสอบความเร็ว</string>
+  <string name="safety_empty">ไม่มีรีโมตที่มีปุ่มเปิด/ปิดที่ใช้งานได้สำหรับ %1$s ใน %2$s</string>
 </resources>

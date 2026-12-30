@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Papan putih</string>
   <string name="cat_window_cleaners">Pencuci tingkap</string>
   <string name="cat_iodn_irblaster">IR Blaster (komuniti)</string>
+  <string name="safety_pick">Pilih alat kawalan jauh anda</string>
+  <string name="safety_pick_hint">Pilih alat kawalan jauh yang sepadan dengan peranti anda, kemudian ujinya dengan tangan. Tiada apa-apa dihantar secara automatik.</string>
+  <string name="safety_point">Halakan alat kawalan jauh pada peranti dan tekan butang</string>
+  <string name="safety_no_auto">Apl itu tidak pernah menghantar kod dengan sendirinya. Tekan butang hanya apabila anda sudah bersedia.</string>
+  <string name="safety_press_power">Tekan butang kuasa</string>
+  <string name="safety_press_speed">Tekan butang kelajuan</string>
+  <string name="safety_q_power">Adakah peranti dihidupkan atau dimatikan?</string>
+  <string name="safety_q_speed">Adakah kelajuan berubah?</string>
+  <string name="safety_try_other">Tiada apa yang berlaku? Kembali dan pilih alat kawalan jauh lain, atau tekan butang kuasa sekali lagi untuk menguji semula.</string>
+  <string name="safety_speed_no">Kelajuan tidak berubah. Kembali dan pilih alat kawalan jauh lain, atau tekan butang kelajuan sekali lagi.</string>
+  <string name="safety_speed_ready">Butang kuasa berfungsi. Sekarang uji kelajuan.</string>
+  <string name="safety_empty">Tiada alat kawalan jauh dengan butang kuasa yang boleh digunakan untuk %1$s dalam %2$s.</string>
 </resources>

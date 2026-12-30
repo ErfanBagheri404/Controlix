@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Pizarras</string>
   <string name="cat_window_cleaners">Limpiadores de ventanas</string>
   <string name="cat_iodn_irblaster">IR Blaster (comunidad)</string>
+  <string name="safety_pick">Elige tu control remoto</string>
+  <string name="safety_pick_hint">Elija el control remoto que coincida con su dispositivo y luego pruébelo manualmente. No se envía nada automáticamente.</string>
+  <string name="safety_point">Apunte el control remoto al dispositivo y presione el botón</string>
+  <string name="safety_no_auto">La aplicación nunca envía un código por sí sola. Presione un botón solo cuando esté listo.</string>
+  <string name="safety_press_power">Presione el botón de encendido</string>
+  <string name="safety_press_speed">Presione el botón de velocidad</string>
+  <string name="safety_q_power">¿Se encendió o apagó el dispositivo?</string>
+  <string name="safety_q_speed">¿Cambió la velocidad?</string>
+  <string name="safety_try_other">¿No pasó nada? Regrese y elija otro control remoto, o presione el botón de encendido nuevamente para volver a realizar la prueba.</string>
+  <string name="safety_speed_no">La velocidad no cambió. Regrese y elija otro control remoto o presione el botón de velocidad nuevamente.</string>
+  <string name="safety_speed_ready">El botón de encendido funcionó. Ahora prueba la velocidad.</string>
+  <string name="safety_empty">No hay control remoto con un botón de encendido utilizable para %1$s en %2$s.</string>
 </resources>

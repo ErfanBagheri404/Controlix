@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Tableaux blancs</string>
   <string name="cat_window_cleaners">Nettoyeurs de vitres</string>
   <string name="cat_iodn_irblaster">IR Blaster (communauté)</string>
+  <string name="safety_pick">Choisissez votre télécommande</string>
+  <string name="safety_pick_hint">Choisissez la télécommande qui correspond à votre appareil, puis testez-la manuellement. Rien n\'est envoyé automatiquement.</string>
+  <string name="safety_point">Pointez la télécommande vers l\'appareil et appuyez sur le bouton</string>
+  <string name="safety_no_auto">L\'application n\'envoie jamais de code d\'elle-même. Appuyez sur un bouton uniquement lorsque vous êtes prêt.</string>
+  <string name="safety_press_power">Appuyez sur le bouton d\'alimentation</string>
+  <string name="safety_press_speed">Appuyez sur le bouton de vitesse</string>
+  <string name="safety_q_power">L\'appareil s\'est-il allumé ou éteint ?</string>
+  <string name="safety_q_speed">La vitesse a-t-elle changé ?</string>
+  <string name="safety_try_other">Il ne s\'est rien passé ? Revenez en arrière et choisissez une autre télécommande ou appuyez à nouveau sur le bouton d\'alimentation pour retester.</string>
+  <string name="safety_speed_no">La vitesse n\'a pas changé. Revenez en arrière et choisissez une autre télécommande ou appuyez à nouveau sur le bouton de vitesse.</string>
+  <string name="safety_speed_ready">Le bouton d\'alimentation a fonctionné. Testez maintenant la vitesse.</string>
+  <string name="safety_empty">Pas de télécommande avec un bouton d\'alimentation utilisable pour %1$s en %2$s.</string>
 </resources>

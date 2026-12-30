@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Tablice</string>
   <string name="cat_window_cleaners">Środki do czyszczenia okien</string>
   <string name="cat_iodn_irblaster">IR Blaster (społeczność)</string>
+  <string name="safety_pick">Wybierz pilota</string>
+  <string name="safety_pick_hint">Wybierz pilota pasującego do Twojego urządzenia, a następnie przetestuj go ręcznie. Nic nie jest wysyłane automatycznie.</string>
+  <string name="safety_point">Skieruj pilota na urządzenie i naciśnij przycisk</string>
+  <string name="safety_no_auto">Aplikacja nigdy sama nie wysyła kodu. Naciśnij przycisk tylko wtedy, gdy będziesz gotowy.</string>
+  <string name="safety_press_power">Naciśnij przycisk zasilania</string>
+  <string name="safety_press_speed">Naciśnij przycisk prędkości</string>
+  <string name="safety_q_power">Czy urządzenie włączyło się czy wyłączyło?</string>
+  <string name="safety_q_speed">Czy prędkość się zmieniła?</string>
+  <string name="safety_try_other">Nic się nie stało? Wróć i wybierz innego pilota lub naciśnij ponownie przycisk zasilania, aby przetestować ponownie.</string>
+  <string name="safety_speed_no">Prędkość się nie zmieniła. Wróć i wybierz innego pilota lub ponownie naciśnij przycisk prędkości.</string>
+  <string name="safety_speed_ready">Przycisk zasilania zadziałał. Teraz sprawdź prędkość.</string>
+  <string name="safety_empty">Brak pilota z użytecznym przyciskiem zasilania dla %1$s w %2$s.</string>
 </resources>

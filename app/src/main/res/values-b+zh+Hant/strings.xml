@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">白板</string>
   <string name="cat_window_cleaners">窗戶清潔工</string>
   <string name="cat_iodn_irblaster">IR 衝擊波（社區）</string>
+  <string name="safety_pick">選擇您的遙控器</string>
+  <string name="safety_pick_hint">選擇與您的裝置相符的遙控器，然後手動測試。不會自動發送任何內容。</string>
+  <string name="safety_point">將遙控器指向裝置並按下按鈕</string>
+  <string name="safety_no_auto">該應用程式從不自行發送代碼。僅當您準備好時才按按鈕。</string>
+  <string name="safety_press_power">按電源按鈕</string>
+  <string name="safety_press_speed">按速度按鈕</string>
+  <string name="safety_q_power">設備開啟或關閉了嗎？</string>
+  <string name="safety_q_speed">速度有變化嗎？</string>
+  <string name="safety_try_other">什麼都沒發生？返回並選擇另一個遙控器，或再次按下電源按鈕重新測試。</string>
+  <string name="safety_speed_no">速度沒有改變。返回並選擇另一個遙控器，或再次按下速度按鈕。</string>
+  <string name="safety_speed_ready">電源按鈕起作用了。現在測試速度。</string>
+  <string name="safety_empty">%2$s 中的 %1$s 沒有可用電源按鈕的遙控器。</string>
 </resources>

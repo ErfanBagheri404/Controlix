@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Whiteboards</string>
   <string name="cat_window_cleaners">Fensterputzer</string>
   <string name="cat_iodn_irblaster">IR Blaster (Community)</string>
+  <string name="safety_pick">Wählen Sie Ihre Fernbedienung</string>
+  <string name="safety_pick_hint">Wählen Sie die Fernbedienung aus, die zu Ihrem Gerät passt, und testen Sie sie dann manuell. Es wird nichts automatisch gesendet.</string>
+  <string name="safety_point">Richten Sie die Fernbedienung auf das Gerät und drücken Sie die Taste</string>
+  <string name="safety_no_auto">Die App sendet niemals selbst einen Code. Drücken Sie eine Taste erst, wenn Sie bereit sind.</string>
+  <string name="safety_press_power">Drücken Sie den Netzschalter</string>
+  <string name="safety_press_speed">Drücken Sie die Geschwindigkeitstaste</string>
+  <string name="safety_q_power">Hat sich das Gerät ein- oder ausgeschaltet?</string>
+  <string name="safety_q_speed">Hat sich die Geschwindigkeit geändert?</string>
+  <string name="safety_try_other">Es ist nichts passiert? Gehen Sie zurück und wählen Sie eine andere Fernbedienung aus oder drücken Sie die Ein-/Aus-Taste erneut, um den Test erneut durchzuführen.</string>
+  <string name="safety_speed_no">Die Geschwindigkeit hat sich nicht geändert. Gehen Sie zurück und wählen Sie eine andere Fernbedienung aus oder drücken Sie die Geschwindigkeitstaste erneut.</string>
+  <string name="safety_speed_ready">Der Power-Knopf funktionierte. Testen Sie nun die Geschwindigkeit.</string>
+  <string name="safety_empty">Keine Fernbedienung mit nutzbarem Netzschalter für %1$s in %2$s.</string>
 </resources>

@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Whiteborden</string>
   <string name="cat_window_cleaners">Glazenwassers</string>
   <string name="cat_iodn_irblaster">IR Blaster (gemeenschap)</string>
+  <string name="safety_pick">Kies je afstandsbediening</string>
+  <string name="safety_pick_hint">Kies de afstandsbediening die bij uw apparaat past en test deze vervolgens met de hand. Niets wordt automatisch verzonden.</string>
+  <string name="safety_point">Richt de afstandsbediening op het apparaat en druk op de knop</string>
+  <string name="safety_no_auto">De app verzendt nooit uit zichzelf een code. Druk alleen op een knop als u er klaar voor bent.</string>
+  <string name="safety_press_power">Druk op de aan/uit-knop</string>
+  <string name="safety_press_speed">Druk op de snelheidsknop</string>
+  <string name="safety_q_power">Is het apparaat in- of uitgeschakeld?</string>
+  <string name="safety_q_speed">Is de snelheid veranderd?</string>
+  <string name="safety_try_other">Er is niets gebeurd? Ga terug en kies een andere afstandsbediening, of druk nogmaals op de aan/uit-knop om opnieuw te testen.</string>
+  <string name="safety_speed_no">De snelheid veranderde niet. Ga terug en kies een andere afstandsbediening, of druk nogmaals op de snelheidsknop.</string>
+  <string name="safety_speed_ready">De aan/uit-knop werkte. Test nu de snelheid.</string>
+  <string name="safety_empty">Geen afstandsbediening met een bruikbare aan/uit-knop voor %1$s in %2$s.</string>
 </resources>

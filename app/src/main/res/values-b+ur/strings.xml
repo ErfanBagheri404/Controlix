@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">وائٹ بورڈز</string>
   <string name="cat_window_cleaners">ونڈو کلینر</string>
   <string name="cat_iodn_irblaster">IR بلاسٹر (کمیونٹی)</string>
+  <string name="safety_pick">اپنا ریموٹ چنیں۔</string>
+  <string name="safety_pick_hint">وہ ریموٹ منتخب کریں جو آپ کے آلے سے مماثل ہو، پھر اسے ہاتھ سے ٹیسٹ کریں۔ کچھ بھی خود بخود نہیں بھیجا جاتا ہے۔</string>
+  <string name="safety_point">ریموٹ کو ڈیوائس کی طرف رکھیں اور بٹن دبائیں۔</string>
+  <string name="safety_no_auto">ایپ کبھی بھی خود سے کوڈ نہیں بھیجتی ہے۔ جب آپ تیار ہوں تب ہی بٹن دبائیں۔</string>
+  <string name="safety_press_power">پاور بٹن دبائیں۔</string>
+  <string name="safety_press_speed">رفتار بٹن دبائیں</string>
+  <string name="safety_q_power">کیا آلہ آن یا آف ہوا؟</string>
+  <string name="safety_q_speed">کیا رفتار بدل گئی؟</string>
+  <string name="safety_try_other">کیا کچھ نہیں ہوا؟ واپس جائیں اور دوسرا ریموٹ چنیں، یا دوبارہ ٹیسٹ کرنے کے لیے دوبارہ پاور بٹن دبائیں۔</string>
+  <string name="safety_speed_no">رفتار نہیں بدلی۔ واپس جائیں اور دوسرا ریموٹ چنیں، یا اسپیڈ بٹن کو دوبارہ دبائیں۔</string>
+  <string name="safety_speed_ready">پاور بٹن نے کام کیا۔ اب رفتار کی جانچ کریں۔</string>
+  <string name="safety_empty">%2$s میں %1$s کے لیے قابل استعمال پاور بٹن والا کوئی ریموٹ نہیں ہے۔</string>
 </resources>

@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Tabele albe</string>
   <string name="cat_window_cleaners">Curățători de geamuri</string>
   <string name="cat_iodn_irblaster">IR Blaster (comunitate)</string>
+  <string name="safety_pick">Alege-ți telecomanda</string>
+  <string name="safety_pick_hint">Alegeți telecomanda care se potrivește cu dispozitivul dvs., apoi testați-o manual. Nimic nu este trimis automat.</string>
+  <string name="safety_point">Îndreptați telecomanda spre dispozitiv și apăsați butonul</string>
+  <string name="safety_no_auto">Aplicația nu trimite niciodată un cod de la sine. Apăsați un buton numai când sunteți gata.</string>
+  <string name="safety_press_power">Apăsați butonul de pornire</string>
+  <string name="safety_press_speed">Apăsați butonul de viteză</string>
+  <string name="safety_q_power">S-a pornit sau oprit dispozitivul?</string>
+  <string name="safety_q_speed">S-a schimbat viteza?</string>
+  <string name="safety_try_other">Nu sa întâmplat nimic? Reveniți și alegeți o altă telecomandă sau apăsați din nou butonul de pornire pentru a retesta.</string>
+  <string name="safety_speed_no">Viteza nu s-a schimbat. Întoarceți-vă și alegeți o altă telecomandă sau apăsați din nou butonul de viteză.</string>
+  <string name="safety_speed_ready">Butonul de pornire a funcționat. Acum testați viteza.</string>
+  <string name="safety_empty">Nicio telecomandă cu un buton de pornire utilizabil pentru %1$s în %2$s.</string>
 </resources>

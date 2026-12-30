@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Valkotaulut</string>
   <string name="cat_window_cleaners">Ikkunanpesuaineet</string>
   <string name="cat_iodn_irblaster">IR Blaster (yhteisö)</string>
+  <string name="safety_pick">Valitse kaukosäätimesi</string>
+  <string name="safety_pick_hint">Valitse laitettasi vastaava kaukosäädin ja testaa sitä sitten käsin. Mitään ei lähetetä automaattisesti.</string>
+  <string name="safety_point">Osoita kaukosäätimellä laitetta ja paina painiketta</string>
+  <string name="safety_no_auto">Sovellus ei koskaan lähetä koodia itsestään. Paina painiketta vasta, kun olet valmis.</string>
+  <string name="safety_press_power">Paina virtapainiketta</string>
+  <string name="safety_press_speed">Paina nopeuspainiketta</string>
+  <string name="safety_q_power">Menikö laite päälle vai pois päältä?</string>
+  <string name="safety_q_speed">Muuttuiko nopeus?</string>
+  <string name="safety_try_other">Mitään ei tapahtunut? Palaa takaisin ja valitse toinen kaukosäädin tai testaa uudelleen painamalla virtapainiketta uudelleen.</string>
+  <string name="safety_speed_no">Nopeus ei muuttunut. Palaa takaisin ja valitse toinen kaukosäädin tai paina pikapainiketta uudelleen.</string>
+  <string name="safety_speed_ready">Virtapainike toimi. Testaa nyt nopeutta.</string>
+  <string name="safety_empty">Ei kaukosäädintä, jossa on käyttökelpoinen virtapainike %1$s:lle %2$s:ssa.</string>
 </resources>

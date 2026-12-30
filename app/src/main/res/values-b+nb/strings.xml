@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Tavler</string>
   <string name="cat_window_cleaners">Vindusvaskere</string>
   <string name="cat_iodn_irblaster">IR Blaster (fellesskap)</string>
+  <string name="safety_pick">Velg fjernkontrollen din</string>
+  <string name="safety_pick_hint">Velg fjernkontrollen som passer til enheten din, og test den deretter for hånd. Ingenting sendes automatisk.</string>
+  <string name="safety_point">Pek fjernkontrollen mot enheten og trykk på knappen</string>
+  <string name="safety_no_auto">Appen sender aldri en kode av seg selv. Trykk kun på en knapp når du er klar.</string>
+  <string name="safety_press_power">Trykk på strømknappen</string>
+  <string name="safety_press_speed">Trykk på hastighetsknappen</string>
+  <string name="safety_q_power">Ble enheten slått på eller av?</string>
+  <string name="safety_q_speed">Endret hastigheten?</string>
+  <string name="safety_try_other">Ingenting skjedde? Gå tilbake og velg en annen fjernkontroll, eller trykk på strømknappen igjen for å teste på nytt.</string>
+  <string name="safety_speed_no">Hastigheten endret seg ikke. Gå tilbake og velg en annen fjernkontroll, eller trykk på hastighetsknappen igjen.</string>
+  <string name="safety_speed_ready">Strømknappen fungerte. Test nå hastighet.</string>
+  <string name="safety_empty">Ingen fjernkontroll med en brukbar strømknapp for %1$s i %2$s.</string>
 </resources>
