@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">হোয়াইটবোর্ড</string>
   <string name="cat_window_cleaners">জানালা ক্লিনার</string>
   <string name="cat_iodn_irblaster">IR ব্লাস্টার (সম্প্রদায়)</string>
+  <string name="safety_pick">আপনার রিমোট বাছুন</string>
+  <string name="safety_pick_hint">আপনার ডিভাইসের সাথে মেলে এমন রিমোট চয়ন করুন, তারপরে এটি হাতে পরীক্ষা করুন। কিছুই স্বয়ংক্রিয়ভাবে পাঠানো হয় না.</string>
+  <string name="safety_point">ডিভাইসে রিমোটটি নির্দেশ করুন এবং বোতাম টিপুন</string>
+  <string name="safety_no_auto">অ্যাপটি কখনই নিজে থেকে কোড পাঠায় না। আপনি প্রস্তুত হলেই একটি বোতাম টিপুন।</string>
+  <string name="safety_press_power">পাওয়ার বোতাম টিপুন</string>
+  <string name="safety_press_speed">গতি বোতাম টিপুন</string>
+  <string name="safety_q_power">ডিভাইস কি চালু বা বন্ধ?</string>
+  <string name="safety_q_speed">গতি কি পরিবর্তন হয়েছে?</string>
+  <string name="safety_try_other">কিচ্ছু হয়নি? ফিরে যান এবং অন্য রিমোট বাছুন, অথবা পুনরায় পরীক্ষা করতে আবার পাওয়ার বোতাম টিপুন।</string>
+  <string name="safety_speed_no">গতি বদলায়নি। ফিরে যান এবং অন্য রিমোট বাছুন, অথবা আবার স্পিড বোতাম টিপুন।</string>
+  <string name="safety_speed_ready">পাওয়ার বোতাম কাজ করেছে। এখন গতি পরীক্ষা করুন।</string>
+  <string name="safety_empty">%2$s-এ %1$s-এর জন্য ব্যবহারযোগ্য পাওয়ার বোতাম সহ কোনও রিমোট নেই৷</string>
 </resources>

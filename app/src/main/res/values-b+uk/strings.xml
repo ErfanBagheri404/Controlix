@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Білі дошки</string>
   <string name="cat_window_cleaners">Засоби для миття вікон</string>
   <string name="cat_iodn_irblaster">IR Blaster (спільнота)</string>
+  <string name="safety_pick">Виберіть свій пульт</string>
+  <string name="safety_pick_hint">Виберіть пульт дистанційного керування, який відповідає вашому пристрою, а потім перевірте його вручну. Автоматично нічого не надсилається.</string>
+  <string name="safety_point">Наведіть пульт на пристрій і натисніть кнопку</string>
+  <string name="safety_no_auto">Програма ніколи не надсилає код самостійно. Натискайте кнопку лише тоді, коли будете готові.</string>
+  <string name="safety_press_power">Натисніть кнопку живлення</string>
+  <string name="safety_press_speed">Натисніть кнопку швидкості</string>
+  <string name="safety_q_power">Пристрій увімкнувся чи вимкнувся?</string>
+  <string name="safety_q_speed">Чи змінилася швидкість?</string>
+  <string name="safety_try_other">нічого не сталося? Поверніться та виберіть інший пульт або знову натисніть кнопку живлення, щоб перевірити ще раз.</string>
+  <string name="safety_speed_no">Швидкість не змінилася. Поверніться та виберіть інший пульт або натисніть кнопку швидкості ще раз.</string>
+  <string name="safety_speed_ready">Кнопка живлення спрацювала. Тепер перевірте швидкість.</string>
+  <string name="safety_empty">Немає пульта дистанційного керування з придатною кнопкою живлення для %1$s у %2$s.</string>
 </resources>

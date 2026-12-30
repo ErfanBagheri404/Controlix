@@ -165,6 +165,23 @@ object ButtonNames {
             x.contains("fanspeed") || x.contains("airspeed")
     }
 
+    /**
+     * A power-toggle key for manual fan/heater setup. Stricter than [power]:
+     * "POWER FULL" / "Power_Speed" / "Power_fan" are fan-speed keys, and
+     * "Light_on_off"/"Vent_on_off" are not the appliance's main power.
+     */
+    fun safetyPower(n: String): Boolean {
+        val x = norm(n)
+        if (x in setOf("power", "on", "off", "standby", "onoff")) return true
+        return x.startsWith("power") && (x.endsWith("on") || x.endsWith("off") || x.endsWith("toggle"))
+    }
+
+    /** A standalone fan/space-heater speed key, not an AC mode. */
+    fun speed(n: String): Boolean {
+        val x = norm(n)
+        return acFanSpeed(n) || x == "faster" || x == "slower"
+    }
+
     /** A swing / louver key. */
     fun acSwing(n: String): Boolean = norm(n).contains("swing")
 }

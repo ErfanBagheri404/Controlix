@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Whiteboards</string>
   <string name="cat_window_cleaners">Fönsterputsare</string>
   <string name="cat_iodn_irblaster">IR Blaster (gemenskap)</string>
+  <string name="safety_pick">Välj din fjärrkontroll</string>
+  <string name="safety_pick_hint">Välj fjärrkontrollen som matchar din enhet och testa den sedan för hand. Ingenting skickas automatiskt.</string>
+  <string name="safety_point">Rikta fjärrkontrollen mot enheten och tryck på knappen</string>
+  <string name="safety_no_auto">Appen skickar aldrig en kod av sig själv. Tryck bara på en knapp när du är redo.</string>
+  <string name="safety_press_power">Tryck på strömknappen</string>
+  <string name="safety_press_speed">Tryck på hastighetsknappen</string>
+  <string name="safety_q_power">Slås enheten på eller av?</string>
+  <string name="safety_q_speed">Har hastigheten ändrats?</string>
+  <string name="safety_try_other">Inget hände? Gå tillbaka och välj en annan fjärrkontroll, eller tryck på strömknappen igen för att testa igen.</string>
+  <string name="safety_speed_no">Hastigheten förändrades inte. Gå tillbaka och välj en annan fjärrkontroll, eller tryck på hastighetsknappen igen.</string>
+  <string name="safety_speed_ready">Strömknappen fungerade. Testa nu hastigheten.</string>
+  <string name="safety_empty">Ingen fjärrkontroll med en användbar strömknapp för %1$s i %2$s.</string>
 </resources>

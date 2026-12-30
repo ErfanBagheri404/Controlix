@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">ألواح الكتابة</string>
   <string name="cat_window_cleaners">منظفات النوافذ</string>
   <string name="cat_iodn_irblaster">IR مكبر (المجتمع)</string>
+  <string name="safety_pick">اختر جهاز التحكم عن بعد الخاص بك</string>
+  <string name="safety_pick_hint">اختر جهاز التحكم عن بعد الذي يتوافق مع جهازك، ثم اختبره يدويًا. لا يتم إرسال أي شيء تلقائيًا.</string>
+  <string name="safety_point">قم بتوجيه جهاز التحكم عن بعد نحو الجهاز واضغط على الزر</string>
+  <string name="safety_no_auto">لا يرسل التطبيق رمزًا من تلقاء نفسه أبدًا. اضغط على الزر فقط عندما تكون جاهزًا.</string>
+  <string name="safety_press_power">اضغط على زر الطاقة</string>
+  <string name="safety_press_speed">اضغط على زر السرعة</string>
+  <string name="safety_q_power">هل تم تشغيل الجهاز أم إيقافه؟</string>
+  <string name="safety_q_speed">هل تغيرت السرعة؟</string>
+  <string name="safety_try_other">لم يحدث شيء؟ ارجع واختر جهاز تحكم عن بعد آخر، أو اضغط على زر الطاقة مرة أخرى لإعادة الاختبار.</string>
+  <string name="safety_speed_no">السرعة لم تتغير. ارجع واختر جهاز تحكم آخر، أو اضغط على زر السرعة مرة أخرى.</string>
+  <string name="safety_speed_ready">عمل زر الطاقة. الآن اختبار السرعة.</string>
+  <string name="safety_empty">لا يوجد جهاز تحكم عن بعد مزود بزر تشغيل قابل للاستخدام لـ %1$s في %2$s.</string>
 </resources>

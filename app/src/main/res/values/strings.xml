@@ -611,4 +611,17 @@
     <string name="cat_videoconferencing">Videoconferencing</string>
     <string name="cat_whiteboards">Whiteboards</string>
     <string name="cat_window_cleaners">Window cleaners</string>
-    <string name="cat_iodn_irblaster">IR Blaster (community)</string></resources>
+    <string name="cat_iodn_irblaster">IR Blaster (community)</string>
+  <string name="safety_pick">Pick your remote</string>
+  <string name="safety_pick_hint">Choose the remote that matches your device, then test it by hand. Nothing is sent automatically.</string>
+  <string name="safety_point">Point the remote at the device and press the button</string>
+  <string name="safety_no_auto">The app never sends a code by itself. Press a button only when you are ready.</string>
+  <string name="safety_press_power">Press the power button</string>
+  <string name="safety_press_speed">Press the speed button</string>
+  <string name="safety_q_power">Did the device turn on or off?</string>
+  <string name="safety_q_speed">Did the speed change?</string>
+  <string name="safety_try_other">Nothing happened? Go back and pick another remote, or press the power button again to retest.</string>
+  <string name="safety_speed_no">Speed didn\'t change. Go back and pick another remote, or press the speed button again.</string>
+  <string name="safety_speed_ready">The power button worked. Now test speed.</string>
+  <string name="safety_empty">No remote with a usable power button for %1$s in %2$s.</string>
+</resources>

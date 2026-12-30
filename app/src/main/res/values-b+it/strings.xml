@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Lavagne</string>
   <string name="cat_window_cleaners">Detergenti per finestre</string>
   <string name="cat_iodn_irblaster">IR Blaster (comunità)</string>
+  <string name="safety_pick">Scegli il tuo telecomando</string>
+  <string name="safety_pick_hint">Scegli il telecomando adatto al tuo dispositivo, quindi testalo manualmente. Niente viene inviato automaticamente.</string>
+  <string name="safety_point">Puntare il telecomando verso il dispositivo e premere il pulsante</string>
+  <string name="safety_no_auto">L\'app non invia mai un codice da sola. Premi un pulsante solo quando sei pronto.</string>
+  <string name="safety_press_power">Premere il pulsante di accensione</string>
+  <string name="safety_press_speed">Premere il pulsante della velocità</string>
+  <string name="safety_q_power">Il dispositivo si è acceso o spento?</string>
+  <string name="safety_q_speed">La velocità è cambiata?</string>
+  <string name="safety_try_other">Non è successo niente? Torna indietro e scegli un altro telecomando oppure premi nuovamente il pulsante di accensione per ripetere il test.</string>
+  <string name="safety_speed_no">La velocità non è cambiata. Torna indietro e scegli un altro telecomando oppure premi nuovamente il pulsante della velocità.</string>
+  <string name="safety_speed_ready">Il pulsante di accensione ha funzionato. Adesso prova la velocità.</string>
+  <string name="safety_empty">Nessun telecomando con pulsante di accensione utilizzabile per %1$s in %2$s.</string>
 </resources>

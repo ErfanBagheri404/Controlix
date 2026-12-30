@@ -143,6 +143,15 @@ class IrCodeRepository(context: Context, assetName: String = "controlix.db") {
     /** A distinct candidate code during brand setup, deduped by wire pattern. */
     data class PowerCandidate(val buttonName: String, val carrierHz: Int, val pattern: IntArray, val remoteId: Int)
 
+    /** One manual-setup candidate: a remote with its own usable power (and optional speed) key. */
+    data class SafetyRemote(
+        val remoteId: Int,
+        val label: String,
+        val fileName: String,
+        val power: Button,
+        val speed: Button?,
+    )
+
     fun categories(): List<Category> =
         db.rawQuery("SELECT id, slug, name FROM category ORDER BY name", null).use { c ->
             buildList {
@@ -260,6 +269,21 @@ class IrCodeRepository(context: Context, assetName: String = "controlix.db") {
                 .toSet()
         }
     }
+
+    /**
+     * Manual setup candidates for fans and heaters, grouped by remote. Only
+     * remotes with their OWN power button qualify; speed is optional. Nothing
+     * here selects or sends a code — the user picks a remote and presses the
+     * test buttons explicitly.
+     */
+    fun safetyRemotes(brandId: Int): List<SafetyRemote> =
+        remotes(brandId).mapNotNull { r ->
+            val own = runCatching { buttons(r.id) }.getOrNull().orEmpty()
+            val power = own.firstOrNull { ButtonNames.safetyPower(it.name) && it.pattern.size >= 4 } ?: return@mapNotNull null
+            val speed = own.firstOrNull { ButtonNames.speed(it.name) && it.pattern.size >= 4 }
+            val label = r.modelName?.takeIf { it.isNotBlank() } ?: r.fileName
+            SafetyRemote(r.id, label, r.fileName, power, speed)
+        }
 
     /**
      * Best fuzzy score per brand from its remotes' model strings

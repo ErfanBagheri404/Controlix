@@ -317,7 +317,7 @@ private fun EmptyRitual(
 }
 
 @Composable
-private fun AnswerChip(
+internal fun AnswerChip(
     icon: ActionIcon,
     label: String,
     enabled: Boolean = true,

@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Доски</string>
   <string name="cat_window_cleaners">Мойщики окон</string>
   <string name="cat_iodn_irblaster">IR Бластер (сообщество)</string>
+  <string name="safety_pick">Выберите свой пульт</string>
+  <string name="safety_pick_hint">Выберите пульт, соответствующий вашему устройству, а затем проверьте его вручную. Ничего не отправляется автоматически.</string>
+  <string name="safety_point">Направьте пульт на устройство и нажмите кнопку</string>
+  <string name="safety_no_auto">Приложение никогда не отправляет код само по себе. Нажимайте кнопку только тогда, когда вы готовы.</string>
+  <string name="safety_press_power">Нажмите кнопку питания</string>
+  <string name="safety_press_speed">Нажмите кнопку скорости</string>
+  <string name="safety_q_power">Устройство включилось или выключилось?</string>
+  <string name="safety_q_speed">Скорость изменилась?</string>
+  <string name="safety_try_other">Ничего не произошло? Вернитесь и выберите другой пульт или еще раз нажмите кнопку питания, чтобы повторить проверку.</string>
+  <string name="safety_speed_no">Скорость не изменилась. Вернитесь и выберите другой пульт или еще раз нажмите кнопку скорости.</string>
+  <string name="safety_speed_ready">Кнопка питания сработала. Теперь проверьте скорость.</string>
+  <string name="safety_empty">Нет пульта с действующей кнопкой питания для %1$s в %2$s.</string>
 </resources>

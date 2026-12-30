@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Beyaz Tahtalar</string>
   <string name="cat_window_cleaners">Pencere temizleyicileri</string>
   <string name="cat_iodn_irblaster">IR Blaster (topluluk)</string>
+  <string name="safety_pick">Uzaktan kumandanızı seçin</string>
+  <string name="safety_pick_hint">Cihazınıza uygun uzaktan kumandayı seçin ve ardından elle test edin. Hiçbir şey otomatik olarak gönderilmez.</string>
+  <string name="safety_point">Uzaktan kumandayı cihaza doğrultun ve düğmeye basın</string>
+  <string name="safety_no_auto">Uygulama hiçbir zaman tek başına kod göndermez. Bir düğmeye yalnızca hazır olduğunuzda basın.</string>
+  <string name="safety_press_power">Güç düğmesine basın</string>
+  <string name="safety_press_speed">Hız düğmesine basın</string>
+  <string name="safety_q_power">Cihaz açıldı mı, kapandı mı?</string>
+  <string name="safety_q_speed">Hız değişti mi?</string>
+  <string name="safety_try_other">Hiçbir şey olmadı mı? Geri dönün ve başka bir uzaktan kumanda seçin veya yeniden test etmek için güç düğmesine tekrar basın.</string>
+  <string name="safety_speed_no">Hız değişmedi. Geri dönün ve başka bir uzaktan kumanda seçin veya hız düğmesine tekrar basın.</string>
+  <string name="safety_speed_ready">Güç düğmesi çalıştı. Şimdi hızı test edin.</string>
+  <string name="safety_empty">%2$s\'de %1$s için kullanılabilir güç düğmesi olan uzaktan kumanda yok.</string>
 </resources>

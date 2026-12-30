@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">화이트보드</string>
   <string name="cat_window_cleaners">창문 청소부</string>
   <string name="cat_iodn_irblaster">IR 블래스터(커뮤니티)</string>
+  <string name="safety_pick">리모컨을 선택하세요</string>
+  <string name="safety_pick_hint">장치에 맞는 리모컨을 선택한 다음 직접 테스트해 보세요. 아무것도 자동으로 전송되지 않습니다.</string>
+  <string name="safety_point">리모컨을 장치에 대고 버튼을 누르세요.</string>
+  <string name="safety_no_auto">앱은 자체적으로 코드를 보내지 않습니다. 준비가 되었을 때만 버튼을 누르세요.</string>
+  <string name="safety_press_power">전원 버튼을 누르세요</string>
+  <string name="safety_press_speed">속도 버튼을 누르세요</string>
+  <string name="safety_q_power">기기가 켜졌나요, 꺼졌나요?</string>
+  <string name="safety_q_speed">속도가 바뀌었나요?</string>
+  <string name="safety_try_other">아무 일도 일어나지 않았나요? 돌아가서 다른 리모컨을 선택하거나 전원 버튼을 다시 눌러 다시 테스트하세요.</string>
+  <string name="safety_speed_no">속도는 변하지 않았습니다. 돌아가서 다른 리모컨을 선택하거나 속도 버튼을 다시 누르세요.</string>
+  <string name="safety_speed_ready">전원 버튼이 작동했습니다. 이제 속도를 테스트해 보세요.</string>
+  <string name="safety_empty">%2$s의 %1$s에 사용할 수 있는 전원 버튼이 있는 리모컨이 없습니다.</string>
 </resources>

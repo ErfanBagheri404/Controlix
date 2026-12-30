@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Λευκοί πίνακες</string>
   <string name="cat_window_cleaners">Καθαριστικά τζαμιών</string>
   <string name="cat_iodn_irblaster">IR Blaster (κοινότητα)</string>
+  <string name="safety_pick">Επιλέξτε το τηλεχειριστήριό σας</string>
+  <string name="safety_pick_hint">Επιλέξτε το τηλεχειριστήριο που ταιριάζει με τη συσκευή σας και, στη συνέχεια, δοκιμάστε το με το χέρι. Τίποτα δεν αποστέλλεται αυτόματα.</string>
+  <string name="safety_point">Στρέψτε το τηλεχειριστήριο στη συσκευή και πατήστε το κουμπί</string>
+  <string name="safety_no_auto">Η εφαρμογή δεν στέλνει ποτέ κωδικό από μόνη της. Πατήστε ένα κουμπί μόνο όταν είστε έτοιμοι.</string>
+  <string name="safety_press_power">Πατήστε το κουμπί λειτουργίας</string>
+  <string name="safety_press_speed">Πατήστε το κουμπί ταχύτητας</string>
+  <string name="safety_q_power">Η συσκευή ενεργοποιήθηκε ή απενεργοποιήθηκε;</string>
+  <string name="safety_q_speed">Άλλαξε η ταχύτητα;</string>
+  <string name="safety_try_other">Δεν έγινε τίποτα; Επιστρέψτε και επιλέξτε άλλο τηλεχειριστήριο ή πατήστε ξανά το κουμπί λειτουργίας για επανέλεγχο.</string>
+  <string name="safety_speed_no">Η ταχύτητα δεν άλλαξε. Επιστρέψτε και επιλέξτε άλλο τηλεχειριστήριο ή πατήστε ξανά το κουμπί ταχύτητας.</string>
+  <string name="safety_speed_ready">Το κουμπί λειτουργίας λειτούργησε. Τώρα δοκιμάστε την ταχύτητα.</string>
+  <string name="safety_empty">Δεν υπάρχει τηλεχειριστήριο με χρησιμοποιήσιμο κουμπί λειτουργίας για %1$s σε %2$s.</string>
 </resources>

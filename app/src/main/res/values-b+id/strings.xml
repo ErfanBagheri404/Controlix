@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Papan tulis</string>
   <string name="cat_window_cleaners">Pembersih jendela</string>
   <string name="cat_iodn_irblaster">IR Blaster (komunitas)</string>
+  <string name="safety_pick">Pilih kendali jarak jauh Anda</string>
+  <string name="safety_pick_hint">Pilih remote yang cocok dengan perangkat Anda, lalu uji dengan tangan. Tidak ada yang dikirim secara otomatis.</string>
+  <string name="safety_point">Arahkan remote ke perangkat dan tekan tombol</string>
+  <string name="safety_no_auto">Aplikasi tidak pernah mengirimkan kode sendiri. Tekan tombol hanya jika Anda siap.</string>
+  <string name="safety_press_power">Tekan tombol daya</string>
+  <string name="safety_press_speed">Tekan tombol kecepatan</string>
+  <string name="safety_q_power">Apakah perangkat hidup atau mati?</string>
+  <string name="safety_q_speed">Apakah kecepatannya berubah?</string>
+  <string name="safety_try_other">Tidak terjadi apa-apa? Kembali dan pilih remote lain, atau tekan tombol daya lagi untuk menguji ulang.</string>
+  <string name="safety_speed_no">Kecepatan tidak berubah. Kembali dan pilih remote lain, atau tekan tombol kecepatan lagi.</string>
+  <string name="safety_speed_ready">Tombol power berfungsi. Sekarang uji kecepatan.</string>
+  <string name="safety_empty">Tidak ada remote dengan tombol daya yang dapat digunakan untuk %1$s di %2$s.</string>
 </resources>

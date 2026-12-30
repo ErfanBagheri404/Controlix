@@ -611,4 +611,17 @@
     <string name="cat_videoconferencing">کنفرانس تصویری</string>
     <string name="cat_whiteboards">تخته‌های سفید</string>
     <string name="cat_window_cleaners">شوینده‌های شیشه</string>
-    <string name="cat_iodn_irblaster">دستگاه مادون‌قرمز (جامعه)</string></resources>
+    <string name="cat_iodn_irblaster">دستگاه مادون‌قرمز (جامعه)</string>
+  <string name="safety_pick">ریموت خود را انتخاب کنید</string>
+  <string name="safety_pick_hint">کنترل از راه دور را انتخاب کنید که با دستگاه شما مطابقت دارد، سپس آن را با دست تست کنید. هیچ چیزی به صورت خودکار ارسال نمی شود.</string>
+  <string name="safety_point">کنترل از راه دور را به سمت دستگاه بگیرید و دکمه را فشار دهید</string>
+  <string name="safety_no_auto">برنامه هرگز به تنهایی کدی را ارسال نمی کند. فقط زمانی که آماده هستید یک دکمه را فشار دهید.</string>
+  <string name="safety_press_power">دکمه پاور را فشار دهید</string>
+  <string name="safety_press_speed">دکمه سرعت را فشار دهید</string>
+  <string name="safety_q_power">آیا دستگاه روشن یا خاموش شد؟</string>
+  <string name="safety_q_speed">سرعت تغییر کرد؟</string>
+  <string name="safety_try_other">اتفاقی نیفتاده؟ به عقب برگردید و یک کنترل از راه دور دیگر انتخاب کنید یا دکمه روشن/خاموش را دوباره فشار دهید تا دوباره آزمایش کنید.</string>
+  <string name="safety_speed_no">سرعت تغییر نکرد به عقب برگردید و یک کنترل از راه دور دیگر انتخاب کنید یا دکمه سرعت را دوباره فشار دهید.</string>
+  <string name="safety_speed_ready">دکمه پاور کار کرد حالا سرعت را تست کنید.</string>
+  <string name="safety_empty">هیچ کنترلی با دکمه روشن/خاموش قابل استفاده برای %1$s در %2$s وجود ندارد.</string>
+</resources>

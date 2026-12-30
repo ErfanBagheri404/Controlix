@@ -396,22 +396,16 @@ fun ControlixNav(ir: IrTransmitter, repo: IrCodeRepository?, coldStart: Boolean 
                         onBack = { route = Route.AddDevice },
                     )
 
-                    is Route.Ritual -> RitualScreen(
-                        repo = repo,
-                        transmitter = ir,
-                        brandId = r.brandId,
-                        brandName = r.brandName,
-                        categoryName = r.catName,
-                        categorySlug = r.catSlug,
-                        onMissingCode = { button ->
+                    is Route.Ritual -> {
+                        val onMissingCode: (String) -> Unit = { button ->
                             route = Route.MissingCode(
                                 brand = r.brandName,
                                 category = r.catSlug,
                                 remote = "",
                                 button = button,
                             )
-                        },
-                        onDone = { remoteId, _ ->
+                        }
+                        val onDone: (Int, Int) -> Unit = { remoteId, _ ->
                             model.saveById(
                                 remoteId = remoteId,
                                 name = r.brandName,
@@ -421,9 +415,33 @@ fun ControlixNav(ir: IrTransmitter, repo: IrCodeRepository?, coldStart: Boolean 
                             )
                             openPad(remoteId)
                             toast.show(tr(R.string.menu_brand_added, r.brandName))
-                        },
-                        onBack = { route = Route.Home },
-                    )
+                        }
+                        if (com.erfanbagheri.controlix.data.ManualSafety.appliesTo(r.catSlug)) {
+                            // Fans/heaters: explicit press-to-test only, grouped by remote.
+                            SafetySetupScreen(
+                                repo = repo,
+                                transmitter = ir,
+                                brandId = r.brandId,
+                                brandName = r.brandName,
+                                categoryName = r.catName,
+                                onDone = onDone,
+                                onBack = { route = Route.Home },
+                                onMissingCode = onMissingCode,
+                            )
+                        } else {
+                            RitualScreen(
+                                repo = repo,
+                                transmitter = ir,
+                                brandId = r.brandId,
+                                brandName = r.brandName,
+                                categoryName = r.catName,
+                                categorySlug = r.catSlug,
+                                onMissingCode = onMissingCode,
+                                onDone = onDone,
+                                onBack = { route = Route.Home },
+                            )
+                        }
+                    }
 
                     is Route.MissingCode -> MissingCodeScreen(
                         initialBrand = r.brand,

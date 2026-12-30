@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">ホワイトボード</string>
   <string name="cat_window_cleaners">窓ガラスクリーナー</string>
   <string name="cat_iodn_irblaster">IR ブラスター (コミュニティ)</string>
+  <string name="safety_pick">リモコンを選択してください</string>
+  <string name="safety_pick_hint">デバイスに適合するリモコンを選択し、手でテストしてください。何も自動的には送信されません。</string>
+  <string name="safety_point">リモコンをデバイスに向けてボタンを押します</string>
+  <string name="safety_no_auto">アプリが単独でコードを送信することはありません。準備ができた場合にのみボタンを押してください。</string>
+  <string name="safety_press_power">電源ボタンを押します</string>
+  <string name="safety_press_speed">速度ボタンを押してください</string>
+  <string name="safety_q_power">デバイスの電源はオンになりましたか?またはオフになりましたか?</string>
+  <string name="safety_q_speed">速度が変わりましたか？</string>
+  <string name="safety_try_other">何も起こりませんでしたか？戻って別のリモコンを選択するか、電源ボタンをもう一度押して再テストします。</string>
+  <string name="safety_speed_no">速度は変わりませんでした。戻って別のリモコンを選択するか、速度ボタンをもう一度押します。</string>
+  <string name="safety_speed_ready">電源ボタンは機能しました。次に速度をテストします。</string>
+  <string name="safety_empty">%2$s の %1$s に使用可能な電源ボタンのあるリモコンがありません。</string>
 </resources>

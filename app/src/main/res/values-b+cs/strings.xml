@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Bílé tabule</string>
   <string name="cat_window_cleaners">Čističe oken</string>
   <string name="cat_iodn_irblaster">IR Blaster (komunita)</string>
+  <string name="safety_pick">Vyberte si dálkový ovladač</string>
+  <string name="safety_pick_hint">Vyberte dálkové ovládání, které odpovídá vašemu zařízení, a poté jej otestujte ručně. Nic se neodesílá automaticky.</string>
+  <string name="safety_point">Namiřte dálkový ovladač na zařízení a stiskněte tlačítko</string>
+  <string name="safety_no_auto">Aplikace nikdy neodešle kód sama od sebe. Stiskněte tlačítko pouze tehdy, když jste připraveni.</string>
+  <string name="safety_press_power">Stiskněte tlačítko napájení</string>
+  <string name="safety_press_speed">Stiskněte tlačítko rychlosti</string>
+  <string name="safety_q_power">Zapnulo se nebo vypnulo zařízení?</string>
+  <string name="safety_q_speed">Změnila se rychlost?</string>
+  <string name="safety_try_other">Nic se nestalo? Vraťte se zpět a vyberte jiný dálkový ovladač nebo znovu stiskněte tlačítko napájení a zopakujte test.</string>
+  <string name="safety_speed_no">Rychlost se nezměnila. Vraťte se a vyberte jiný dálkový ovladač nebo znovu stiskněte tlačítko rychlosti.</string>
+  <string name="safety_speed_ready">Vypínací tlačítko fungovalo. Nyní otestujte rychlost.</string>
+  <string name="safety_empty">Žádné dálkové ovládání s použitelným vypínačem pro %1$s v %2$s.</string>
 </resources>

@@ -557,4 +557,16 @@
   <string name="cat_whiteboards">Fehértáblák</string>
   <string name="cat_window_cleaners">Ablaktisztítók</string>
   <string name="cat_iodn_irblaster">IR Blaster (közösség)</string>
+  <string name="safety_pick">Válassza ki a távirányítóját</string>
+  <string name="safety_pick_hint">Válassza ki az eszközének megfelelő távirányítót, majd tesztelje kézzel. Semmi sem kerül elküldésre automatikusan.</string>
+  <string name="safety_point">Irányítsa a távirányítót a készülékre, és nyomja meg a gombot</string>
+  <string name="safety_no_auto">Az alkalmazás soha nem küld kódot önmagában. Csak akkor nyomja meg a gombot, ha készen áll.</string>
+  <string name="safety_press_power">Nyomja meg a bekapcsoló gombot</string>
+  <string name="safety_press_speed">Nyomja meg a sebesség gombot</string>
+  <string name="safety_q_power">Bekapcsolt vagy kikapcsolt a készülék?</string>
+  <string name="safety_q_speed">Változott a sebesség?</string>
+  <string name="safety_try_other">Nem történt semmi? Menjen vissza, és válasszon egy másik távirányítót, vagy nyomja meg újra a bekapcsológombot az újbóli teszteléshez.</string>
+  <string name="safety_speed_no">A sebesség nem változott. Menjen vissza, és válasszon másik távirányítót, vagy nyomja meg újra a sebesség gombot.</string>
+  <string name="safety_speed_ready">A bekapcsoló gomb működött. Most tesztelje a sebességet.</string>
+  <string name="safety_empty">Nincs használható bekapcsológombbal rendelkező távirányító: %1$s itt: %2$s.</string>
 </resources>
