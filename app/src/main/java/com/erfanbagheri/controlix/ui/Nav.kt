@@ -641,6 +641,8 @@ private fun MenuDrawer(
     onTileTarget: () -> Unit,
     onLanguage: () -> Unit,
 ) {
+    val automationCtx = LocalContext.current
+    var confirmBroadcastOn by remember { mutableStateOf(false) }
     ModalDrawerSheet(
         drawerContainerColor = MaterialTheme.colorScheme.background,
         modifier = Modifier.width(300.dp),
@@ -741,11 +743,13 @@ private fun MenuDrawer(
 
             Spacer(Modifier.height(32.dp))
             SectionHead(tr(R.string.menu_automation))
-            val automationCtx = LocalContext.current
             DrawerToggle(
                 tr(R.string.menu_allow_external_broadcasts),
                 AutomationState.enabled,
-            ) { AutomationState.setEnabled(automationCtx, it) }
+            ) {
+                if (it && !AutomationState.enabled) confirmBroadcastOn = true
+                else AutomationState.setEnabled(automationCtx, it)
+            }
             if (AutomationState.enabled) {
                 val clipboard = LocalClipboardManager.current
                 if (AutomationState.token.isEmpty()) {
@@ -765,12 +769,21 @@ private fun MenuDrawer(
                     }
                     Text(
                         tr(R.string.menu_token_prefix, AutomationState.token) + "\n" +
-                            "adb shell am broadcast -a ${ExternalCommand.ACTION} \\\n" +
+                            "adb shell am broadcast -p com.erfanbagheri.controlix -a ${ExternalCommand.ACTION} \\\n" +
                             "  --es remote_name \"TV\" --es button power --es token ${AutomationState.token}",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
+                DrawerToggle(
+                    tr(R.string.menu_allow_hazard_power),
+                    AutomationState.hazardPowerAllowed,
+                ) { AutomationState.setHazardPowerAllowed(automationCtx, it) }
+                Text(
+                    tr(R.string.menu_hazard_power_warning),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
 
             Spacer(Modifier.height(24.dp))
@@ -799,6 +812,15 @@ private fun MenuDrawer(
                 )
             }
         }
+    }
+    if (confirmBroadcastOn) {
+        BroadcastEnableDialog(
+            onDismiss = { confirmBroadcastOn = false },
+            onConfirm = {
+                confirmBroadcastOn = false
+                AutomationState.setEnabled(automationCtx, true)
+            },
+        )
     }
 }
 

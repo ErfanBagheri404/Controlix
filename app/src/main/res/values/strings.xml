@@ -40,6 +40,10 @@
     <string name="menu_allow_external_broadcasts">Allow external broadcasts</string>
     <string name="menu_set_broadcast_token">Set a broadcast token (recommended)</string>
     <string name="menu_token_warning">No token: any app on this phone can fire codes. Setting one copies it to the clipboard — add --es token &lt;value&gt; to each task.</string>
+    <string name="menu_broadcast_enable_warning">When this is on, any installed app can send IR codes through Controlix, even while the app is closed. Raw codes can do anything a remote can, including switching heaters and fans. Set a broadcast token to restrict who can send; heater, fan and fireplace power buttons stay blocked until you allow them below.</string>
+    <string name="menu_broadcast_enable_confirm">Turn on</string>
+    <string name="menu_allow_hazard_power">Allow heater/fan/fireplace power buttons</string>
+    <string name="menu_hazard_power_warning">Raw patterns are not filtered. Off means broadcast power buttons for heaters, fans and fireplaces are refused.</string>
     <string name="menu_rotate_token">Rotate token (copies new value)</string>
     <string name="menu_token_command">Token: %1$s\n  --es remote_name &quot;TV&quot; --es button power --es token %2$s</string>
     <string name="menu_transmitter">Transmitter</string>

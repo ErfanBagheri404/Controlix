@@ -34,6 +34,10 @@
   <string name="menu_allow_external_broadcasts">বাহ্যিক সম্প্রচারের অনুমতি দিন</string>
   <string name="menu_set_broadcast_token">একটি সম্প্রচার টোকেন সেট করুন (প্রস্তাবিত)</string>
   <string name="menu_token_warning">কোনো টোকেন নেই: এই ফোনের যেকোনো অ্যাপ কোড ফায়ার করতে পারে। একটি সেট করা হলে তা ক্লিপবোর্ডে অনুলিপি করা হয় — প্রতিটি কাজে --es token &lt;value&gt; যোগ করুন।</string>
+  <string name="menu_broadcast_enable_warning">When this is on, any installed app can send IR codes through Controlix, even while the app is closed. Raw codes can do anything a remote can, including switching heaters and fans. Set a broadcast token to restrict who can send; heater, fan and fireplace power buttons stay blocked until you allow them below.</string>
+  <string name="menu_broadcast_enable_confirm">Turn on</string>
+  <string name="menu_allow_hazard_power">Allow heater/fan/fireplace power buttons</string>
+  <string name="menu_hazard_power_warning">Raw patterns are not filtered. Off means broadcast power buttons for heaters, fans and fireplaces are refused.</string>
   <string name="menu_rotate_token">টোকেন ঘোরান (নতুন মান কপি করে)</string>
   <string name="menu_token_command">টোকেন: %1$s\n --es remote_name &quot;TV&quot; --es বোতামের শক্তি --es টোকেন %2$s</string>
   <string name="menu_transmitter">ট্রান্সমিটার</string>

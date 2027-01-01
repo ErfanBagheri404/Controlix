@@ -3,13 +3,18 @@ package com.erfanbagheri.controlix.feature
 import android.content.Intent
 
 /**
- * Issue #53 — the parsed form of one `com.erfanbagheri.controlix.TRANSMIT`
+ * Issue #53/#28 — the parsed form of one `com.erfanbagheri.controlix.TRANSMIT`
  * broadcast.
  *
  * Two shapes are accepted, and both are validated here so [ExternalReceiver]
  * never has to guess:
  *  - button: a remote (`remote_id` or `remote_name`) plus `button`
- *  - raw: a `carrier_hz` plus a `pattern` of on/off microsecond pairs
+ *  - raw: a `carrier_hz` (or its `frequency` alias) plus a `pattern` of
+ *    positive microsecond durations starting with a mark
+ *
+ * Raw limits follow IR Blaster's published contract: 10-100 kHz, 1-4096
+ * durations, under 2 s total, 32,768-character pattern text. A pattern may
+ * end on a mark; the transmit path pads it.
  *
  * Parsing is pure: [Extras] is the only thing that touches an Intent, so the
  * rules are unit-tested without Robolectric and every malformed broadcast
@@ -49,17 +54,24 @@ data class ExternalCommand(
 
     companion object {
         const val ACTION = "com.erfanbagheri.controlix.TRANSMIT"
-        const val MIN_CARRIER_HZ = 20_000
-        const val MAX_CARRIER_HZ = 60_000
+        const val MIN_CARRIER_HZ = 10_000
+        const val MAX_CARRIER_HZ = 100_000
         const val MAX_REPEAT = 10
 
-        /** Longest accepted burst: 512 durations is far past any real remote. */
-        const val MAX_PATTERN_LEN = 512
+        /** Longest accepted burst. */
+        const val MAX_PATTERN_LEN = 4_096
+
+        /** Shell-friendly text extras cannot exceed this many characters. */
+        const val MAX_PATTERN_TEXT = 32_768
+
+        /** One raw burst must finish inside ConsumerIrManager's 2 s window. */
+        const val MAX_BURST_US = 2_000_000
 
         /** Reads the extras off an Intent. Ints may also arrive as strings. */
         fun parse(intent: Intent): ExternalCommand? = parse(
             object : Extras {
                 override fun string(key: String) = intent.getStringExtra(key)?.trim()
+
                 // adb `--es repeat 3` and Tasker's string extras both land
                 // here, so a numeric string counts as the int it spells.
                 override fun int(key: String) =
@@ -76,7 +88,9 @@ data class ExternalCommand(
             val remoteName = extras.string(EXTRA_REMOTE_NAME)?.takeIf { it.isNotBlank() }
             val remoteId = extras.int(EXTRA_REMOTE_ID)?.takeIf { it > 0 }
             val buttonName = extras.string(EXTRA_BUTTON)?.takeIf { it.isNotBlank() }
-            val carrierHz = extras.int(EXTRA_CARRIER_HZ)
+            // `frequency` is what IR Blaster tasks send; `carrier_hz` stays
+            // canonical for existing Controlix tasks.
+            val carrierHz = extras.int(EXTRA_CARRIER_HZ) ?: extras.int(EXTRA_FREQUENCY)
             val pattern = extras.intArray(EXTRA_PATTERN)?.takeIf(::isValidPattern)
             val repeat = (extras.int(EXTRA_REPEAT) ?: 1).coerceIn(1, MAX_REPEAT)
 
@@ -92,6 +106,7 @@ data class ExternalCommand(
         const val EXTRA_REMOTE_NAME = "remote_name"
         const val EXTRA_BUTTON = "button"
         const val EXTRA_CARRIER_HZ = "carrier_hz"
+        const val EXTRA_FREQUENCY = "frequency"
         const val EXTRA_PATTERN = "pattern"
         const val EXTRA_REPEAT = "repeat"
         const val EXTRA_TOKEN = "token"
@@ -114,20 +129,30 @@ data class ExternalCommand(
                         supplied.toByteArray(Charsets.UTF_8),
                     ))
 
-        /** Even count of on/off pairs, all strictly positive, length capped. */
-        fun isValidPattern(pattern: IntArray?): Boolean =
-            pattern != null && pattern.size in 2..MAX_PATTERN_LEN &&
-                pattern.size % 2 == 0 && pattern.all { it > 0 }
+        /**
+         * 1..MAX_PATTERN_LEN strictly positive durations, total under 2 s.
+         * Odd lengths are allowed (a burst ending on a mark); the transmit
+         * path pads the trailing gap.
+         */
+        fun isValidPattern(pattern: IntArray?): Boolean {
+            if (pattern == null || pattern.size !in 1..MAX_PATTERN_LEN) return false
+            var total = 0L
+            for (duration in pattern) {
+                if (duration <= 0) return false
+                total += duration
+                if (total > MAX_BURST_US) return false
+            }
+            return true
+        }
 
         /**
          * `adb shell` cannot pass an int array, so `--es pattern "100,200,300"`
-         * is the shell-friendly form. Bad tokens fail the whole burst.
+         * is the shell-friendly form. Commas and whitespace both separate.
+         * Bad tokens fail the whole burst; text and token counts are capped.
          */
-        private fun parsePatternText(raw: String): IntArray? {
-            val tokens = raw.split(',', ' ', '\t', '\n').filter { it.isNotBlank() }
-            // Capped: extras come from another app, so a hostile sender could
-            // otherwise hand us a megabyte of durations to allocate and then
-            // block a transmit thread on.
+        internal fun parsePatternText(raw: String): IntArray? {
+            if (raw.length > MAX_PATTERN_TEXT) return null
+            val tokens = raw.split(',', ' ', '\t', '\n', '\r').filter { it.isNotBlank() }
             if (tokens.isEmpty() || tokens.size > MAX_PATTERN_LEN) return null
             val out = IntArray(tokens.size)
             for (i in tokens.indices) out[i] = tokens[i].trim().toIntOrNull() ?: return null

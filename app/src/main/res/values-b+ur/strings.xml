@@ -34,6 +34,10 @@
   <string name="menu_allow_external_broadcasts">بیرونی نشریات کی اجازت دیں۔</string>
   <string name="menu_set_broadcast_token">براڈکاسٹ ٹوکن سیٹ کریں (تجویز کردہ)</string>
   <string name="menu_token_warning">کوئی ٹوکن نہیں: اس فون پر کوئی بھی ایپ کوڈ فائر کر سکتی ہے۔ ایک سیٹ کرنا اسے کلپ بورڈ پر کاپی کرتا ہے — ہر کام میں --es token &lt;value&gt; شامل کریں۔</string>
+  <string name="menu_broadcast_enable_warning">When this is on, any installed app can send IR codes through Controlix, even while the app is closed. Raw codes can do anything a remote can, including switching heaters and fans. Set a broadcast token to restrict who can send; heater, fan and fireplace power buttons stay blocked until you allow them below.</string>
+  <string name="menu_broadcast_enable_confirm">Turn on</string>
+  <string name="menu_allow_hazard_power">Allow heater/fan/fireplace power buttons</string>
+  <string name="menu_hazard_power_warning">Raw patterns are not filtered. Off means broadcast power buttons for heaters, fans and fireplaces are refused.</string>
   <string name="menu_rotate_token">ٹوکن گھمائیں (نئی قدر کاپی کریں)</string>
   <string name="menu_token_command">ٹوکن: %1$s\n --es remote_name &quot;TV&quot; --es بٹن کی طاقت --es ٹوکن %2$s</string>
   <string name="menu_transmitter">ٹرانسمیٹر</string>

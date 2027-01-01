@@ -34,6 +34,10 @@
   <string name="menu_allow_external_broadcasts">Külső adások engedélyezése</string>
   <string name="menu_set_broadcast_token">Közvetítési token beállítása (ajánlott)</string>
   <string name="menu_token_warning">Nincs token: ezen a telefonon bármelyik alkalmazás képes kódokat indítani. Ha beállít egyet, a vágólapra másolja – a --es token &lt;érték&gt; hozzáadása minden feladathoz.</string>
+  <string name="menu_broadcast_enable_warning">When this is on, any installed app can send IR codes through Controlix, even while the app is closed. Raw codes can do anything a remote can, including switching heaters and fans. Set a broadcast token to restrict who can send; heater, fan and fireplace power buttons stay blocked until you allow them below.</string>
+  <string name="menu_broadcast_enable_confirm">Turn on</string>
+  <string name="menu_allow_hazard_power">Allow heater/fan/fireplace power buttons</string>
+  <string name="menu_hazard_power_warning">Raw patterns are not filtered. Off means broadcast power buttons for heaters, fans and fireplaces are refused.</string>
   <string name="menu_rotate_token">Token forgatása (új érték másolása)</string>
   <string name="menu_token_command">Token: %1$s\n --es remote_name &quot;TV&quot; --es gomb power --es token %2$s</string>
   <string name="menu_transmitter">Adó</string>

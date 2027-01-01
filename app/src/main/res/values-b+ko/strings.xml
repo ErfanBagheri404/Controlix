@@ -34,6 +34,10 @@
   <string name="menu_allow_external_broadcasts">외부 브로드캐스트 허용</string>
   <string name="menu_set_broadcast_token">브로드캐스트 토큰 설정(권장)</string>
   <string name="menu_token_warning">토큰 없음: 이 휴대폰의 모든 앱은 코드를 실행할 수 있습니다. 하나를 설정하면 클립보드에 복사됩니다. 각 작업에 --es token &lt;value&gt;를 추가하세요.</string>
+  <string name="menu_broadcast_enable_warning">When this is on, any installed app can send IR codes through Controlix, even while the app is closed. Raw codes can do anything a remote can, including switching heaters and fans. Set a broadcast token to restrict who can send; heater, fan and fireplace power buttons stay blocked until you allow them below.</string>
+  <string name="menu_broadcast_enable_confirm">Turn on</string>
+  <string name="menu_allow_hazard_power">Allow heater/fan/fireplace power buttons</string>
+  <string name="menu_hazard_power_warning">Raw patterns are not filtered. Off means broadcast power buttons for heaters, fans and fireplaces are refused.</string>
   <string name="menu_rotate_token">토큰 순환(새 값 복사)</string>
   <string name="menu_token_command">토큰: %1$s\n --es 원격_이름 &quot;TV&quot; --es 버튼 전원 --es 토큰 %2$s</string>
   <string name="menu_transmitter">송신기</string>

@@ -117,8 +117,13 @@ class ExternalCommandTest {
     }
 
     @Test
-    fun `odd-length pattern is refused`() {
-        assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 38000, ExternalCommand.EXTRA_PATTERN to intArrayOf(100, 200, 300)))
+    fun `odd-length pattern ending in a mark is accepted`() {
+        val c = cmd(
+            ExternalCommand.EXTRA_CARRIER_HZ to 38000,
+            ExternalCommand.EXTRA_PATTERN to intArrayOf(100, 200, 300),
+        )
+        assertNotNull(c)
+        assertArrayEquals(intArrayOf(100, 200, 300), c!!.pattern)
     }
 
     @Test
@@ -128,18 +133,68 @@ class ExternalCommandTest {
     }
 
     @Test
-    fun `empty or single-pulse pattern is refused`() {
+    fun `empty pattern or missing carrier is refused, single pulse accepted`() {
         assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 38000, ExternalCommand.EXTRA_PATTERN to intArrayOf()))
-        assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 38000, ExternalCommand.EXTRA_PATTERN to intArrayOf(100)))
         assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 38000))
+        assertNotNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 38000, ExternalCommand.EXTRA_PATTERN to intArrayOf(100)))
     }
 
     @Test
-    fun `carrier outside 20-60 kHz is refused`() {
+    fun `a raw burst longer than two seconds is refused`() {
+        assertNull(
+            cmd(
+                ExternalCommand.EXTRA_CARRIER_HZ to 38000,
+                ExternalCommand.EXTRA_PATTERN to intArrayOf(1_000_000, 1_000_001),
+            )
+        )
+        assertNotNull(
+            cmd(
+                ExternalCommand.EXTRA_CARRIER_HZ to 38000,
+                ExternalCommand.EXTRA_PATTERN to intArrayOf(1_000_000, 1_000_000),
+            )
+        )
+    }
+
+    @Test
+    fun `carrier outside 10-100 kHz is refused`() {
         val p = intArrayOf(100, 200)
-        assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 19999, ExternalCommand.EXTRA_PATTERN to p))
-        assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 60001, ExternalCommand.EXTRA_PATTERN to p))
+        assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 9_999, ExternalCommand.EXTRA_PATTERN to p))
+        assertNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 100_001, ExternalCommand.EXTRA_PATTERN to p))
         assertNull(cmd(ExternalCommand.EXTRA_PATTERN to p))
+        assertNotNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 10_000, ExternalCommand.EXTRA_PATTERN to p))
+        assertNotNull(cmd(ExternalCommand.EXTRA_CARRIER_HZ to 100_000, ExternalCommand.EXTRA_PATTERN to p))
+    }
+
+    @Test
+    fun `frequency is accepted as the carrier alias`() {
+        val c = cmd(
+            ExternalCommand.EXTRA_FREQUENCY to 56_000,
+            ExternalCommand.EXTRA_PATTERN to intArrayOf(100, 200),
+        )
+        assertNotNull(c)
+        assertEquals(56_000, c!!.carrierHz)
+    }
+
+    @Test
+    fun `pattern text accepts commas and whitespace`() {
+        assertArrayEquals(
+            intArrayOf(100, 200, 300, 400),
+            ExternalCommand.parsePatternText("100, 200\n300\t400"),
+        )
+        assertArrayEquals(intArrayOf(100, 200), ExternalCommand.parsePatternText("100,200,"))
+    }
+
+    @Test
+    fun `pattern text caps characters, tokens and rejects junk`() {
+        val long = IntArray(ExternalCommand.MAX_PATTERN_LEN + 1) { 10 }.joinToString(",")
+        assertNull(ExternalCommand.parsePatternText(long))
+        assertNull(ExternalCommand.parsePatternText("100,abc"))
+        assertNull(ExternalCommand.parsePatternText("   "))
+        // 4,096 tokens of "10" stay within the 32,768-character cap.
+        val atCap = IntArray(ExternalCommand.MAX_PATTERN_LEN) { 10 }.joinToString(",")
+        assertNotNull(ExternalCommand.parsePatternText(atCap))
+        val charsOnly = "1 ".repeat(ExternalCommand.MAX_PATTERN_TEXT / 2 + 1)
+        assertNull(ExternalCommand.parsePatternText(charsOnly))
     }
 
     @Test

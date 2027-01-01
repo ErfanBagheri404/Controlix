@@ -40,6 +40,10 @@
     <string name="menu_allow_external_broadcasts">允许外部广播</string>
     <string name="menu_set_broadcast_token">设置广播令牌（推荐）</string>
     <string name="menu_token_warning">未设置令牌：此手机上的任何应用都能触发代码。设置令牌时会复制到剪贴板——请在每个任务中添加 --es token &lt;value&gt;。</string>
+    <string name="menu_broadcast_enable_warning">When this is on, any installed app can send IR codes through Controlix, even while the app is closed. Raw codes can do anything a remote can, including switching heaters and fans. Set a broadcast token to restrict who can send; heater, fan and fireplace power buttons stay blocked until you allow them below.</string>
+    <string name="menu_broadcast_enable_confirm">Turn on</string>
+    <string name="menu_allow_hazard_power">Allow heater/fan/fireplace power buttons</string>
+    <string name="menu_hazard_power_warning">Raw patterns are not filtered. Off means broadcast power buttons for heaters, fans and fireplaces are refused.</string>
     <string name="menu_rotate_token">更换令牌（复制新值）</string>
     <string name="menu_token_command">令牌：%1$s\n  --es remote_name "TV" --es button power --es token %2$s</string>
     <string name="menu_transmitter">发射器</string>
