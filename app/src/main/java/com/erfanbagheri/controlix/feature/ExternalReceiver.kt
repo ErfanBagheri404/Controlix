@@ -8,22 +8,34 @@ import com.erfanbagheri.controlix.data.ButtonNames
 import com.erfanbagheri.controlix.data.IrCodeRepository
 import com.erfanbagheri.controlix.ir.IrTransmitter
 import com.erfanbagheri.controlix.ui.DeviceStore
+import com.erfanbagheri.controlix.ui.SendResult
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 
 /**
- * Issue #53 — drive the blaster from Tasker / Automate / Home Assistant / adb.
+ * Issue #53/#28 — drive the blaster from Tasker / Automate / Home Assistant / adb.
  *
- *     adb shell am broadcast -a com.erfanbagheri.controlix.TRANSMIT \
+ *     adb shell am broadcast -p com.erfanbagheri.controlix \
+ *         -a com.erfanbagheri.controlix.TRANSMIT \
  *         --es remote_name "Living Room TV" --es button power
- *     adb shell am broadcast -a com.erfanbagheri.controlix.TRANSMIT \
+ *     adb shell am broadcast -p com.erfanbagheri.controlix \
+ *         -a com.erfanbagheri.controlix.TRANSMIT \
  *         --ei carrier_hz 38000 --es pattern "100,200,300,400"
+ *
+ * `-p com.erfanbagheri.controlix` is required on Android 8+ because manifest
+ * receivers no longer receive unstamped implicit broadcasts. Tasker and
+ * MacroDroid should set Package to the same value.
  *
  * The receiver is exported (an external app can only reach it that way), so
  * [AutomationState] is the trust boundary: off by default, every broadcast
- * dropped until the user flips the drawer toggle.
+ * refused until the user confirms the warning in the drawer.
+ *
+ * Ordered broadcasts get an [ExternalOutcome] result code so Tasker and
+ * MacroDroid can branch on success, disabled, malformed, busy, missing IR,
+ * failure, bad token or blocked hazardous-power key. Overlapping requests are
+ * rejected with BUSY, never queued; a failed send is not retried.
  *
  * Opening the DB and transmitting both block, so the work moves to
  * [Dispatchers.IO] via `goAsync()`; `finish()` always runs.
@@ -32,42 +44,76 @@ class ExternalReceiver : BroadcastReceiver() {
 
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action != ExternalCommand.ACTION) return
-        if (!AutomationState.isEnabled(context)) {
-            Log.w(TAG, "dropped: external broadcasts are disabled in the Controlix menu")
+        val app = context.applicationContext
+        if (!AutomationState.isEnabled(app)) {
+            reply(ExternalOutcome.DISABLED, "external broadcasts are disabled in the Controlix drawer")
             return
         }
         if (!ExternalCommand.tokenMatches(
-                AutomationState.token(context),
+                AutomationState.token(app),
                 intent.getStringExtra(ExternalCommand.EXTRA_TOKEN),
             )
         ) {
-            Log.w(TAG, "dropped: missing or wrong broadcast token")
+            reply(ExternalOutcome.UNAUTHORIZED, "missing or wrong broadcast token")
             return
         }
         val command = ExternalCommand.parse(intent)
         if (command == null) {
-            Log.w(TAG, "dropped: unparseable TRANSMIT extras")
+            reply(ExternalOutcome.BAD_REQUEST, "unparseable TRANSMIT extras")
+            return
+        }
+        if (!gate.tryAcquire()) {
+            reply(ExternalOutcome.BUSY, "another broadcast is already transmitting")
             return
         }
 
-        val app = context.applicationContext
-        val pending = goAsync()
+        val hazardAllowed = AutomationState.isHazardPowerAllowed(app)
+        val pending = try {
+            goAsync()
+        } catch (e: Exception) {
+            gate.release()
+            reply(ExternalOutcome.FAILED, "could not start transmit: ${e.message}")
+            return
+        }
         scope.launch {
+            var outcome = ExternalOutcome.FAILED
+            var detail = "TRANSMIT failed"
             try {
-                pending.resultCode = if (ExternalFire.fire(app, command)) RESULT_SENT else RESULT_REFUSED
+                outcome = ExternalFire.fire(app, command, hazardAllowed)
+                detail = messageFor(outcome)
             } catch (e: Exception) {
-                Log.w(TAG, "TRANSMIT failed: ${e.message}")
-                pending.resultCode = RESULT_REFUSED
+                detail = "TRANSMIT failed: ${e.message}"
             } finally {
-                pending.finish()
+                Log.i(TAG, "automation result ${outcome.code}: $detail")
+                gate.release()
+                try {
+                    pending.setResult(outcome.code, detail, null)
+                } finally {
+                    pending.finish()
+                }
             }
         }
     }
 
+    private fun messageFor(outcome: ExternalOutcome): String = when (outcome) {
+        ExternalOutcome.SENT -> "sent"
+        ExternalOutcome.DISABLED -> "external broadcasts are disabled"
+        ExternalOutcome.BAD_REQUEST -> "unparseable TRANSMIT extras"
+        ExternalOutcome.BUSY -> "another broadcast is already transmitting"
+        ExternalOutcome.NO_IR -> "no IR emitter available"
+        ExternalOutcome.FAILED -> "TRANSMIT failed"
+        ExternalOutcome.UNAUTHORIZED -> "missing or wrong broadcast token"
+        ExternalOutcome.BLOCKED -> "hazardous power button blocked"
+    }
+
+    private fun reply(outcome: ExternalOutcome, reason: String) {
+        Log.w(TAG, "refused (${outcome.name}): $reason")
+        if (isOrderedBroadcast) setResult(outcome.code, reason, null)
+    }
+
     private companion object {
         const val TAG = "ControlixExternal"
-        const val RESULT_SENT = 0
-        const val RESULT_REFUSED = 1
+        val gate = TransmitGate()
         val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     }
 }
@@ -75,49 +121,85 @@ class ExternalReceiver : BroadcastReceiver() {
 /** Executes a parsed [ExternalCommand]. Only the button path opens the DB. */
 object ExternalFire {
 
-    fun fire(context: Context, command: ExternalCommand): Boolean =
-        if (command.isButton) fireButton(context, command)
-        else transmit(context, command.carrierHz!!, command.pattern!!, command.repeat)
+    fun fire(
+        context: Context,
+        command: ExternalCommand,
+        hazardPowerAllowed: Boolean = false,
+    ): ExternalOutcome =
+        if (command.isButton) fireButton(context, command, hazardPowerAllowed)
+        else transmitRaw(context, command.carrierHz!!, command.pattern!!, command.repeat)
 
-    private fun fireButton(context: Context, command: ExternalCommand): Boolean {
+    private fun fireButton(
+        context: Context,
+        command: ExternalCommand,
+        hazardPowerAllowed: Boolean,
+    ): ExternalOutcome {
         val repo = runCatching { IrCodeRepository(context) }.getOrNull()
-            ?: return refuse("code database unavailable")
+            ?: return refuse(ExternalOutcome.FAILED, "code database unavailable")
         return try {
-            val burst = resolveButton(context, repo, command) ?: return false
-            transmit(context, burst.first, burst.second, command.repeat)
+            val remoteId = command.remoteId
+                ?: matchRemote(context, repo, command.remoteName.orEmpty())
+                ?: return refuse(ExternalOutcome.FAILED, "no remote named '${command.remoteName}'")
+            val button = pickButton(repo.buttons(remoteId), command.buttonName!!)
+                ?: return refuse(ExternalOutcome.FAILED, "no button '${command.buttonName}' on that remote")
+            val category = repo.reportIdentity(remoteId)?.second
+            if (HazardousPower.isBlocked(category, button.name, hazardPowerAllowed)) {
+                return refuse(
+                    ExternalOutcome.BLOCKED,
+                    "heater/fan/fireplace power button '${button.name}' is blocked until allowed in the drawer",
+                )
+            }
+            transmitButton(context, button.carrierHz, button.pattern, command.repeat)
         } finally {
             repo.close()
         }
     }
 
-    private fun transmit(context: Context, carrierHz: Int, pattern: IntArray, repeat: Int): Boolean {
-        val tx = IrTransmitter(context)
-        var sent = false
-        for (i in 0 until repeat) sent = tx.transmitButton(carrierHz, pattern) || sent
-        if (!sent) Log.w(TAG, "not sent: $carrierHz Hz, ${pattern.size} durations")
-        return sent
-    }
-
-    private fun resolveButton(
+    private fun transmitButton(
         context: Context,
-        repo: IrCodeRepository,
-        command: ExternalCommand,
-    ): Pair<Int, IntArray>? {
-        val remoteId = command.remoteId ?: matchRemote(context, repo, command.remoteName.orEmpty())
-        if (remoteId == null) return refuseRemote("no remote named '${command.remoteName}'")
-        val button = pickButton(repo.buttons(remoteId), command.buttonName!!)
-        if (button == null) return refuseRemote("no button '${command.buttonName}' on that remote")
-        return button.carrierHz to button.pattern
+        carrierHz: Int,
+        pattern: IntArray,
+        repeat: Int,
+    ): ExternalOutcome = transmit(context, carrierHz, pattern, repeat) { tx, raw ->
+        tx.transmitButtonResult(carrierHz, raw)
     }
 
-    private fun refuse(reason: String): Boolean {
-        Log.w(TAG, "refused: $reason")
-        return false
+    private fun transmitRaw(
+        context: Context,
+        carrierHz: Int,
+        pattern: IntArray,
+        repeat: Int,
+    ): ExternalOutcome = transmit(context, carrierHz, pattern, repeat) { tx, raw ->
+        // Raw bursts may end on a mark (odd count): pad one trailing 1 us gap
+        // so every sink receives a valid mark/space alternating pattern.
+        val padded = if (raw.size % 2 == 0) raw else raw + 1
+        tx.transmitResult(carrierHz, padded)
     }
 
-    private fun refuseRemote(reason: String): Pair<Int, IntArray>? {
-        Log.w(TAG, "refused: $reason")
-        return null
+    private inline fun transmit(
+        context: Context,
+        carrierHz: Int,
+        pattern: IntArray,
+        repeat: Int,
+        send: (IrTransmitter, IntArray) -> SendResult,
+    ): ExternalOutcome {
+        val tx = IrTransmitter(context)
+        for (attempt in 0 until repeat) {
+            when (val result = send(tx, pattern)) {
+                is SendResult.Sent -> continue
+                is SendResult.NoHardware -> return refuse(ExternalOutcome.NO_IR, "no IR emitter available")
+                is SendResult.Failed -> return refuse(
+                    ExternalOutcome.FAILED,
+                    "TRANSMIT failed: ${result.reason}",
+                )
+            }
+        }
+        return ExternalOutcome.SENT
+    }
+
+    private fun refuse(outcome: ExternalOutcome, reason: String): ExternalOutcome {
+        Log.w(TAG, "refused (${outcome.name}): $reason")
+        return outcome
     }
 
     /**

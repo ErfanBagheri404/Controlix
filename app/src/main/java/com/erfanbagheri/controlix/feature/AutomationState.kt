@@ -16,6 +16,7 @@ object AutomationState {
     private const val PREFS = "controlix_automation"
     private const val KEY = "external_broadcasts"
     private const val TOKEN_KEY = "broadcast_token"
+    private const val HAZARD_POWER_KEY = "allow_hazard_power"
 
     /** Drawer-facing mirror of the stored value; [init] loads it. */
     var enabled by mutableStateOf(false)
@@ -28,9 +29,18 @@ object AutomationState {
     var token by mutableStateOf("")
         private set
 
+    /**
+     * Issue #28 — second opt-in for heater/fan/fireplace power buttons in the
+     * button-broadcast path. Off by default and reset whenever external
+     * broadcasts are turned off.
+     */
+    var hazardPowerAllowed by mutableStateOf(false)
+        private set
+
     fun init(ctx: Context) {
         enabled = isEnabled(ctx)
         token = readToken(ctx)
+        hazardPowerAllowed = isHazardPowerAllowed(ctx)
     }
 
     /** The receiver's gate. Reads prefs directly, so a cold process works. */
@@ -41,9 +51,26 @@ object AutomationState {
 
     fun setEnabled(context: Context, value: Boolean) {
         enabled = value
+        if (!value) hazardPowerAllowed = false
+        val editor = context.applicationContext
+            .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .edit()
+            .putBoolean(KEY, value)
+        if (!value) editor.putBoolean(HAZARD_POWER_KEY, false)
+        editor.apply()
+    }
+
+    /** True only when the user explicitly allowed hazardous power buttons. */
+    fun isHazardPowerAllowed(context: Context): Boolean =
         context.applicationContext
             .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-            .edit().putBoolean(KEY, value).apply()
+            .getBoolean(HAZARD_POWER_KEY, false)
+
+    fun setHazardPowerAllowed(context: Context, value: Boolean) {
+        hazardPowerAllowed = value
+        context.applicationContext
+            .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .edit().putBoolean(HAZARD_POWER_KEY, value).apply()
     }
 
     /** The expected shared secret; empty = pre-#95 open mode. */

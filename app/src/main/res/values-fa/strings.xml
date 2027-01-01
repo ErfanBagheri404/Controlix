@@ -40,6 +40,10 @@
     <string name="menu_allow_external_broadcasts">اجازهٔ پخش‌های خارجی</string>
     <string name="menu_set_broadcast_token">تنظیم توکن پخش (پیشنهادی)</string>
     <string name="menu_token_warning">بدون توکن، هر برنامه‌ای روی این گوشی می‌تواند کد بفرستد. با تنظیم توکن، آن در کلیپ‌بورد کپی می‌شود — در هر تسک، ‎--es token ‎&lt;value&gt; را اضافه کنید.</string>
+    <string name="menu_broadcast_enable_warning">وقتی این گزینه روشن است، هر برنامه نصب‌شده می‌تواند حتی با بسته بودن برنامه، کدهای IR را از طریق Controlix بفرستد. کدهای خام هر کاری که ریموت انجام می‌دهد، از جمله روشن و خاموش کردن بخاری و پنکه، می‌توانند انجام دهند. برای محدود کردن فرستنده‌ها یک توکن پخش تنظیم کنید؛ دکمه‌های برق بخاری، پنکه و شومینه تا زمانی که در پایین اجازه ندهید مسدود می‌مانند.</string>
+    <string name="menu_broadcast_enable_confirm">روشن کردن</string>
+    <string name="menu_allow_hazard_power">اجازه دکمه‌های برق بخاری/پنکه/شومینه</string>
+    <string name="menu_hazard_power_warning">الگوهای خام فیلتر نمی‌شوند. وقتی خاموش باشد، دکمه‌های برق پخش برای بخاری، پنکه و شومینه رد می‌شوند.</string>
     <string name="menu_rotate_token">نوسازی توکن (کپی مقدار جدید)</string>
     <string name="menu_token_command">توکن: %1$s\n  --es remote_name &quot;TV&quot; --es button power --es token %2$s</string>
     <string name="menu_transmitter">فرستنده</string>

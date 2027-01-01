@@ -34,6 +34,10 @@
   <string name="menu_allow_external_broadcasts">Zezwalaj na transmisje zewnętrzne</string>
   <string name="menu_set_broadcast_token">Ustaw token transmisji (zalecane)</string>
   <string name="menu_token_warning">Brak tokena: każda aplikacja na tym telefonie może uruchamiać kody. Ustawienie jednego kopiuje go do schowka — dodaj --es token &lt;wartość&gt; do każdego zadania.</string>
+  <string name="menu_broadcast_enable_warning">When this is on, any installed app can send IR codes through Controlix, even while the app is closed. Raw codes can do anything a remote can, including switching heaters and fans. Set a broadcast token to restrict who can send; heater, fan and fireplace power buttons stay blocked until you allow them below.</string>
+  <string name="menu_broadcast_enable_confirm">Turn on</string>
+  <string name="menu_allow_hazard_power">Allow heater/fan/fireplace power buttons</string>
+  <string name="menu_hazard_power_warning">Raw patterns are not filtered. Off means broadcast power buttons for heaters, fans and fireplaces are refused.</string>
   <string name="menu_rotate_token">Obróć token (kopiuje nową wartość)</string>
   <string name="menu_token_command">Token: %1$s\n --es nazwa_zdalnego &quot;TV&quot; --es przycisk zasilania --es token %2$s</string>
   <string name="menu_transmitter">Nadajnik</string>
